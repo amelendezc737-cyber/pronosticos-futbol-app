@@ -72,7 +72,13 @@ def parse_events(raw_events, league_slug, seen_ids, cache_last5):
 
         comp = (ev.get("competitions") or [{}])[0]
         status_type = comp.get("status", {}).get("type", {})
+        state = str(status_type.get("state", "")).lower()
+        status_name = str(status_type.get("name", "")).upper()
         is_completed = bool(status_type.get("completed", False))
+
+        # Detecta partidos próximos (por jugarse o en previa)
+        is_upcoming = (not is_completed) or (state == "pre") or ("SCHEDULED" in status_name)
+
         competitors = comp.get("competitors", [])
         home = next((c for c in competitors if c.get("homeAway") == "home"), {})
         away = next((c for c in competitors if c.get("homeAway") == "away"), {})
@@ -98,7 +104,7 @@ def parse_events(raw_events, league_slug, seen_ids, cache_last5):
         parsed.append({
             "id": ev_id,
             "date": ev.get("date", ""),
-            "isUpcoming": not is_completed,
+            "isUpcoming": is_upcoming,
             "status": status_type.get("shortDetail", "Programado"),
             "venue": comp.get("venue", {}).get("fullName", "Estadio por confirmar"),
             "homeTeam": h_team.get("displayName", "Local"),
@@ -117,7 +123,7 @@ def parse_events(raw_events, league_slug, seen_ids, cache_last5):
 def main():
     now_utc = datetime.now(timezone.utc)
     start_str = now_utc.strftime("%Y%m%d")
-    end_str = (now_utc + timedelta(days=14)).strftime("%Y%m%d")
+    end_str = (now_utc + timedelta(days=21)).strftime("%Y%m%d")
 
     output = {
         "updatedAt": now_utc.isoformat(),
@@ -135,7 +141,7 @@ def main():
             matches.extend(parse_events(today_data.get("events", []), lg["slug"], seen_ids, cache_last5))
 
             range_data = fetch_json(
-                f"https://site.api.espn.com/apis/site/v2/sports/soccer/{lg['slug']}/scoreboard?dates={start_str}-{end_str}&limit=200"
+                f"https://site.api.espn.com/apis/site/v2/sports/soccer/{lg['slug']}/scoreboard?dates={start_str}-{end_str}&limit=300"
             )
             matches.extend(parse_events(range_data.get("events", []), lg["slug"], seen_ids, cache_last5))
         except Exception as e:
@@ -153,7 +159,7 @@ def main():
     os.makedirs("data", exist_ok=True)
     with open("data/matches.json", "w", encoding="utf-8") as f:
         json.dump(output, f, ensure_ascii=False, indent=2)
-    print("Archivo data/matches.json actualizado con partidos próximos y recientes.")
+    print("Archivo data/matches.json actualizado correctamente.")
 
 
 if __name__ == "__main__":
