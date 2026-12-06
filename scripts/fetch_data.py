@@ -76,7 +76,6 @@ def parse_events(raw_events, league_slug, seen_ids, cache_last5):
         status_name = str(status_type.get("name", "")).upper()
         is_completed = bool(status_type.get("completed", False))
 
-        # Detecta partidos próximos (por jugarse o en previa)
         is_upcoming = (not is_completed) or (state == "pre") or ("SCHEDULED" in status_name)
 
         competitors = comp.get("competitors", [])
@@ -122,9 +121,6 @@ def parse_events(raw_events, league_slug, seen_ids, cache_last5):
 
 def main():
     now_utc = datetime.now(timezone.utc)
-    start_str = now_utc.strftime("%Y%m%d")
-    end_str = (now_utc + timedelta(days=21)).strftime("%Y%m%d")
-
     output = {
         "updatedAt": now_utc.isoformat(),
         "leagues": [],
@@ -134,18 +130,24 @@ def main():
         seen_ids = set()
         cache_last5 = {}
         matches = []
+
         try:
             today_data = fetch_json(
-                f"https://site.api.espn.com/apis/site/v2/sports/soccer/{lg['slug']}/scoreboard?limit=100"
+                f"https://site.api.espn.com/apis/site/v2/sports/soccer/{lg['slug']}/scoreboard"
             )
             matches.extend(parse_events(today_data.get("events", []), lg["slug"], seen_ids, cache_last5))
-
-            range_data = fetch_json(
-                f"https://site.api.espn.com/apis/site/v2/sports/soccer/{lg['slug']}/scoreboard?dates={start_str}-{end_str}&limit=300"
-            )
-            matches.extend(parse_events(range_data.get("events", []), lg["slug"], seen_ids, cache_last5))
         except Exception as e:
-            print(f"Aviso en {lg['slug']}: {e}")
+            print(f"Aviso scoreboard en {lg['slug']}: {e}")
+
+        for offset in range(1, 15):
+            day_str = (now_utc + timedelta(days=offset)).strftime("%Y%m%d")
+            try:
+                day_data = fetch_json(
+                    f"https://site.api.espn.com/apis/site/v2/sports/soccer/{lg['slug']}/scoreboard?dates={day_str}"
+                )
+                matches.extend(parse_events(day_data.get("events", []), lg["slug"], seen_ids, cache_last5))
+            except Exception:
+                continue
 
         upcoming = sorted([m for m in matches if m.get("isUpcoming")], key=lambda x: x.get("date", ""))
         recent = sorted([m for m in matches if not m.get("isUpcoming")], key=lambda x: x.get("date", ""), reverse=True)
