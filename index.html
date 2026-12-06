@@ -425,6 +425,10 @@
       if (!activeMatch) return;
 
       const dayLabel = matchDayTag(activeMatch.date) || "Programado";
+      const fbText = (activeMatch.forebetPred || activeMatch.forebetScore)
+        ? ` · Forebet: ${activeMatch.forebetPred || "—"}${activeMatch.forebetScore ? " (" + activeMatch.forebetScore + ")" : ""}`
+        : "";
+
       document.getElementById("metaLeague").textContent = "Competición: " + activeLeague.name;
       document.getElementById("metaSchedule").textContent = `Horario (${dayLabel}): ` + formatDate(activeMatch.date);
       document.getElementById("metaVenue").textContent = "Estadio: " + activeMatch.venue;
@@ -441,7 +445,7 @@
       recalculate();
 
       document.getElementById("statusMsg").textContent =
-        `Partido marcado como [${dayLabel}] según tu fecha actual. Ajusta los factores si deseas refinar el pronóstico.`;
+        `Partido marcado como [${dayLabel}] según tu fecha actual${fbText}. Ajusta los factores si deseas refinar el pronóstico.`;
     }
 
     loadData();
