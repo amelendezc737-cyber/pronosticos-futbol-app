@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Pronósticos de Fútbol — Datos Reales</title>
+  <title>Pronósticos de Fútbol — Hoy y Mañana</title>
   <style>
     :root {
       --bg: #000000;
@@ -101,7 +101,7 @@
   <div class="app">
     <header>
       <div>
-        <h1>Pronósticos de Fútbol — Datos Reales</h1>
+        <h1>Pronósticos de Fútbol — Hoy y Mañana</h1>
         <p id="lastSync">Cargando base de datos actualizada...</p>
       </div>
       <a class="btn-live" href="https://futbollibrehoy.org/" target="_blank" rel="noopener noreferrer">
@@ -115,11 +115,11 @@
         <select id="leagueSelect" onchange="onLeagueChange()"></select>
       </div>
       <div>
-        <label for="filterSelect">Estado</label>
+        <label for="filterSelect">Día</label>
         <select id="filterSelect" onchange="onLeagueChange()">
-          <option value="all">Todos</option>
-          <option value="upcoming" selected>Solo Próximos</option>
-          <option value="recent">Solo Recientes</option>
+          <option value="all">Hoy y Mañana</option>
+          <option value="today">Solo Hoy</option>
+          <option value="tomorrow">Solo Mañana</option>
         </select>
       </div>
       <div>
@@ -214,10 +214,41 @@
   </div>
 
   <script>
+    const TZ = "America/Bogota";
     let db = { leagues: [] };
     let activeLeague = null;
     let filteredMatches = [];
     let activeMatch = null;
+
+    function getLocalDateStr(dateObj) {
+      const parts = new Intl.DateTimeFormat("en-CA", {
+        timeZone: TZ, year: "numeric", month: "2-digit", day: "2-digit"
+      }).formatToParts(dateObj);
+      const y = parts.find(p => p.type === "year").value;
+      const m = parts.find(p => p.type === "month").value;
+      const d = parts.find(p => p.type === "day").value;
+      return `${y}-${m}-${d}`;
+    }
+
+    function getDayTag(iso) {
+      if (!iso) return "Hoy/Mañana";
+      const matchDay = getLocalDateStr(new Date(iso));
+      const now = new Date();
+      const todayStr = getLocalDateStr(now);
+      const tomorrowStr = getLocalDateStr(new Date(now.getTime() + 86400000));
+      if (matchDay === todayStr) return "Hoy";
+      if (matchDay === tomorrowStr) return "Mañana";
+      return matchDay;
+    }
+
+    function isMatchInWindow(iso) {
+      if (!iso) return false;
+      const matchDay = getLocalDateStr(new Date(iso));
+      const now = new Date();
+      const todayStr = getLocalDateStr(now);
+      const tomorrowStr = getLocalDateStr(new Date(now.getTime() + 86400000));
+      return matchDay === todayStr || matchDay === tomorrowStr;
+    }
 
     async function loadData() {
       try {
@@ -226,19 +257,20 @@
         db = await res.json();
 
         const updated = db.updatedAt
-          ? new Date(db.updatedAt).toLocaleString("es-CO", { dateStyle: "medium", timeStyle: "short", timeZone: "America/Bogota" })
+          ? new Date(db.updatedAt).toLocaleString("es-CO", { dateStyle: "medium", timeStyle: "short", timeZone: TZ })
           : "Reciente";
         document.getElementById("lastSync").textContent = "Última actualización real: " + updated + " (COT)";
 
         const lSel = document.getElementById("leagueSelect");
         lSel.innerHTML = db.leagues.map((l, idx) => {
-          const upCount = (l.matches || []).filter(m => m.isUpcoming).length;
-          return `<option value="${idx}">${l.name} (${upCount} próximos / ${l.matches.length} total)</option>`;
+          const count = (l.matches || []).filter(m => isMatchInWindow(m.date)).length;
+          return `<option value="${idx}">${l.name} (${count})</option>`;
         }).join("");
 
-        const firstWithUpcoming = db.leagues.findIndex(l => (l.matches || []).some(m => m.isUpcoming));
-        const firstWithMatches = db.leagues.findIndex(l => l.matches && l.matches.length > 0);
-        lSel.value = firstWithUpcoming >= 0 ? String(firstWithUpcoming) : (firstWithMatches >= 0 ? String(firstWithMatches) : "0");
+        const firstWithMatches = db.leagues.findIndex(
+          l => (l.matches || []).some(m => isMatchInWindow(m.date))
+        );
+        lSel.value = firstWithMatches >= 0 ? String(firstWithMatches) : "0";
         onLeagueChange();
       } catch (err) {
         document.getElementById("statusMsg").textContent =
@@ -250,7 +282,7 @@
       if (!iso) return "Por confirmar";
       const d = new Date(iso);
       if (isNaN(d.getTime())) return iso;
-      return d.toLocaleString("es-CO", { dateStyle: "medium", timeStyle: "short", timeZone: "America/Bogota" }) + " (COT)";
+      return d.toLocaleString("es-CO", { dateStyle: "medium", timeStyle: "short", timeZone: TZ }) + " (COT)";
     }
 
     function onLeagueChange() {
@@ -259,21 +291,29 @@
       activeLeague = db.leagues[idx];
       const mSel = document.getElementById("matchSelect");
 
-      const all = (activeLeague && activeLeague.matches) ? activeLeague.matches : [];
-      filteredMatches = all.filter(m => {
-        if (filter === "upcoming") return Boolean(m.isUpcoming);
-        if (filter === "recent") return !m.isUpcoming;
+      const allWindow = ((activeLeague && activeLeague.matches) ? activeLeague.matches : [])
+        .filter(m => isMatchInWindow(m.date));
+
+      const now = new Date();
+      const todayStr = getLocalDateStr(now);
+      const tomorrowStr = getLocalDateStr(new Date(now.getTime() + 86400000));
+
+      filteredMatches = allWindow.filter(m => {
+        const mDay = getLocalDateStr(new Date(m.date));
+        if (filter === "today") return mDay === todayStr;
+        if (filter === "tomorrow") return mDay === tomorrowStr;
         return true;
       });
 
       if (!filteredMatches.length) {
-        mSel.innerHTML = `<option value="">Sin partidos para este filtro en esta competición</option>`;
-        document.getElementById("statusMsg").textContent = "No hay partidos en este filtro para la liga seleccionada; cambia el estado a 'Todos' o elige otra competición.";
+        mSel.innerHTML = `<option value="">Sin partidos hoy o mañana en esta competición</option>`;
+        document.getElementById("statusMsg").textContent =
+          "No hay partidos programados para hoy ni mañana en esta competición; cambia el filtro o elige otra liga.";
         return;
       }
 
       mSel.innerHTML = filteredMatches.map((m, i) => {
-        const tag = m.isUpcoming ? "Próximo" : "Reciente";
+        const tag = getDayTag(m.date);
         return `<option value="${i}">[${tag}] ${m.homeTeam} vs ${m.awayTeam} — ${m.status}</option>`;
       }).join("");
       onMatchChange();
@@ -398,7 +438,7 @@
       recalculate();
 
       document.getElementById("statusMsg").textContent =
-        "Datos reales cargados. Ajusta capacidad, lesiones, motivación o cansancio si deseas refinar el pronóstico.";
+        "Mostrando solo partidos de hoy o mañana. Ajusta capacidad, lesiones, motivación o cansancio si deseas refinar el pronóstico.";
     }
 
     loadData();
