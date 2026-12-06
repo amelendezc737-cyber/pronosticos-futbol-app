@@ -102,7 +102,7 @@
     <header>
       <div>
         <h1>Pronósticos de Fútbol — Hoy y Mañana</h1>
-        <p id="lastSync">Cargando base de datos actualizada...</p>
+        <p id="lastSync">Cargando partidos de hoy y mañana...</p>
       </div>
       <a class="btn-live" href="https://futbollibrehoy.org/" target="_blank" rel="noopener noreferrer">
         Ver en Vivo (Fútbol Libre)
@@ -115,9 +115,9 @@
         <select id="leagueSelect" onchange="onLeagueChange()"></select>
       </div>
       <div>
-        <label for="filterSelect">Día</label>
+        <label for="filterSelect">Día / Estado</label>
         <select id="filterSelect" onchange="onLeagueChange()">
-          <option value="all">Hoy y Mañana</option>
+          <option value="both" selected>Hoy y Mañana</option>
           <option value="today">Solo Hoy</option>
           <option value="tomorrow">Solo Mañana</option>
         </select>
@@ -145,7 +145,7 @@
           <div id="awayName" class="team-name">Equipo Visitante</div>
         </div>
       </div>
-      <div id="statusMsg" class="status-note">Selecciona una competición y un partido.</div>
+      <div id="statusMsg" class="status-note">Mostrando partidos de la fecha actual y del día siguiente.</div>
     </section>
 
     <div class="grid-2">
@@ -220,9 +220,12 @@
     let filteredMatches = [];
     let activeMatch = null;
 
-    function getLocalDateStr(dateObj) {
+    function localDateKey(dateObj) {
       const parts = new Intl.DateTimeFormat("en-CA", {
-        timeZone: TZ, year: "numeric", month: "2-digit", day: "2-digit"
+        timeZone: TZ,
+        year: "numeric",
+        month: "2-digit",
+        day: "2-digit"
       }).formatToParts(dateObj);
       const y = parts.find(p => p.type === "year").value;
       const m = parts.find(p => p.type === "month").value;
@@ -230,24 +233,29 @@
       return `${y}-${m}-${d}`;
     }
 
-    function getDayTag(iso) {
-      if (!iso) return "Hoy/Mañana";
-      const matchDay = getLocalDateStr(new Date(iso));
+    function getTodayAndTomorrowKeys() {
       const now = new Date();
-      const todayStr = getLocalDateStr(now);
-      const tomorrowStr = getLocalDateStr(new Date(now.getTime() + 86400000));
-      if (matchDay === todayStr) return "Hoy";
-      if (matchDay === tomorrowStr) return "Mañana";
-      return matchDay;
+      const tomorrow = new Date(now.getTime() + 24 * 60 * 60 * 1000);
+      return {
+        todayKey: localDateKey(now),
+        tomorrowKey: localDateKey(tomorrow)
+      };
     }
 
-    function isMatchInWindow(iso) {
-      if (!iso) return false;
-      const matchDay = getLocalDateStr(new Date(iso));
-      const now = new Date();
-      const todayStr = getLocalDateStr(now);
-      const tomorrowStr = getLocalDateStr(new Date(now.getTime() + 86400000));
-      return matchDay === todayStr || matchDay === tomorrowStr;
+    function matchDayTag(iso) {
+      if (!iso) return null;
+      const d = new Date(iso);
+      if (isNaN(d.getTime())) return null;
+      const key = localDateKey(d);
+      const { todayKey, tomorrowKey } = getTodayAndTomorrowKeys();
+      if (key === todayKey) return "Hoy";
+      if (key === tomorrowKey) return "Mañana";
+      return null;
+    }
+
+    function leagueWindowMatches(league) {
+      const all = (league && league.matches) ? league.matches : [];
+      return all.filter(m => matchDayTag(m.date) !== null);
     }
 
     async function loadData() {
@@ -256,21 +264,21 @@
         if (!res.ok) throw new Error("Aún no se ha ejecutado el workflow de actualización.");
         db = await res.json();
 
+        const { todayKey, tomorrowKey } = getTodayAndTomorrowKeys();
         const updated = db.updatedAt
           ? new Date(db.updatedAt).toLocaleString("es-CO", { dateStyle: "medium", timeStyle: "short", timeZone: TZ })
           : "Reciente";
-        document.getElementById("lastSync").textContent = "Última actualización real: " + updated + " (COT)";
+        document.getElementById("lastSync").textContent =
+          `Ventana activa: ${todayKey} (Hoy) y ${tomorrowKey} (Mañana) · Actualizado: ${updated} (COT)`;
 
         const lSel = document.getElementById("leagueSelect");
         lSel.innerHTML = db.leagues.map((l, idx) => {
-          const count = (l.matches || []).filter(m => isMatchInWindow(m.date)).length;
-          return `<option value="${idx}">${l.name} (${count})</option>`;
+          const count = leagueWindowMatches(l).length;
+          return `<option value="${idx}">${l.name} (${count} hoy/mañana)</option>`;
         }).join("");
 
-        const firstWithMatches = db.leagues.findIndex(
-          l => (l.matches || []).some(m => isMatchInWindow(m.date))
-        );
-        lSel.value = firstWithMatches >= 0 ? String(firstWithMatches) : "0";
+        const firstWithWindow = db.leagues.findIndex(l => leagueWindowMatches(l).length > 0);
+        lSel.value = firstWithWindow >= 0 ? String(firstWithWindow) : "0";
         onLeagueChange();
       } catch (err) {
         document.getElementById("statusMsg").textContent =
@@ -291,18 +299,12 @@
       activeLeague = db.leagues[idx];
       const mSel = document.getElementById("matchSelect");
 
-      const allWindow = ((activeLeague && activeLeague.matches) ? activeLeague.matches : [])
-        .filter(m => isMatchInWindow(m.date));
-
-      const now = new Date();
-      const todayStr = getLocalDateStr(now);
-      const tomorrowStr = getLocalDateStr(new Date(now.getTime() + 86400000));
-
-      filteredMatches = allWindow.filter(m => {
-        const mDay = getLocalDateStr(new Date(m.date));
-        if (filter === "today") return mDay === todayStr;
-        if (filter === "tomorrow") return mDay === tomorrowStr;
-        return true;
+      const windowList = leagueWindowMatches(activeLeague);
+      filteredMatches = windowList.filter(m => {
+        const tag = matchDayTag(m.date);
+        if (filter === "today") return tag === "Hoy";
+        if (filter === "tomorrow") return tag === "Mañana";
+        return tag === "Hoy" || tag === "Mañana";
       });
 
       if (!filteredMatches.length) {
@@ -313,8 +315,8 @@
       }
 
       mSel.innerHTML = filteredMatches.map((m, i) => {
-        const tag = getDayTag(m.date);
-        return `<option value="${i}">[${tag}] ${m.homeTeam} vs ${m.awayTeam} — ${m.status}</option>`;
+        const dayLabel = matchDayTag(m.date);
+        return `<option value="${i}">[${dayLabel}] ${m.homeTeam} vs ${m.awayTeam} — ${m.status}</option>`;
       }).join("");
       onMatchChange();
     }
@@ -422,8 +424,9 @@
       activeMatch = filteredMatches[idx];
       if (!activeMatch) return;
 
+      const dayLabel = matchDayTag(activeMatch.date) || "Programado";
       document.getElementById("metaLeague").textContent = "Competición: " + activeLeague.name;
-      document.getElementById("metaSchedule").textContent = "Horario: " + formatDate(activeMatch.date);
+      document.getElementById("metaSchedule").textContent = `Horario (${dayLabel}): ` + formatDate(activeMatch.date);
       document.getElementById("metaVenue").textContent = "Estadio: " + activeMatch.venue;
       document.getElementById("homeName").textContent = activeMatch.homeTeam;
       document.getElementById("awayName").textContent = activeMatch.awayTeam;
@@ -438,7 +441,7 @@
       recalculate();
 
       document.getElementById("statusMsg").textContent =
-        "Mostrando solo partidos de hoy o mañana. Ajusta capacidad, lesiones, motivación o cansancio si deseas refinar el pronóstico.";
+        `Partido marcado como [${dayLabel}] según tu fecha actual. Ajusta los factores si deseas refinar el pronóstico.`;
     }
 
     loadData();
