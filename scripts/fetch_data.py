@@ -1,7 +1,7 @@
 import json
 import os
 import urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 LEAGUES = [
     {"slug": "col.1", "name": "Colombia — Categoría Primera A"},
@@ -22,10 +22,18 @@ LEAGUES = [
 
 HEADERS = {"User-Agent": "Mozilla/5.0"}
 
+
 def fetch_json(url):
     req = urllib.request.Request(url, headers=HEADERS)
     with urllib.request.urlopen(req, timeout=15) as resp:
         return json.loads(resp.read().decode("utf-8"))
+
+
+def score_value(raw_score):
+    if isinstance(raw_score, dict):
+        return raw_score.get("value", 0)
+    return raw_score if raw_score not in (None, "") else 0
+
 
 def get_team_last5(league_slug, team_id):
     url = f"https://site.api.espn.com/apis/site/v2/sports/soccer/{league_slug}/teams/{team_id}/schedule"
@@ -35,83 +43,118 @@ def get_team_last5(league_slug, team_id):
         completed = []
         for ev in events:
             comp = (ev.get("competitions") or [{}])[0]
-            status = comp.get("status", {}).get("type", {}).get("completed", False)
-            if status:
+            if comp.get("status", {}).get("type", {}).get("completed", False):
                 competitors = comp.get("competitors", [])
                 home = next((c for c in competitors if c.get("homeAway") == "home"), {})
                 away = next((c for c in competitors if c.get("homeAway") == "away"), {})
                 completed.append({
                     "date": ev.get("date", "")[:10],
                     "homeTeam": home.get("team", {}).get("displayName", ""),
-                    "homeId": home.get("team", {}).get("id", ""),
+                    "homeId": str(home.get("team", {}).get("id", "")),
                     "awayTeam": away.get("team", {}).get("displayName", ""),
-                    "awayId": away.get("team", {}).get("id", ""),
-                    "homeScore": home.get("score", {}).get("value", 0) if isinstance(home.get("score"), dict) else home.get("score", 0),
-                    "awayScore": away.get("score", {}).get("value", 0) if isinstance(away.get("score"), dict) else away.get("score", 0),
+                    "awayId": str(away.get("team", {}).get("id", "")),
+                    "homeScore": score_value(home.get("score")),
+                    "awayScore": score_value(away.get("score")),
                 })
         return completed[-5:][::-1]
     except Exception:
         return []
 
+
+def parse_events(raw_events, league_slug, seen_ids, cache_last5):
+    parsed = []
+    for ev in raw_events:
+        ev_id = str(ev.get("id", ""))
+        if ev_id and ev_id in seen_ids:
+            continue
+        if ev_id:
+            seen_ids.add(ev_id)
+
+        comp = (ev.get("competitions") or [{}])[0]
+        status_type = comp.get("status", {}).get("type", {})
+        is_completed = bool(status_type.get("completed", False))
+        competitors = comp.get("competitors", [])
+        home = next((c for c in competitors if c.get("homeAway") == "home"), {})
+        away = next((c for c in competitors if c.get("homeAway") == "away"), {})
+
+        h_team = home.get("team", {})
+        a_team = away.get("team", {})
+        h_id = str(h_team.get("id", ""))
+        a_id = str(a_team.get("id", ""))
+
+        if h_id and h_id not in cache_last5:
+            cache_last5[h_id] = get_team_last5(league_slug, h_id)
+        if a_id and a_id not in cache_last5:
+            cache_last5[a_id] = get_team_last5(league_slug, a_id)
+
+        h_last5 = cache_last5.get(h_id, [])
+        a_last5 = cache_last5.get(a_id, [])
+
+        h2h = [
+            m for m in h_last5
+            if (m["homeId"] == h_id and m["awayId"] == a_id) or (m["homeId"] == a_id and m["awayId"] == h_id)
+        ][:5]
+
+        parsed.append({
+            "id": ev_id,
+            "date": ev.get("date", ""),
+            "isUpcoming": not is_completed,
+            "status": status_type.get("shortDetail", "Programado"),
+            "venue": comp.get("venue", {}).get("fullName", "Estadio por confirmar"),
+            "homeTeam": h_team.get("displayName", "Local"),
+            "homeId": h_id,
+            "homeCrest": h_team.get("logo", ""),
+            "awayTeam": a_team.get("displayName", "Visitante"),
+            "awayId": a_id,
+            "awayCrest": a_team.get("logo", ""),
+            "homeLast5": h_last5,
+            "awayLast5": a_last5,
+            "h2h": h2h,
+        })
+    return parsed
+
+
 def main():
+    now_utc = datetime.now(timezone.utc)
+    start_str = now_utc.strftime("%Y%m%d")
+    end_str = (now_utc + timedelta(days=14)).strftime("%Y%m%d")
+
     output = {
-        "updatedAt": datetime.now(timezone.utc).isoformat(),
-        "leagues": []
+        "updatedAt": now_utc.isoformat(),
+        "leagues": [],
     }
 
     for lg in LEAGUES:
-        url = f"https://site.api.espn.com/apis/site/v2/sports/soccer/{lg['slug']}/scoreboard"
+        seen_ids = set()
+        cache_last5 = {}
         matches = []
         try:
-            data = fetch_json(url)
-            for ev in data.get("events", []):
-                comp = (ev.get("competitions") or [{}])[0]
-                competitors = comp.get("competitors", [])
-                home = next((c for c in competitors if c.get("homeAway") == "home"), {})
-                away = next((c for c in competitors if c.get("homeAway") == "away"), {})
+            today_data = fetch_json(
+                f"https://site.api.espn.com/apis/site/v2/sports/soccer/{lg['slug']}/scoreboard?limit=100"
+            )
+            matches.extend(parse_events(today_data.get("events", []), lg["slug"], seen_ids, cache_last5))
 
-                h_team = home.get("team", {})
-                a_team = away.get("team", {})
-                h_id = h_team.get("id", "")
-                a_id = a_team.get("id", "")
-
-                h_last5 = get_team_last5(lg["slug"], h_id) if h_id else []
-                a_last5 = get_team_last5(lg["slug"], a_id) if a_id else []
-
-                # H2H extraído de los partidos reales disponibles entre ambos
-                h2h = [
-                    m for m in h_last5
-                    if (m["homeId"] == h_id and m["awayId"] == a_id) or (m["homeId"] == a_id and m["awayId"] == h_id)
-                ][:5]
-
-                matches.append({
-                    "id": ev.get("id", ""),
-                    "date": ev.get("date", ""),
-                    "status": comp.get("status", {}).get("type", {}).get("shortDetail", "Programado"),
-                    "venue": comp.get("venue", {}).get("fullName", "Estadio por confirmar"),
-                    "homeTeam": h_team.get("displayName", "Local"),
-                    "homeId": h_id,
-                    "homeCrest": h_team.get("logo", ""),
-                    "awayTeam": a_team.get("displayName", "Visitante"),
-                    "awayId": a_id,
-                    "awayCrest": a_team.get("logo", ""),
-                    "homeLast5": h_last5,
-                    "awayLast5": a_last5,
-                    "h2h": h2h
-                })
+            range_data = fetch_json(
+                f"https://site.api.espn.com/apis/site/v2/sports/soccer/{lg['slug']}/scoreboard?dates={start_str}-{end_str}&limit=200"
+            )
+            matches.extend(parse_events(range_data.get("events", []), lg["slug"], seen_ids, cache_last5))
         except Exception as e:
             print(f"Aviso en {lg['slug']}: {e}")
+
+        upcoming = sorted([m for m in matches if m.get("isUpcoming")], key=lambda x: x.get("date", ""))
+        recent = sorted([m for m in matches if not m.get("isUpcoming")], key=lambda x: x.get("date", ""), reverse=True)
 
         output["leagues"].append({
             "slug": lg["slug"],
             "name": lg["name"],
-            "matches": matches
+            "matches": upcoming + recent,
         })
 
     os.makedirs("data", exist_ok=True)
     with open("data/matches.json", "w", encoding="utf-8") as f:
         json.dump(output, f, ensure_ascii=False, indent=2)
-    print("Archivo data/matches.json actualizado correctamente.")
+    print("Archivo data/matches.json actualizado con partidos próximos y recientes.")
+
 
 if __name__ == "__main__":
     main()
