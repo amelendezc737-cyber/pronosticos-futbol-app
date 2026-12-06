@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pronósticos de Fútbol — Datos Reales Sin API Key</title>
+  <style>
+    :root {
+      --bg: #000000;
+      --panel: #0c0f14;
+      --panel-2: #141922;
+      --border: #232b3b;
+      --text: #f3f4f6;
+      --muted: #9ca3af;
+      --accent: #22c55e;
+      --accent-2: #38bdf8;
+      --warn: #f59e0b;
+      --danger: #ef4444;
+    }
+    * { box-sizing: border-box; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      padding: 20px 14px 48px;
+    }
+    .app { max-width: 1120px; margin: 0 auto; }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    header h1 { margin: 0; font-size: 1.35rem; letter-spacing: 0.2px; }
+    header p { margin: 4px 0 0; color: var(--muted); font-size: 0.88rem; }
+    .btn-live {
+      background: var(--accent);
+      color: #041309;
+      font-weight: 700;
+      text-decoration: none;
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-size: 0.92rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      border: none;
+      cursor: pointer;
+    }
+    .btn-live:hover { filter: brightness(1.08); }
+    .btn-sec {
+      background: var(--panel-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 9px 14px;
+      border-radius: 10px;
+      font-size: 0.88rem;
+      cursor: pointer;
+    }
+    .btn-sec:hover { border-color: var(--accent-2); }
+
+    .selectors {
+      display: grid;
+      grid-template-columns: 1fr 1fr auto;
+      gap: 12px;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+      margin-bottom: 18px;
+      align-items: end;
+    }
+    @media (max-width: 820px) { .selectors { grid-template-columns: 1fr; } }
+    label { display: block; font-size: 0.82rem; color: var(--muted); margin-bottom: 6px; }
+    select, input[type="range"] {
+      width: 100%;
+      background: var(--bg);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 9px 11px;
+      font-size: 0.92rem;
+    }
+
+    .match-banner {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+      margin-bottom: 18px;
+    }
+    .meta-line {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-bottom: 14px;
+    }
+    .teams-row {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: center;
+      gap: 16px;
+      text-align: center;
+    }
+    .team-box {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+    }
+    .crest {
+      width: 68px;
+      height: 68px;
+      object-fit: contain;
+      background: var(--panel-2);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 6px;
+    }
+    .team-name { font-size: 1.1rem; font-weight: 700; }
+    .vs-pill {
+      background: var(--panel-2);
+      border: 1px solid var(--border);
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-weight: 700;
+      color: var(--accent-2);
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-bottom: 18px;
+    }
+    @media (max-width: 820px) { .grid-2 { grid-template-columns: 1fr; } }
+
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 18px;
+    }
+    .card h2 {
+      margin: 0 0 12px;
+      font-size: 1rem;
+      color: var(--accent-2);
+    }
+
+    .prob-bars { display: grid; gap: 10px; margin-bottom: 14px; }
+    .prob-item-head {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.9rem;
+      margin-bottom: 4px;
+    }
+    .track {
+      height: 12px;
+      background: var(--bg);
+      border-radius: 999px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+    .fill { height: 100%; transition: width 0.25s ease; }
+    .fill-home { background: var(--accent); }
+    .fill-draw { background: var(--warn); }
+    .fill-away { background: var(--accent-2); }
+
+    .goals-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 8px;
+    }
+    .goals-box strong { font-size: 1.2rem; color: var(--accent); }
+
+    .factor-row { margin-bottom: 12px; }
+    .factor-head {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.84rem;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+    .factor-head span { color: var(--text); font-weight: 600; }
+
+    .match-list { display: grid; gap: 8px; }
+    .match-item {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 8px 11px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      gap: 8px;
+    }
+    .badge {
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-weight: 700;
+      font-size: 0.76rem;
+    }
+    .b-w { background: rgba(34,197,94,0.18); color: #4ade80; }
+    .b-d { background: rgba(245,158,11,0.18); color: #fbbf24; }
+    .b-l { background: rgba(239,68,68,0.18); color: #f87171; }
+    .muted { color: var(--muted); font-size: 0.84rem; }
+    .status-note {
+      background: var(--panel-2);
+      border: 1px dashed var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-top: 14px;
+    }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <header>
+      <div>
+        <h1>Pronósticos de Fútbol — Fuentes Abiertas</h1>
+        <p>Sin API keys · Datos reales abiertos (TheSportsDB) + ajustes de contexto</p>
+      </div>
+      <div style="display:flex; gap:10px; flex-wrap:wrap;">
+        <a class="btn-live" href="https://futbollibrehoy.org/" target="_blank" rel="noopener noreferrer">
+          Ver en Vivo (Fútbol Libre)
+        </a>
+      </div>
+    </header>
+
+    <section class="selectors">
+      <div>
+        <label for="leagueSelect">Competición</label>
+        <select id="leagueSelect" onchange="onLeagueChange()"></select>
+      </div>
+      <div>
+        <label for="eventSelect">Partido programado o reciente</label>
+        <select id="eventSelect" onchange="onEventChange()"></select>
+      </div>
+      <button class="btn-sec" type="button" onclick="refreshCurrentLeague()">Actualizar datos</button>
+    </section>
+
+    <section class="match-banner">
+      <div class="meta-line">
+        <span id="metaLeague">Competición: —</span>
+        <span id="metaSchedule">Horario: —</span>
+        <span id="metaVenue">Estadio: —</span>
+      </div>
+      <div class="teams-row">
+        <div class="team-box">
+          <img id="homeCrest" class="crest" alt="Escudo Local" src="" />
+          <div id="homeName" class="team-name">Equipo Local</div>
+        </div>
+        <div class="vs-pill">VS</div>
+        <div class="team-box">
+          <img id="awayCrest" class="crest" alt="Escudo Visitante" src="" />
+          <div id="awayName" class="team-name">Equipo Visitante</div>
+        </div>
+      </div>
+      <div id="statusMsg" class="status-note">Cargando competiciones y partidos desde fuente abierta...</div>
+    </section>
+
+    <div class="grid-2">
+      <section class="card">
+        <h2>Probabilidades y Goles Probables</h2>
+        <div class="prob-bars">
+          <div>
+            <div class="prob-item-head">
+              <span id="lblHomeProb">Gana Local</span>
+              <strong id="valHomeProb">33%</strong>
+            </div>
+            <div class="track"><div id="barHomeProb" class="fill fill-home" style="width:33%"></div></div>
+          </div>
+          <div>
+            <div class="prob-item-head">
+              <span>Empate</span>
+              <strong id="valDrawProb">34%</strong>
+            </div>
+            <div class="track"><div id="barDrawProb" class="fill fill-draw" style="width:34%"></div></div>
+          </div>
+          <div>
+            <div class="prob-item-head">
+              <span id="lblAwayProb">Gana Visitante</span>
+              <strong id="valAwayProb">33%</strong>
+            </div>
+            <div class="track"><div id="barAwayProb" class="fill fill-away" style="width:33%"></div></div>
+          </div>
+        </div>
+
+        <div class="goals-box">
+          <div>
+            <div class="muted">Goles probables al final del encuentro</div>
+            <div id="goalsBreakdown" class="muted">Promedio estimado según forma y plantilla</div>
+          </div>
+          <strong id="expectedGoals">2.5 goles</strong>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Factores del Partido (Capacidad, Lesiones, Motivación, Cansancio)</h2>
+
+        <div class="factor-row">
+          <div class="factor-head">
+            <label style="margin:0">Capacidad futbolística (Local vs Visitante)</label>
+            <span id="vCap">0</span>
+          </div>
+          <input id="fCap" type="range" min="-25" max="25" value="0" oninput="recalculate()" />
+        </div>
+
+        <div class="factor-row">
+          <div class="factor-head">
+            <label style="margin:0">Impacto de lesiones (positivo favorece al Local)</label>
+            <span id="vInj">0</span>
+          </div>
+          <input id="fInj" type="range" min="-20" max="20" value="0" oninput="recalculate()" />
+        </div>
+
+        <div class="factor-row">
+          <div class="factor-head">
+            <label style="margin:0">Motivación / Urgencia del encuentro</label>
+            <span id="vMot">0</span>
+          </div>
+          <input id="fMot" type="range" min="-15" max="15" value="0" oninput="recalculate()" />
+        </div>
+
+        <div class="factor-row">
+          <div class="factor-head">
+            <label style="margin:0">Cansancio / Carga de partidos</label>
+            <span id="vFat">0</span>
+          </div>
+          <input id="fFat" type="range" min="-15" max="15" value="0" oninput="recalculate()" />
+        </div>
+      </section>
+    </div>
+
+    <div class="grid-2">
+      <section class="card">
+        <h2 id="titleLastHome">Últimos 5 Partidos — Local</h2>
+        <div id="listLastHome" class="match-list"><div class="muted">Sin datos cargados</div></div>
+      </section>
+
+      <section class="card">
+        <h2 id="titleLastAway">Últimos 5 Partidos — Visitante</h2>
+        <div id="listLastAway" class="match-list"><div class="muted">Sin datos cargados</div></div>
+      </section>
+    </div>
+
+    <section class="card">
+      <h2>Últimos 5 Enfrentamientos Entre Ambos (H2H)</h2>
+      <div id="listH2H" class="match-list"><div class="muted">Selecciona un partido para ver enfrentamientos previos</div></div>
+    </section>
+  </div>
+
+  <script>
+    // IDs de competiciones en TheSportsDB (fuente abierta gratuita sin clave)
+    const LEAGUES = [
+      { id: "4422", name: "Colombia — Categoría Primera A" },
+      { id: "4406", name: "Argentina — Liga Profesional" },
+      { id: "4351", name: "Brasil — Série A" },
+      { id: "4328", name: "Inglaterra — Premier League" },
+      { id: "4335", name: "España — LaLiga" },
+      { id: "4332", name: "Italia — Serie A" },
+      { id: "4331", name: "Alemania — Bundesliga" },
+      { id: "4334", name: "Francia — Ligue 1" },
+      { id: "4350", name: "México — Liga MX" },
+      { id: "4480", name: "UEFA — Champions League" },
+      { id: "4481", name: "UEFA — Europa League" },
+      { id: "4920", name: "Eliminatorias Mundialistas (CONMEBOL)" },
+      { id: "4523", name: "Eurocopa" },
+      { id: "4524", name: "Copa América" }
+    ];
+
+    const API_BASE = "https://www.thesportsdb.com/api/v1/json/3";
+    let currentEvents = [];
+    let teamCache = {};
+    let lastMatchesCache = {};
+    let currentMatchData = {
+      homeTeam: "Equipo Local",
+      awayTeam: "Equipo Visitante",
+      homeId: null,
+      awayId: null,
+      homeLast5: [],
+      awayLast5: [],
+      h2h: []
+    };
+
+    function initSelectors() {
+      const sel = document.getElementById("leagueSelect");
+      sel.innerHTML = LEAGUES.map(l => `<option value="${l.id}">${l.name}</option>`).join("");
+      onLeagueChange();
+    }
+
+    async function fetchJson(url) {
+      const res = await fetch(url);
+      if (!res.ok) throw new Error("Error HTTP " + res.status);
+      return res.json();
+    }
+
+    function formatSchedule(dateStr, timeStr) {
+      if (!dateStr) return "Horario por confirmar";
+      const iso = timeStr ? `${dateStr}T${timeStr}Z` : `${dateStr}T12:00:00Z`;
+      const d = new Date(iso);
+      if (isNaN(d.getTime())) return `${dateStr} ${timeStr || ""}`.trim();
+      return d.toLocaleString("es-CO", {
+        dateStyle: "medium",
+        timeStyle: "short",
+        timeZone: "America/Bogota"
+      }) + " (COT)";
+    }
+
+    async function onLeagueChange() {
+      const leagueId = document.getElementById("leagueSelect").value;
+      const leagueObj = LEAGUES.find(l => l.id === leagueId);
+      document.getElementById("metaLeague").textContent = "Competición: " + (leagueObj ? leagueObj.name : leagueId);
+      document.getElementById("statusMsg").textContent = "Consultando partidos de la competición en fuente abierta...";
+
+      try {
+        const [nextData, pastData] = await Promise.all([
+          fetchJson(`${API_BASE}/eventsnextleague.php?id=${leagueId}`).catch(() => ({ events: [] })),
+          fetchJson(`${API_BASE}/eventspastleague.php?id=${leagueId}`).catch(() => ({ events: [] }))
+        ]);
+
+        const nextEvents = (nextData.events || []).map(e => ({ ...e, _tag: "Próximo" }));
+        const pastEvents = (pastData.events || []).slice(0, 15).map(e => ({ ...e, _tag: "Reciente" }));
+        currentEvents = [...nextEvents, ...pastEvents];
+
+        const evSel = document.getElementById("eventSelect");
+        if (!currentEvents.length) {
+          evSel.innerHTML = `<option value="">No hay partidos listados en esta fuente abierta ahora</option>`;
+          document.getElementById("statusMsg").textContent =
+            "La fuente abierta no devolvió partidos activos para esta liga en este momento. Prueba otra competición o pulsa Actualizar datos.";
+          return;
+        }
+
+        evSel.innerHTML = currentEvents.map((ev, idx) =>
+          `<option value="${idx}">[${ev._tag}] ${ev.strHomeTeam} vs ${ev.strAwayTeam} (${ev.dateEvent || ""})</option>`
+        ).join("");
+
+        await onEventChange();
+      } catch (err) {
+        document.getElementById("statusMsg").textContent =
+          "No se pudo conectar con la fuente abierta en este momento (" + err.message + ").";
+      }
+    }
+
+    async function refreshCurrentLeague() {
+      teamCache = {};
+      lastMatchesCache = {};
+      await onLeagueChange();
+    }
+
+    async function getTeamDetails(teamId, fallbackName) {
+      if (!teamId) return { strBadge: "", strTeam: fallbackName };
+      if (teamCache[teamId]) return teamCache[teamId];
+      try {
+        const data = await fetchJson(`${API_BASE}/lookupteam.php?id=${teamId}`);
+        const t = (data.teams && data.teams[0]) || { strBadge: "", strTeam: fallbackName };
+        teamCache[teamId] = t;
+        return t;
+      } catch {
+        return { strBadge: "", strTeam: fallbackName };
+      }
+    }
+
+    async function getTeamLast5(teamId) {
+      if (!teamId) return [];
+      if (lastMatchesCache[teamId]) return lastMatchesCache[teamId];
+      try {
+        const data = await fetchJson(`${API_BASE}/eventslast.php?id=${teamId}`);
+        const list = (data.results || []).slice(0, 5);
+        lastMatchesCache[teamId] = list;
+        return list;
+      } catch {
+        return [];
+      }
+    }
+
+    async function getH2H(homeId, awayId, homeLast5) {
+      try {
+        const data = await fetchJson(`${API_BASE}/eventsh2h.php?h2h=${homeId}_${awayId}`);
+        if (Array.isArray(data.event) && data.event.length) {
+          return data.event.slice(0, 5);
+        }
+      } catch {}
+      // Respaldo: filtrar encuentros entre ambos dentro de los partidos recientes disponibles
+      return homeLast5.filter(m =>
+        (m.idHomeTeam === homeId && m.idAwayTeam === awayId) ||
+        (m.idHomeTeam === awayId && m.idAwayTeam === homeId)
+      ).slice(0, 5);
+    }
+
+    function outcomeForTeam(match, teamId) {
+      const hg = Number(match.intHomeScore);
+      const ag = Number(match.intAwayScore);
+      if (Number.isNaN(hg) || Number.isNaN(ag)) return { label: "—", cls: "b-d", score: "Pendiente", goals: 0 };
+      const isHome = match.idHomeTeam === teamId;
+      const gf = isHome ? hg : ag;
+      const ga = isHome ? ag : hg;
+      let label = "E", cls = "b-d";
+      if (gf > ga) { label = "V"; cls = "b-w"; }
+      else if (gf < ga) { label = "D"; cls = "b-l"; }
+      return { label, cls, score: `${hg} - ${ag}`, goals: hg + ag };
+    }
+
+    function renderLast5(containerId, matches, teamId) {
+      const box = document.getElementById(containerId);
+      if (!matches.length) {
+        box.innerHTML = `<div class="muted">Sin resultados previos disponibles en la fuente abierta.</div>`;
+        return;
+      }
+      box.innerHTML = matches.map(m => {
+        const res = outcomeForTeam(m, teamId);
+        return `
+          <div class="match-item">
+            <span><strong>${m.strHomeTeam}</strong> vs <strong>${m.strAwayTeam}</strong> <span class="muted">(${m.dateEvent || ""})</span></span>
+            <span><strong>${res.score}</strong> <span class="badge ${res.cls}">${res.label}</span></span>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function renderH2H(matches) {
+      const box = document.getElementById("listH2H");
+      if (!matches.length) {
+        box.innerHTML = `<div class="muted">No hay enfrentamientos directos previos registrados en esta fuente.</div>`;
+        return;
+      }
+      box.innerHTML = matches.map(m => {
+        const hg = m.intHomeScore ?? "-";
+        const ag = m.intAwayScore ?? "-";
+        return `
+          <div class="match-item">
+            <span><strong>${m.strHomeTeam}</strong> vs <strong>${m.strAwayTeam}</strong> <span class="muted">(${m.dateEvent || ""})</span></span>
+            <strong>${hg} - ${ag}</strong>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function formScore(matches, teamId) {
+      if (!matches.length) return 0;
+      let pts = 0;
+      for (const m of matches) {
+        const r = outcomeForTeam(m, teamId);
+        if (r.label === "V") pts += 3;
+        else if (r.label === "E") pts += 1;
+      }
+      // Máximo 15 puntos en 5 partidos -> normalizado de -15 a +15
+      return ((pts - 7.5) / 7.5) * 15;
+    }
+
+    function avgGoals(matches) {
+      const valid = matches.filter(m => m.intHomeScore !== null && m.intAwayScore !== null && m.intHomeScore !== "" && m.intAwayScore !== "");
+      if (!valid.length) return null;
+      const sum = valid.reduce((acc, m) => acc + Number(m.intHomeScore) + Number(m.intAwayScore), 0);
+      return sum / valid.length;
+    }
+
+    function recalculate() {
+      const cap = Number(document.getElementById("fCap").value);
+      const inj = Number(document.getElementById("fInj").value);
+      const mot = Number(document.getElementById("fMot").value);
+      const fat = Number(document.getElementById("fFat").value);
+
+      document.getElementById("vCap").textContent = (cap > 0 ? "+" : "") + cap;
+      document.getElementById("vInj").textContent = (inj > 0 ? "+" : "") + inj;
+      document.getElementById("vMot").textContent = (mot > 0 ? "+" : "") + mot;
+      document.getElementById("vFat").textContent = (fat > 0 ? "+" : "") + fat;
+
+      const fHome = formScore(currentMatchData.homeLast5, currentMatchData.homeId);
+      const fAway = formScore(currentMatchData.awayLast5, currentMatchData.awayId);
+      const formDiff = fHome - fAway;
+
+      // Ventaja local moderada + forma reciente + factores del usuario
+      const advantage = 6 + formDiff + cap + inj + mot + fat;
+
+      let pHome = 36 + advantage * 0.85;
+      let pAway = 32 - advantage * 0.85;
+      let pDraw = 32 - Math.abs(advantage) * 0.35;
+
+      pHome = Math.max(8, Math.min(82, pHome));
+      pAway = Math.max(8, Math.min(82, pAway));
+      pDraw = Math.max(10, Math.min(45, pDraw));
+
+      const total = pHome + pAway + pDraw;
+      const rHome = Math.round((pHome / total) * 100);
+      const rAway = Math.round((pAway / total) * 100);
+      const rDraw = Math.max(0, 100 - rHome - rAway);
+
+      document.getElementById("lblHomeProb").textContent = `Gana ${currentMatchData.homeTeam}`;
+      document.getElementById("lblAwayProb").textContent = `Gana ${currentMatchData.awayTeam}`;
+      document.getElementById("valHomeProb").textContent = `${rHome}%`;
+      document.getElementById("valDrawProb").textContent = `${rDraw}%`;
+      document.getElementById("valAwayProb").textContent = `${rAway}%`;
+
+      document.getElementById("barHomeProb").style.width = `${rHome}%`;
+      document.getElementById("barDrawProb").style.width = `${rDraw}%`;
+      document.getElementById("barAwayProb").style.width = `${rAway}%`;
+
+      const avgH = avgGoals(currentMatchData.homeLast5);
+      const avgA = avgGoals(currentMatchData.awayLast5);
+      const avgH2H = avgGoals(currentMatchData.h2h);
+
+      const availableAvgs = [avgH, avgA, avgH2H].filter(x => x !== null);
+      const baseGoals = availableAvgs.length
+        ? availableAvgs.reduce((a, b) => a + b, 0) / availableAvgs.length
+        : 2.5;
+
+      const estGoals = Math.max(0.5, Math.min(6.0, baseGoals)).toFixed(1);
+      document.getElementById("expectedGoals").textContent = `${estGoals} goles`;
+      document.getElementById("goalsBreakdown").textContent = availableAvgs.length
+        ? `Basado en promedio real de partidos recientes/H2H (${baseGoals.toFixed(2)})`
+        : "Sin historial de goles en la fuente; referencia neutra (2.5)";
+    }
+
+    async function onEventChange() {
+      const idx = Number(document.getElementById("eventSelect").value);
+      const ev = currentEvents[idx];
+      if (!ev) return;
+
+      const homeName = ev.strHomeTeam || "Equipo Local";
+      const awayName = ev.strAwayTeam || "Equipo Visitante";
+      const homeId = ev.idHomeTeam;
+      const awayId = ev.idAwayTeam;
+
+      document.getElementById("homeName").textContent = homeName;
+      document.getElementById("awayName").textContent = awayName;
+      document.getElementById("metaSchedule").textContent = "Horario: " + formatSchedule(ev.dateEvent, ev.strTime);
+      document.getElementById("metaVenue").textContent = "Estadio: " + (ev.strVenue || "Por confirmar");
+      document.getElementById("titleLastHome").textContent = `Últimos 5 Partidos — ${homeName}`;
+      document.getElementById("titleLastAway").textContent = `Últimos 5 Partidos — ${awayName}`;
+      document.getElementById("statusMsg").textContent = "Cargando escudos, últimos 5 partidos y enfrentamientos directos...";
+
+      const [homeInfo, awayInfo, homeLast5, awayLast5] = await Promise.all([
+        getTeamDetails(homeId, homeName),
+        getTeamDetails(awayId, awayName),
+        getTeamLast5(homeId),
+        getTeamLast5(awayId)
+      ]);
+
+      const h2h = await getH2H(homeId, awayId, homeLast5);
+
+      document.getElementById("homeCrest").src = homeInfo.strBadge || "";
+      document.getElementById("awayCrest").src = awayInfo.strBadge || "";
+
+      currentMatchData = { homeTeam: homeName, awayTeam: awayName, homeId, awayId, homeLast5, awayLast5, h2h };
+
+      renderLast5("listLastHome", homeLast5, homeId);
+      renderLast5("listLastAway", awayLast5, awayId);
+      renderH2H(h2h);
+      recalculate();
+
+      document.getElementById("statusMsg").textContent =
+        "Listo: últimos 5 partidos, H2H y escudos consultados desde fuente abierta. Ajusta los controles de capacidad, lesiones, motivación o cansancio si deseas refinar el cálculo.";
+    }
+
+    initSelectors();
+  </script>
+</body>
+</html>
