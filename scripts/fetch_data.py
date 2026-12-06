@@ -2,6 +2,7 @@ import json
 import os
 import urllib.request
 from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
 
 LEAGUES = [
     {"slug": "col.1", "name": "Colombia — Categoría Primera A"},
@@ -21,6 +22,7 @@ LEAGUES = [
 ]
 
 HEADERS = {"User-Agent": "Mozilla/5.0"}
+LOCAL_TZ = ZoneInfo("America/Bogota")
 
 
 def fetch_json(url):
@@ -61,12 +63,28 @@ def get_team_last5(league_slug, team_id):
         return []
 
 
-def parse_events(raw_events, league_slug, seen_ids, cache_last5):
+def is_today_or_tomorrow(iso_date_str, allowed_dates):
+    if not iso_date_str:
+        return False
+    try:
+        dt_utc = datetime.fromisoformat(iso_date_str.replace("Z", "+00:00"))
+        local_day = dt_utc.astimezone(LOCAL_TZ).strftime("%Y-%m-%d")
+        return local_day in allowed_dates
+    except Exception:
+        return False
+
+
+def parse_events(raw_events, league_slug, seen_ids, cache_last5, allowed_dates):
     parsed = []
     for ev in raw_events:
         ev_id = str(ev.get("id", ""))
         if ev_id and ev_id in seen_ids:
             continue
+
+        ev_date = ev.get("date", "")
+        if not is_today_or_tomorrow(ev_date, allowed_dates):
+            continue
+
         if ev_id:
             seen_ids.add(ev_id)
 
@@ -102,7 +120,7 @@ def parse_events(raw_events, league_slug, seen_ids, cache_last5):
 
         parsed.append({
             "id": ev_id,
-            "date": ev.get("date", ""),
+            "date": ev_date,
             "isUpcoming": is_upcoming,
             "status": status_type.get("shortDetail", "Programado"),
             "venue": comp.get("venue", {}).get("fullName", "Estadio por confirmar"),
@@ -120,9 +138,16 @@ def parse_events(raw_events, league_slug, seen_ids, cache_last5):
 
 
 def main():
-    now_utc = datetime.now(timezone.utc)
+    now_local = datetime.now(LOCAL_TZ)
+    today_local = now_local.date()
+    tomorrow_local = today_local + timedelta(days=1)
+
+    target_days = [today_local, tomorrow_local]
+    allowed_dates = {d.strftime("%Y-%m-%d") for d in target_days}
+
     output = {
-        "updatedAt": now_utc.isoformat(),
+        "updatedAt": datetime.now(timezone.utc).isoformat(),
+        "windowDates": sorted(list(allowed_dates)),
         "leagues": [],
     }
 
@@ -131,37 +156,30 @@ def main():
         cache_last5 = {}
         matches = []
 
-        try:
-            today_data = fetch_json(
-                f"https://site.api.espn.com/apis/site/v2/sports/soccer/{lg['slug']}/scoreboard"
-            )
-            matches.extend(parse_events(today_data.get("events", []), lg["slug"], seen_ids, cache_last5))
-        except Exception as e:
-            print(f"Aviso scoreboard en {lg['slug']}: {e}")
-
-        for offset in range(1, 15):
-            day_str = (now_utc + timedelta(days=offset)).strftime("%Y%m%d")
+        for day_obj in target_days:
+            ymd = day_obj.strftime("%Y%m%d")
             try:
                 day_data = fetch_json(
-                    f"https://site.api.espn.com/apis/site/v2/sports/soccer/{lg['slug']}/scoreboard?dates={day_str}"
+                    f"https://site.api.espn.com/apis/site/v2/sports/soccer/{lg['slug']}/scoreboard?dates={ymd}"
                 )
-                matches.extend(parse_events(day_data.get("events", []), lg["slug"], seen_ids, cache_last5))
-            except Exception:
-                continue
+                matches.extend(
+                    parse_events(day_data.get("events", []), lg["slug"], seen_ids, cache_last5, allowed_dates)
+                )
+            except Exception as e:
+                print(f"Aviso en {lg['slug']} ({ymd}): {e}")
 
-        upcoming = sorted([m for m in matches if m.get("isUpcoming")], key=lambda x: x.get("date", ""))
-        recent = sorted([m for m in matches if not m.get("isUpcoming")], key=lambda x: x.get("date", ""), reverse=True)
+        matches.sort(key=lambda x: x.get("date", ""))
 
         output["leagues"].append({
             "slug": lg["slug"],
             "name": lg["name"],
-            "matches": upcoming + recent,
+            "matches": matches,
         })
 
     os.makedirs("data", exist_ok=True)
     with open("data/matches.json", "w", encoding="utf-8") as f:
         json.dump(output, f, ensure_ascii=False, indent=2)
-    print("Archivo data/matches.json actualizado correctamente.")
+    print("Archivo data/matches.json actualizado solo con partidos de hoy y mañana.")
 
 
 if __name__ == "__main__":
