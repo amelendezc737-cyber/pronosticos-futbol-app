@@ -1,130 +1,10 @@
 {
-  "updatedAt": "2026-12-07T01:40:24.184085+00:00",
+  "updatedAt": "2026-12-07T14:33:07.506400+00:00",
   "leagues": [
     {
       "slug": "col.1",
       "name": "Colombia — Categoría Primera A",
       "matches": [
-        {
-          "id": "401937614",
-          "date": "2026-12-07T00:00Z",
-          "isUpcoming": true,
-          "status": "80'",
-          "venue": "Palogrande",
-          "homeTeam": "Once Caldas",
-          "homeId": "2919",
-          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/2919.png",
-          "awayTeam": "Independiente Santa Fe",
-          "awayId": "5488",
-          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/5488.png",
-          "homeLast5": [
-            {
-              "date": "2026-01-19",
-              "homeTeam": "Cúcuta Deportivo",
-              "homeId": "6101",
-              "awayTeam": "Once Caldas",
-              "awayId": "2919",
-              "homeScore": 1.0,
-              "awayScore": 2.0
-            },
-            {
-              "date": "2026-01-26",
-              "homeTeam": "Once Caldas",
-              "homeId": "2919",
-              "awayTeam": "Independiente Santa Fe",
-              "awayId": "5488",
-              "homeScore": 1.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-01-30",
-              "homeTeam": "América de Cali",
-              "homeId": "8109",
-              "awayTeam": "Once Caldas",
-              "awayId": "2919",
-              "homeScore": 1.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-02-01",
-              "homeTeam": "Once Caldas",
-              "homeId": "2919",
-              "awayTeam": "Jaguares de Córdoba",
-              "awayId": "10309",
-              "homeScore": 1.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-02-08",
-              "homeTeam": "Alianza FC",
-              "homeId": "9761",
-              "awayTeam": "Once Caldas",
-              "awayId": "2919",
-              "homeScore": 1.0,
-              "awayScore": 1.0
-            }
-          ],
-          "awayLast5": [
-            {
-              "date": "2026-01-19",
-              "homeTeam": "Independiente Santa Fe",
-              "homeId": "5488",
-              "awayTeam": "Águilas Doradas",
-              "awayId": "9762",
-              "homeScore": 1.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-01-26",
-              "homeTeam": "Once Caldas",
-              "homeId": "2919",
-              "awayTeam": "Independiente Santa Fe",
-              "awayId": "5488",
-              "homeScore": 1.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-01-28",
-              "homeTeam": "Independiente Santa Fe",
-              "homeId": "5488",
-              "awayTeam": "Deportivo Pereira",
-              "awayId": "5486",
-              "homeScore": 2.0,
-              "awayScore": 2.0
-            },
-            {
-              "date": "2026-01-31",
-              "homeTeam": "Boyacá Chicó FC",
-              "homeId": "5480",
-              "awayTeam": "Independiente Santa Fe",
-              "awayId": "5488",
-              "homeScore": 0.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-02-07",
-              "homeTeam": "Fortaleza CEIF",
-              "homeId": "4928",
-              "awayTeam": "Independiente Santa Fe",
-              "awayId": "5488",
-              "homeScore": 1.0,
-              "awayScore": 1.0
-            }
-          ],
-          "h2h": [
-            {
-              "date": "2026-01-26",
-              "homeTeam": "Once Caldas",
-              "homeId": "2919",
-              "awayTeam": "Independiente Santa Fe",
-              "awayId": "5488",
-              "homeScore": 1.0,
-              "awayScore": 1.0
-            }
-          ],
-          "forebetPred": null,
-          "forebetScore": null
-        },
         {
           "id": "401937811",
           "date": "2026-12-09T01:15Z",
@@ -576,6 +456,126 @@
           "forebetScore": null
         },
         {
+          "id": "401937614",
+          "date": "2026-12-07T00:00Z",
+          "isUpcoming": false,
+          "status": "FT",
+          "venue": "Palogrande",
+          "homeTeam": "Once Caldas",
+          "homeId": "2919",
+          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/2919.png",
+          "awayTeam": "Independiente Santa Fe",
+          "awayId": "5488",
+          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/5488.png",
+          "homeLast5": [
+            {
+              "date": "2026-01-19",
+              "homeTeam": "Cúcuta Deportivo",
+              "homeId": "6101",
+              "awayTeam": "Once Caldas",
+              "awayId": "2919",
+              "homeScore": 1.0,
+              "awayScore": 2.0
+            },
+            {
+              "date": "2026-01-26",
+              "homeTeam": "Once Caldas",
+              "homeId": "2919",
+              "awayTeam": "Independiente Santa Fe",
+              "awayId": "5488",
+              "homeScore": 1.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-01-30",
+              "homeTeam": "América de Cali",
+              "homeId": "8109",
+              "awayTeam": "Once Caldas",
+              "awayId": "2919",
+              "homeScore": 1.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-02-01",
+              "homeTeam": "Once Caldas",
+              "homeId": "2919",
+              "awayTeam": "Jaguares de Córdoba",
+              "awayId": "10309",
+              "homeScore": 1.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-02-08",
+              "homeTeam": "Alianza FC",
+              "homeId": "9761",
+              "awayTeam": "Once Caldas",
+              "awayId": "2919",
+              "homeScore": 1.0,
+              "awayScore": 1.0
+            }
+          ],
+          "awayLast5": [
+            {
+              "date": "2026-01-19",
+              "homeTeam": "Independiente Santa Fe",
+              "homeId": "5488",
+              "awayTeam": "Águilas Doradas",
+              "awayId": "9762",
+              "homeScore": 1.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-01-26",
+              "homeTeam": "Once Caldas",
+              "homeId": "2919",
+              "awayTeam": "Independiente Santa Fe",
+              "awayId": "5488",
+              "homeScore": 1.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-01-28",
+              "homeTeam": "Independiente Santa Fe",
+              "homeId": "5488",
+              "awayTeam": "Deportivo Pereira",
+              "awayId": "5486",
+              "homeScore": 2.0,
+              "awayScore": 2.0
+            },
+            {
+              "date": "2026-01-31",
+              "homeTeam": "Boyacá Chicó FC",
+              "homeId": "5480",
+              "awayTeam": "Independiente Santa Fe",
+              "awayId": "5488",
+              "homeScore": 0.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-02-07",
+              "homeTeam": "Fortaleza CEIF",
+              "homeId": "4928",
+              "awayTeam": "Independiente Santa Fe",
+              "awayId": "5488",
+              "homeScore": 1.0,
+              "awayScore": 1.0
+            }
+          ],
+          "h2h": [
+            {
+              "date": "2026-01-26",
+              "homeTeam": "Once Caldas",
+              "homeId": "2919",
+              "awayTeam": "Independiente Santa Fe",
+              "awayId": "5488",
+              "homeScore": 1.0,
+              "awayScore": 1.0
+            }
+          ],
+          "forebetPred": null,
+          "forebetScore": null
+        },
+        {
           "id": "401937613",
           "date": "2026-12-06T23:30Z",
           "isUpcoming": false,
@@ -694,8 +694,8 @@
         {
           "id": "401937487",
           "date": "2026-12-07T01:00Z",
-          "isUpcoming": true,
-          "status": "41'",
+          "isUpcoming": false,
+          "status": "FT",
           "venue": "Gigante de Arroyito",
           "homeTeam": "Rosario Central",
           "homeId": "17",
@@ -3155,8 +3155,8 @@
         {
           "id": "401931987",
           "date": "2026-12-07T02:07Z",
-          "isUpcoming": true,
-          "status": "Scheduled",
+          "isUpcoming": false,
+          "status": "FT",
           "venue": "Estadio Akron",
           "homeTeam": "Guadalajara",
           "homeId": "219",
