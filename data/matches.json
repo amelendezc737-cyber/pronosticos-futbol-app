@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T14:33:07.506400+00:00",
+  "updatedAt": "2026-12-08T04:45:12.658916+00:00",
   "leagues": [
     {
       "slug": "col.1",
@@ -454,464 +454,13 @@
           "h2h": [],
           "forebetPred": null,
           "forebetScore": null
-        },
-        {
-          "id": "401937614",
-          "date": "2026-12-07T00:00Z",
-          "isUpcoming": false,
-          "status": "FT",
-          "venue": "Palogrande",
-          "homeTeam": "Once Caldas",
-          "homeId": "2919",
-          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/2919.png",
-          "awayTeam": "Independiente Santa Fe",
-          "awayId": "5488",
-          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/5488.png",
-          "homeLast5": [
-            {
-              "date": "2026-01-19",
-              "homeTeam": "Cúcuta Deportivo",
-              "homeId": "6101",
-              "awayTeam": "Once Caldas",
-              "awayId": "2919",
-              "homeScore": 1.0,
-              "awayScore": 2.0
-            },
-            {
-              "date": "2026-01-26",
-              "homeTeam": "Once Caldas",
-              "homeId": "2919",
-              "awayTeam": "Independiente Santa Fe",
-              "awayId": "5488",
-              "homeScore": 1.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-01-30",
-              "homeTeam": "América de Cali",
-              "homeId": "8109",
-              "awayTeam": "Once Caldas",
-              "awayId": "2919",
-              "homeScore": 1.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-02-01",
-              "homeTeam": "Once Caldas",
-              "homeId": "2919",
-              "awayTeam": "Jaguares de Córdoba",
-              "awayId": "10309",
-              "homeScore": 1.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-02-08",
-              "homeTeam": "Alianza FC",
-              "homeId": "9761",
-              "awayTeam": "Once Caldas",
-              "awayId": "2919",
-              "homeScore": 1.0,
-              "awayScore": 1.0
-            }
-          ],
-          "awayLast5": [
-            {
-              "date": "2026-01-19",
-              "homeTeam": "Independiente Santa Fe",
-              "homeId": "5488",
-              "awayTeam": "Águilas Doradas",
-              "awayId": "9762",
-              "homeScore": 1.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-01-26",
-              "homeTeam": "Once Caldas",
-              "homeId": "2919",
-              "awayTeam": "Independiente Santa Fe",
-              "awayId": "5488",
-              "homeScore": 1.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-01-28",
-              "homeTeam": "Independiente Santa Fe",
-              "homeId": "5488",
-              "awayTeam": "Deportivo Pereira",
-              "awayId": "5486",
-              "homeScore": 2.0,
-              "awayScore": 2.0
-            },
-            {
-              "date": "2026-01-31",
-              "homeTeam": "Boyacá Chicó FC",
-              "homeId": "5480",
-              "awayTeam": "Independiente Santa Fe",
-              "awayId": "5488",
-              "homeScore": 0.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-02-07",
-              "homeTeam": "Fortaleza CEIF",
-              "homeId": "4928",
-              "awayTeam": "Independiente Santa Fe",
-              "awayId": "5488",
-              "homeScore": 1.0,
-              "awayScore": 1.0
-            }
-          ],
-          "h2h": [
-            {
-              "date": "2026-01-26",
-              "homeTeam": "Once Caldas",
-              "homeId": "2919",
-              "awayTeam": "Independiente Santa Fe",
-              "awayId": "5488",
-              "homeScore": 1.0,
-              "awayScore": 1.0
-            }
-          ],
-          "forebetPred": null,
-          "forebetScore": null
-        },
-        {
-          "id": "401937613",
-          "date": "2026-12-06T23:30Z",
-          "isUpcoming": false,
-          "status": "FT",
-          "venue": "Atanasio Girardot",
-          "homeTeam": "Independiente Medellín",
-          "homeId": "2690",
-          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/2690.png",
-          "awayTeam": "Atlético Nacional",
-          "awayId": "5264",
-          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/5264.png",
-          "homeLast5": [
-            {
-              "date": "2026-01-18",
-              "homeTeam": "Deportivo Pasto",
-              "homeId": "5485",
-              "awayTeam": "Independiente Medellín",
-              "awayId": "2690",
-              "homeScore": 1.0,
-              "awayScore": 0.0
-            },
-            {
-              "date": "2026-01-24",
-              "homeTeam": "Deportivo Cali",
-              "homeId": "2672",
-              "awayTeam": "Independiente Medellín",
-              "awayId": "2690",
-              "homeScore": 3.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-01-28",
-              "homeTeam": "Independiente Medellín",
-              "homeId": "2690",
-              "awayTeam": "Deportes Tolima",
-              "awayId": "5489",
-              "homeScore": 2.0,
-              "awayScore": 2.0
-            },
-            {
-              "date": "2026-02-02",
-              "homeTeam": "Millonarios",
-              "homeId": "5484",
-              "awayTeam": "Independiente Medellín",
-              "awayId": "2690",
-              "homeScore": 0.0,
-              "awayScore": 0.0
-            },
-            {
-              "date": "2026-02-07",
-              "homeTeam": "Independiente Medellín",
-              "homeId": "2690",
-              "awayTeam": "Internacional de Bogotá",
-              "awayId": "7445",
-              "homeScore": 1.0,
-              "awayScore": 2.0
-            }
-          ],
-          "awayLast5": [
-            {
-              "date": "2026-01-17",
-              "homeTeam": "Atlético Nacional",
-              "homeId": "5264",
-              "awayTeam": "Boyacá Chicó FC",
-              "awayId": "5480",
-              "homeScore": 4.0,
-              "awayScore": 0.0
-            },
-            {
-              "date": "2026-02-05",
-              "homeTeam": "Atlético Nacional",
-              "homeId": "5264",
-              "awayTeam": "América de Cali",
-              "awayId": "8109",
-              "homeScore": 2.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-02-13",
-              "homeTeam": "Atlético Nacional",
-              "homeId": "5264",
-              "awayTeam": "Fortaleza CEIF",
-              "awayId": "4928",
-              "homeScore": 4.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-02-15",
-              "homeTeam": "Deportivo Cali",
-              "homeId": "2672",
-              "awayTeam": "Atlético Nacional",
-              "awayId": "5264",
-              "homeScore": 1.0,
-              "awayScore": 0.0
-            },
-            {
-              "date": "2026-02-21",
-              "homeTeam": "Atlético Nacional",
-              "homeId": "5264",
-              "awayTeam": "Alianza FC",
-              "awayId": "9761",
-              "homeScore": 3.0,
-              "awayScore": 0.0
-            }
-          ],
-          "h2h": [],
-          "forebetPred": null,
-          "forebetScore": null
         }
       ]
     },
     {
       "slug": "arg.1",
       "name": "Argentina — Liga Profesional",
-      "matches": [
-        {
-          "id": "401937487",
-          "date": "2026-12-07T01:00Z",
-          "isUpcoming": false,
-          "status": "FT",
-          "venue": "Gigante de Arroyito",
-          "homeTeam": "Rosario Central",
-          "homeId": "17",
-          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/17.png",
-          "awayTeam": "Boca Juniors",
-          "awayId": "5",
-          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
-          "homeLast5": [
-            {
-              "date": "2026-01-25",
-              "homeTeam": "Rosario Central",
-              "homeId": "17",
-              "awayTeam": "Belgrano (Córdoba)",
-              "awayId": "4",
-              "homeScore": 1.0,
-              "awayScore": 2.0
-            },
-            {
-              "date": "2026-01-28",
-              "homeTeam": "Racing Club",
-              "homeId": "15",
-              "awayTeam": "Rosario Central",
-              "awayId": "17",
-              "homeScore": 1.0,
-              "awayScore": 2.0
-            },
-            {
-              "date": "2026-02-02",
-              "homeTeam": "Rosario Central",
-              "homeId": "17",
-              "awayTeam": "River Plate",
-              "awayId": "16",
-              "homeScore": 0.0,
-              "awayScore": 0.0
-            },
-            {
-              "date": "2026-02-07",
-              "homeTeam": "Aldosivi",
-              "homeId": "9739",
-              "awayTeam": "Rosario Central",
-              "awayId": "17",
-              "homeScore": 1.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-02-16",
-              "homeTeam": "Rosario Central",
-              "homeId": "17",
-              "awayTeam": "Barracas Central",
-              "awayId": "10060",
-              "homeScore": 2.0,
-              "awayScore": 0.0
-            }
-          ],
-          "awayLast5": [
-            {
-              "date": "2026-01-25",
-              "homeTeam": "Boca Juniors",
-              "homeId": "5",
-              "awayTeam": "Deportivo Riestra",
-              "awayId": "17702",
-              "homeScore": 1.0,
-              "awayScore": 0.0
-            },
-            {
-              "date": "2026-01-29",
-              "homeTeam": "Estudiantes de La Plata",
-              "homeId": "8",
-              "awayTeam": "Boca Juniors",
-              "awayId": "5",
-              "homeScore": 2.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-02-01",
-              "homeTeam": "Boca Juniors",
-              "homeId": "5",
-              "awayTeam": "Newell's Old Boys",
-              "awayId": "14",
-              "homeScore": 2.0,
-              "awayScore": 0.0
-            },
-            {
-              "date": "2026-02-09",
-              "homeTeam": "Vélez Sarsfield",
-              "homeId": "21",
-              "awayTeam": "Boca Juniors",
-              "awayId": "5",
-              "homeScore": 2.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-02-15",
-              "homeTeam": "Boca Juniors",
-              "homeId": "5",
-              "awayTeam": "Platense",
-              "awayId": "7764",
-              "homeScore": 0.0,
-              "awayScore": 0.0
-            }
-          ],
-          "h2h": [],
-          "forebetPred": null,
-          "forebetScore": null
-        },
-        {
-          "id": "401937453",
-          "date": "2026-12-06T22:00Z",
-          "isUpcoming": false,
-          "status": "FT",
-          "venue": "Estadio Más Monumental",
-          "homeTeam": "River Plate",
-          "homeId": "16",
-          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/16.png",
-          "awayTeam": "Independiente",
-          "awayId": "11",
-          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/11.png",
-          "homeLast5": [
-            {
-              "date": "2026-01-24",
-              "homeTeam": "Barracas Central",
-              "homeId": "10060",
-              "awayTeam": "River Plate",
-              "awayId": "16",
-              "homeScore": 0.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-01-28",
-              "homeTeam": "River Plate",
-              "homeId": "16",
-              "awayTeam": "Gimnasia La Plata",
-              "awayId": "9",
-              "homeScore": 2.0,
-              "awayScore": 0.0
-            },
-            {
-              "date": "2026-02-02",
-              "homeTeam": "Rosario Central",
-              "homeId": "17",
-              "awayTeam": "River Plate",
-              "awayId": "16",
-              "homeScore": 0.0,
-              "awayScore": 0.0
-            },
-            {
-              "date": "2026-02-07",
-              "homeTeam": "River Plate",
-              "homeId": "16",
-              "awayTeam": "Tigre",
-              "awayId": "7767",
-              "homeScore": 1.0,
-              "awayScore": 4.0
-            },
-            {
-              "date": "2026-02-13",
-              "homeTeam": "Argentinos Juniors",
-              "homeId": "3",
-              "awayTeam": "River Plate",
-              "awayId": "16",
-              "homeScore": 1.0,
-              "awayScore": 0.0
-            }
-          ],
-          "awayLast5": [
-            {
-              "date": "2026-01-23",
-              "homeTeam": "Independiente",
-              "homeId": "11",
-              "awayTeam": "Estudiantes de La Plata",
-              "awayId": "8",
-              "homeScore": 1.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-01-28",
-              "homeTeam": "Newell's Old Boys",
-              "homeId": "14",
-              "awayTeam": "Independiente",
-              "awayId": "11",
-              "homeScore": 1.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-01-31",
-              "homeTeam": "Independiente",
-              "homeId": "11",
-              "awayTeam": "Vélez Sarsfield",
-              "awayId": "21",
-              "homeScore": 1.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-02-08",
-              "homeTeam": "Platense",
-              "homeId": "7764",
-              "awayTeam": "Independiente",
-              "awayId": "11",
-              "homeScore": 0.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-02-13",
-              "homeTeam": "Independiente",
-              "homeId": "11",
-              "awayTeam": "Lanús",
-              "awayId": "12",
-              "homeScore": 2.0,
-              "awayScore": 0.0
-            }
-          ],
-          "h2h": [],
-          "forebetPred": null,
-          "forebetScore": null
-        }
-      ]
+      "matches": []
     },
     {
       "slug": "bra.1",
@@ -921,453 +470,12 @@
     {
       "slug": "eng.1",
       "name": "Inglaterra — Premier League",
-      "matches": [
-        {
-          "id": "401879209",
-          "date": "2026-12-06T16:30Z",
-          "isUpcoming": false,
-          "status": "FT",
-          "venue": "Tottenham Hotspur Stadium",
-          "homeTeam": "Tottenham Hotspur",
-          "homeId": "367",
-          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-          "awayTeam": "Arsenal",
-          "awayId": "359",
-          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-          "homeLast5": [
-            {
-              "date": "2026-08-22",
-              "homeTeam": "Brentford",
-              "homeId": "337",
-              "awayTeam": "Tottenham Hotspur",
-              "awayId": "367",
-              "homeScore": 3.0,
-              "awayScore": 0.0
-            },
-            {
-              "date": "2026-08-29",
-              "homeTeam": "Tottenham Hotspur",
-              "homeId": "367",
-              "awayTeam": "Newcastle United",
-              "awayId": "361",
-              "homeScore": 0.0,
-              "awayScore": 2.0
-            },
-            {
-              "date": "2026-09-05",
-              "homeTeam": "Nottingham Forest",
-              "homeId": "393",
-              "awayTeam": "Tottenham Hotspur",
-              "awayId": "367",
-              "homeScore": 0.0,
-              "awayScore": 0.0
-            },
-            {
-              "date": "2026-09-12",
-              "homeTeam": "Tottenham Hotspur",
-              "homeId": "367",
-              "awayTeam": "Everton",
-              "awayId": "368",
-              "homeScore": 0.0,
-              "awayScore": 0.0
-            },
-            {
-              "date": "2026-09-19",
-              "homeTeam": "Tottenham Hotspur",
-              "homeId": "367",
-              "awayTeam": "Aston Villa",
-              "awayId": "362",
-              "homeScore": 2.0,
-              "awayScore": 3.0
-            }
-          ],
-          "awayLast5": [
-            {
-              "date": "2026-08-21",
-              "homeTeam": "Arsenal",
-              "homeId": "359",
-              "awayTeam": "Coventry City",
-              "awayId": "388",
-              "homeScore": 3.0,
-              "awayScore": 0.0
-            },
-            {
-              "date": "2026-08-31",
-              "homeTeam": "Aston Villa",
-              "homeId": "362",
-              "awayTeam": "Arsenal",
-              "awayId": "359",
-              "homeScore": 0.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-09-06",
-              "homeTeam": "Arsenal",
-              "homeId": "359",
-              "awayTeam": "Chelsea",
-              "awayId": "363",
-              "homeScore": 2.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-09-12",
-              "homeTeam": "Sunderland",
-              "homeId": "366",
-              "awayTeam": "Arsenal",
-              "awayId": "359",
-              "homeScore": 0.0,
-              "awayScore": 2.0
-            },
-            {
-              "date": "2026-09-19",
-              "homeTeam": "Brighton & Hove Albion",
-              "homeId": "331",
-              "awayTeam": "Arsenal",
-              "awayId": "359",
-              "homeScore": 3.0,
-              "awayScore": 0.0
-            }
-          ],
-          "h2h": [],
-          "forebetPred": null,
-          "forebetScore": null
-        },
-        {
-          "id": "401879212",
-          "date": "2026-12-06T14:00Z",
-          "isUpcoming": false,
-          "status": "FT",
-          "venue": "Hill Dickinson Stadium",
-          "homeTeam": "Everton",
-          "homeId": "368",
-          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-          "awayTeam": "Fulham",
-          "awayId": "370",
-          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
-          "homeLast5": [
-            {
-              "date": "2026-08-22",
-              "homeTeam": "Everton",
-              "homeId": "368",
-              "awayTeam": "Crystal Palace",
-              "awayId": "384",
-              "homeScore": 2.0,
-              "awayScore": 0.0
-            },
-            {
-              "date": "2026-08-29",
-              "homeTeam": "AFC Bournemouth",
-              "homeId": "349",
-              "awayTeam": "Everton",
-              "awayId": "368",
-              "homeScore": 1.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-09-06",
-              "homeTeam": "Everton",
-              "homeId": "368",
-              "awayTeam": "Manchester United",
-              "awayId": "360",
-              "homeScore": 2.0,
-              "awayScore": 2.0
-            },
-            {
-              "date": "2026-09-12",
-              "homeTeam": "Tottenham Hotspur",
-              "homeId": "367",
-              "awayTeam": "Everton",
-              "awayId": "368",
-              "homeScore": 0.0,
-              "awayScore": 0.0
-            },
-            {
-              "date": "2026-09-19",
-              "homeTeam": "Everton",
-              "homeId": "368",
-              "awayTeam": "Ipswich Town",
-              "awayId": "373",
-              "homeScore": 1.0,
-              "awayScore": 0.0
-            }
-          ],
-          "awayLast5": [
-            {
-              "date": "2026-08-24",
-              "homeTeam": "Fulham",
-              "homeId": "370",
-              "awayTeam": "Chelsea",
-              "awayId": "363",
-              "homeScore": 2.0,
-              "awayScore": 3.0
-            },
-            {
-              "date": "2026-08-30",
-              "homeTeam": "Sunderland",
-              "homeId": "366",
-              "awayTeam": "Fulham",
-              "awayId": "370",
-              "homeScore": 1.0,
-              "awayScore": 0.0
-            },
-            {
-              "date": "2026-09-05",
-              "homeTeam": "Fulham",
-              "homeId": "370",
-              "awayTeam": "Crystal Palace",
-              "awayId": "384",
-              "homeScore": 2.0,
-              "awayScore": 3.0
-            },
-            {
-              "date": "2026-09-12",
-              "homeTeam": "Liverpool",
-              "homeId": "364",
-              "awayTeam": "Fulham",
-              "awayId": "370",
-              "homeScore": 0.0,
-              "awayScore": 0.0
-            },
-            {
-              "date": "2026-09-20",
-              "homeTeam": "Fulham",
-              "homeId": "370",
-              "awayTeam": "Manchester United",
-              "awayId": "360",
-              "homeScore": 1.0,
-              "awayScore": 1.0
-            }
-          ],
-          "h2h": [],
-          "forebetPred": null,
-          "forebetScore": null
-        },
-        {
-          "id": "401878748",
-          "date": "2026-12-06T14:00Z",
-          "isUpcoming": false,
-          "status": "FT",
-          "venue": "St. James' Park",
-          "homeTeam": "Newcastle United",
-          "homeId": "361",
-          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-          "awayTeam": "Sunderland",
-          "awayId": "366",
-          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
-          "homeLast5": [
-            {
-              "date": "2026-08-23",
-              "homeTeam": "Newcastle United",
-              "homeId": "361",
-              "awayTeam": "Liverpool",
-              "awayId": "364",
-              "homeScore": 2.0,
-              "awayScore": 2.0
-            },
-            {
-              "date": "2026-08-29",
-              "homeTeam": "Tottenham Hotspur",
-              "homeId": "367",
-              "awayTeam": "Newcastle United",
-              "awayId": "361",
-              "homeScore": 0.0,
-              "awayScore": 2.0
-            },
-            {
-              "date": "2026-09-05",
-              "homeTeam": "Newcastle United",
-              "homeId": "361",
-              "awayTeam": "AFC Bournemouth",
-              "awayId": "349",
-              "homeScore": 2.0,
-              "awayScore": 2.0
-            },
-            {
-              "date": "2026-09-14",
-              "homeTeam": "Leeds United",
-              "homeId": "357",
-              "awayTeam": "Newcastle United",
-              "awayId": "361",
-              "homeScore": 4.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-09-19",
-              "homeTeam": "Newcastle United",
-              "homeId": "361",
-              "awayTeam": "Hull City",
-              "awayId": "306",
-              "homeScore": 2.0,
-              "awayScore": 1.0
-            }
-          ],
-          "awayLast5": [
-            {
-              "date": "2026-08-22",
-              "homeTeam": "Ipswich Town",
-              "homeId": "373",
-              "awayTeam": "Sunderland",
-              "awayId": "366",
-              "homeScore": 2.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-08-30",
-              "homeTeam": "Sunderland",
-              "homeId": "366",
-              "awayTeam": "Fulham",
-              "awayId": "370",
-              "homeScore": 1.0,
-              "awayScore": 0.0
-            },
-            {
-              "date": "2026-09-05",
-              "homeTeam": "Brentford",
-              "homeId": "337",
-              "awayTeam": "Sunderland",
-              "awayId": "366",
-              "homeScore": 1.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-09-12",
-              "homeTeam": "Sunderland",
-              "homeId": "366",
-              "awayTeam": "Arsenal",
-              "awayId": "359",
-              "homeScore": 0.0,
-              "awayScore": 2.0
-            },
-            {
-              "date": "2026-09-20",
-              "homeTeam": "Manchester City",
-              "homeId": "382",
-              "awayTeam": "Sunderland",
-              "awayId": "366",
-              "homeScore": 5.0,
-              "awayScore": 3.0
-            }
-          ],
-          "h2h": [],
-          "forebetPred": null,
-          "forebetScore": null
-        }
-      ]
+      "matches": []
     },
     {
       "slug": "esp.1",
       "name": "España — LaLiga",
       "matches": [
-        {
-          "id": "401882778",
-          "date": "2026-12-07T20:00Z",
-          "isUpcoming": true,
-          "status": "Scheduled",
-          "venue": "Ramón Sánchez Pizjuán Stadium",
-          "homeTeam": "Sevilla",
-          "homeId": "243",
-          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
-          "awayTeam": "Málaga",
-          "awayId": "99",
-          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
-          "homeLast5": [
-            {
-              "date": "2026-08-15",
-              "homeTeam": "Sevilla",
-              "homeId": "243",
-              "awayTeam": "Rayo Vallecano",
-              "awayId": "101",
-              "homeScore": 2.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-08-22",
-              "homeTeam": "Athletic Club",
-              "homeId": "93",
-              "awayTeam": "Sevilla",
-              "awayId": "243",
-              "homeScore": 1.0,
-              "awayScore": 3.0
-            },
-            {
-              "date": "2026-08-29",
-              "homeTeam": "Sevilla",
-              "homeId": "243",
-              "awayTeam": "Atlético Madrid",
-              "awayId": "1068",
-              "homeScore": 1.0,
-              "awayScore": 3.0
-            },
-            {
-              "date": "2026-09-06",
-              "homeTeam": "Espanyol",
-              "homeId": "88",
-              "awayTeam": "Sevilla",
-              "awayId": "243",
-              "homeScore": 1.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-09-11",
-              "homeTeam": "Sevilla",
-              "homeId": "243",
-              "awayTeam": "Valencia",
-              "awayId": "94",
-              "homeScore": 1.0,
-              "awayScore": 0.0
-            }
-          ],
-          "awayLast5": [
-            {
-              "date": "2026-08-19",
-              "homeTeam": "Atlético Madrid",
-              "homeId": "1068",
-              "awayTeam": "Málaga",
-              "awayId": "99",
-              "homeScore": 2.0,
-              "awayScore": 0.0
-            },
-            {
-              "date": "2026-08-24",
-              "homeTeam": "Málaga",
-              "homeId": "99",
-              "awayTeam": "Deportivo",
-              "awayId": "90",
-              "homeScore": 1.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-08-30",
-              "homeTeam": "Real Madrid",
-              "homeId": "86",
-              "awayTeam": "Málaga",
-              "awayId": "99",
-              "homeScore": 4.0,
-              "awayScore": 0.0
-            },
-            {
-              "date": "2026-09-06",
-              "homeTeam": "Málaga",
-              "homeId": "99",
-              "awayTeam": "Levante",
-              "awayId": "1538",
-              "homeScore": 0.0,
-              "awayScore": 0.0
-            },
-            {
-              "date": "2026-09-13",
-              "homeTeam": "Celta Vigo",
-              "homeId": "85",
-              "awayTeam": "Málaga",
-              "awayId": "99",
-              "homeScore": 1.0,
-              "awayScore": 1.0
-            }
-          ],
-          "h2h": [],
-          "forebetPred": null,
-          "forebetScore": null
-        },
         {
           "id": "401882849",
           "date": "2026-12-09T19:00Z",
@@ -1479,35 +587,35 @@
           "forebetScore": null
         },
         {
-          "id": "401882784",
-          "date": "2026-12-06T20:00Z",
+          "id": "401882778",
+          "date": "2026-12-07T20:00Z",
           "isUpcoming": false,
           "status": "FT",
-          "venue": "Riyadh Air Metropolitano",
-          "homeTeam": "Atlético Madrid",
-          "homeId": "1068",
-          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-          "awayTeam": "Real Betis",
-          "awayId": "244",
-          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+          "venue": "Ramón Sánchez Pizjuán Stadium",
+          "homeTeam": "Sevilla",
+          "homeId": "243",
+          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
+          "awayTeam": "Málaga",
+          "awayId": "99",
+          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
           "homeLast5": [
             {
-              "date": "2026-08-19",
-              "homeTeam": "Atlético Madrid",
-              "homeId": "1068",
-              "awayTeam": "Málaga",
-              "awayId": "99",
+              "date": "2026-08-15",
+              "homeTeam": "Sevilla",
+              "homeId": "243",
+              "awayTeam": "Rayo Vallecano",
+              "awayId": "101",
               "homeScore": 2.0,
-              "awayScore": 0.0
+              "awayScore": 1.0
             },
             {
-              "date": "2026-08-23",
-              "homeTeam": "Atlético Madrid",
-              "homeId": "1068",
-              "awayTeam": "Villarreal",
-              "awayId": "102",
-              "homeScore": 2.0,
-              "awayScore": 2.0
+              "date": "2026-08-22",
+              "homeTeam": "Athletic Club",
+              "homeId": "93",
+              "awayTeam": "Sevilla",
+              "awayId": "243",
+              "homeScore": 1.0,
+              "awayScore": 3.0
             },
             {
               "date": "2026-08-29",
@@ -1519,170 +627,13 @@
               "awayScore": 3.0
             },
             {
-              "date": "2026-09-05",
-              "homeTeam": "Athletic Club",
-              "homeId": "93",
-              "awayTeam": "Atlético Madrid",
-              "awayId": "1068",
-              "homeScore": 3.0,
-              "awayScore": 0.0
-            },
-            {
-              "date": "2026-09-13",
-              "homeTeam": "Real Sociedad",
-              "homeId": "89",
-              "awayTeam": "Atlético Madrid",
-              "awayId": "1068",
-              "homeScore": 0.0,
-              "awayScore": 3.0
-            }
-          ],
-          "awayLast5": [
-            {
-              "date": "2026-08-21",
-              "homeTeam": "Real Betis",
-              "homeId": "244",
-              "awayTeam": "Real Sociedad",
-              "awayId": "89",
-              "homeScore": 1.0,
-              "awayScore": 0.0
-            },
-            {
-              "date": "2026-08-25",
-              "homeTeam": "Valencia",
-              "homeId": "94",
-              "awayTeam": "Real Betis",
-              "awayId": "244",
-              "homeScore": 0.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-08-29",
-              "homeTeam": "Levante",
-              "homeId": "1538",
-              "awayTeam": "Real Betis",
-              "awayId": "244",
-              "homeScore": 5.0,
-              "awayScore": 2.0
-            },
-            {
-              "date": "2026-09-04",
-              "homeTeam": "Real Betis",
-              "homeId": "244",
-              "awayTeam": "Real Madrid",
-              "awayId": "86",
-              "homeScore": 1.0,
-              "awayScore": 0.0
-            },
-            {
-              "date": "2026-09-14",
-              "homeTeam": "Villarreal",
-              "homeId": "102",
-              "awayTeam": "Real Betis",
-              "awayId": "244",
-              "homeScore": 1.0,
-              "awayScore": 2.0
-            }
-          ],
-          "h2h": [],
-          "forebetPred": null,
-          "forebetScore": null
-        },
-        {
-          "id": "401882782",
-          "date": "2026-12-06T17:30Z",
-          "isUpcoming": false,
-          "status": "FT",
-          "venue": "Estadio Coliseum",
-          "homeTeam": "Getafe",
-          "homeId": "2922",
-          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
-          "awayTeam": "Valencia",
-          "awayId": "94",
-          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
-          "homeLast5": [
-            {
-              "date": "2026-08-15",
-              "homeTeam": "Alavés",
-              "homeId": "96",
-              "awayTeam": "Getafe",
-              "awayId": "2922",
-              "homeScore": 3.0,
-              "awayScore": 0.0
-            },
-            {
-              "date": "2026-08-23",
-              "homeTeam": "Getafe",
-              "homeId": "2922",
-              "awayTeam": "Racing Santander",
-              "awayId": "87",
-              "homeScore": 1.0,
-              "awayScore": 0.0
-            },
-            {
-              "date": "2026-08-31",
-              "homeTeam": "Osasuna",
-              "homeId": "97",
-              "awayTeam": "Getafe",
-              "awayId": "2922",
-              "homeScore": 1.0,
-              "awayScore": 0.0
-            },
-            {
-              "date": "2026-09-07",
-              "homeTeam": "Getafe",
-              "homeId": "2922",
-              "awayTeam": "Celta Vigo",
-              "awayId": "85",
-              "homeScore": 1.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-09-13",
-              "homeTeam": "Getafe",
-              "homeId": "2922",
-              "awayTeam": "Deportivo",
-              "awayId": "90",
-              "homeScore": 1.0,
-              "awayScore": 1.0
-            }
-          ],
-          "awayLast5": [
-            {
-              "date": "2026-08-22",
-              "homeTeam": "Valencia",
-              "homeId": "94",
-              "awayTeam": "Celta Vigo",
-              "awayId": "85",
-              "homeScore": 0.0,
-              "awayScore": 0.0
-            },
-            {
-              "date": "2026-08-25",
-              "homeTeam": "Valencia",
-              "homeId": "94",
-              "awayTeam": "Real Betis",
-              "awayId": "244",
-              "homeScore": 0.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-08-30",
-              "homeTeam": "Deportivo",
-              "homeId": "90",
-              "awayTeam": "Valencia",
-              "awayId": "94",
-              "homeScore": 3.0,
-              "awayScore": 1.0
-            },
-            {
               "date": "2026-09-06",
-              "homeTeam": "Valencia",
-              "homeId": "94",
-              "awayTeam": "Barcelona",
-              "awayId": "83",
-              "homeScore": 0.0,
-              "awayScore": 5.0
+              "homeTeam": "Espanyol",
+              "homeId": "88",
+              "awayTeam": "Sevilla",
+              "awayId": "243",
+              "homeScore": 1.0,
+              "awayScore": 1.0
             },
             {
               "date": "2026-09-11",
@@ -1694,86 +645,23 @@
               "awayScore": 0.0
             }
           ],
-          "h2h": [],
-          "forebetPred": null,
-          "forebetScore": null
-        },
-        {
-          "id": "401882785",
-          "date": "2026-12-06T15:15Z",
-          "isUpcoming": false,
-          "status": "FT",
-          "venue": "San Mamés",
-          "homeTeam": "Athletic Club",
-          "homeId": "93",
-          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
-          "awayTeam": "Real Madrid",
-          "awayId": "86",
-          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-          "homeLast5": [
+          "awayLast5": [
             {
-              "date": "2026-08-22",
-              "homeTeam": "Athletic Club",
-              "homeId": "93",
-              "awayTeam": "Sevilla",
-              "awayId": "243",
-              "homeScore": 1.0,
-              "awayScore": 3.0
-            },
-            {
-              "date": "2026-08-27",
-              "homeTeam": "Barcelona",
-              "homeId": "83",
-              "awayTeam": "Athletic Club",
-              "awayId": "93",
+              "date": "2026-08-19",
+              "homeTeam": "Atlético Madrid",
+              "homeId": "1068",
+              "awayTeam": "Málaga",
+              "awayId": "99",
               "homeScore": 2.0,
               "awayScore": 0.0
             },
             {
-              "date": "2026-08-30",
-              "homeTeam": "Celta Vigo",
-              "homeId": "85",
-              "awayTeam": "Athletic Club",
-              "awayId": "93",
-              "homeScore": 0.0,
-              "awayScore": 2.0
-            },
-            {
-              "date": "2026-09-05",
-              "homeTeam": "Athletic Club",
-              "homeId": "93",
-              "awayTeam": "Atlético Madrid",
-              "awayId": "1068",
-              "homeScore": 3.0,
-              "awayScore": 0.0
-            },
-            {
-              "date": "2026-09-12",
-              "homeTeam": "Athletic Club",
-              "homeId": "93",
-              "awayTeam": "Elche",
-              "awayId": "3751",
+              "date": "2026-08-24",
+              "homeTeam": "Málaga",
+              "homeId": "99",
+              "awayTeam": "Deportivo",
+              "awayId": "90",
               "homeScore": 1.0,
-              "awayScore": 1.0
-            }
-          ],
-          "awayLast5": [
-            {
-              "date": "2026-08-22",
-              "homeTeam": "Espanyol",
-              "homeId": "88",
-              "awayTeam": "Real Madrid",
-              "awayId": "86",
-              "homeScore": 1.0,
-              "awayScore": 2.0
-            },
-            {
-              "date": "2026-08-26",
-              "homeTeam": "Real Madrid",
-              "homeId": "86",
-              "awayTeam": "Real Sociedad",
-              "awayId": "89",
-              "homeScore": 4.0,
               "awayScore": 1.0
             },
             {
@@ -1786,130 +674,20 @@
               "awayScore": 0.0
             },
             {
-              "date": "2026-09-04",
-              "homeTeam": "Real Betis",
-              "homeId": "244",
-              "awayTeam": "Real Madrid",
-              "awayId": "86",
-              "homeScore": 1.0,
-              "awayScore": 0.0
-            },
-            {
-              "date": "2026-09-12",
-              "homeTeam": "Real Madrid",
-              "homeId": "86",
-              "awayTeam": "Rayo Vallecano",
-              "awayId": "101",
-              "homeScore": 4.0,
-              "awayScore": 1.0
-            }
-          ],
-          "h2h": [],
-          "forebetPred": null,
-          "forebetScore": null
-        },
-        {
-          "id": "401882781",
-          "date": "2026-12-06T13:00Z",
-          "isUpcoming": false,
-          "status": "FT",
-          "venue": "El Sadar",
-          "homeTeam": "Osasuna",
-          "homeId": "97",
-          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
-          "awayTeam": "Elche",
-          "awayId": "3751",
-          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
-          "homeLast5": [
-            {
-              "date": "2026-08-24",
-              "homeTeam": "Osasuna",
-              "homeId": "97",
+              "date": "2026-09-06",
+              "homeTeam": "Málaga",
+              "homeId": "99",
               "awayTeam": "Levante",
               "awayId": "1538",
               "homeScore": 0.0,
               "awayScore": 0.0
             },
             {
-              "date": "2026-08-27",
+              "date": "2026-09-13",
               "homeTeam": "Celta Vigo",
               "homeId": "85",
-              "awayTeam": "Osasuna",
-              "awayId": "97",
-              "homeScore": 1.0,
-              "awayScore": 2.0
-            },
-            {
-              "date": "2026-08-31",
-              "homeTeam": "Osasuna",
-              "homeId": "97",
-              "awayTeam": "Getafe",
-              "awayId": "2922",
-              "homeScore": 1.0,
-              "awayScore": 0.0
-            },
-            {
-              "date": "2026-09-06",
-              "homeTeam": "Alavés",
-              "homeId": "96",
-              "awayTeam": "Osasuna",
-              "awayId": "97",
-              "homeScore": 5.0,
-              "awayScore": 2.0
-            },
-            {
-              "date": "2026-09-12",
-              "homeTeam": "Osasuna",
-              "homeId": "97",
-              "awayTeam": "Espanyol",
-              "awayId": "88",
-              "homeScore": 0.0,
-              "awayScore": 2.0
-            }
-          ],
-          "awayLast5": [
-            {
-              "date": "2026-08-17",
-              "homeTeam": "Deportivo",
-              "homeId": "90",
-              "awayTeam": "Elche",
-              "awayId": "3751",
-              "homeScore": 1.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-08-23",
-              "homeTeam": "Elche",
-              "homeId": "3751",
-              "awayTeam": "Barcelona",
-              "awayId": "83",
-              "homeScore": 0.0,
-              "awayScore": 5.0
-            },
-            {
-              "date": "2026-08-28",
-              "homeTeam": "Racing Santander",
-              "homeId": "87",
-              "awayTeam": "Elche",
-              "awayId": "3751",
-              "homeScore": 3.0,
-              "awayScore": 2.0
-            },
-            {
-              "date": "2026-09-07",
-              "homeTeam": "Elche",
-              "homeId": "3751",
-              "awayTeam": "Real Sociedad",
-              "awayId": "89",
-              "homeScore": 2.0,
-              "awayScore": 3.0
-            },
-            {
-              "date": "2026-09-12",
-              "homeTeam": "Athletic Club",
-              "homeId": "93",
-              "awayTeam": "Elche",
-              "awayId": "3751",
+              "awayTeam": "Málaga",
+              "awayId": "99",
               "homeScore": 1.0,
               "awayScore": 1.0
             }
@@ -1925,120 +703,10 @@
       "name": "Italia — Serie A",
       "matches": [
         {
-          "id": "401875011",
-          "date": "2026-12-07T17:30Z",
-          "isUpcoming": true,
-          "status": "Scheduled",
-          "venue": "Stadio Pier Luigi Penzo",
-          "homeTeam": "Venezia",
-          "homeId": "17530",
-          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
-          "awayTeam": "Sassuolo",
-          "awayId": "3997",
-          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
-          "homeLast5": [
-            {
-              "date": "2026-08-23",
-              "homeTeam": "Venezia",
-              "homeId": "17530",
-              "awayTeam": "Lecce",
-              "awayId": "113",
-              "homeScore": 0.0,
-              "awayScore": 2.0
-            },
-            {
-              "date": "2026-08-28",
-              "homeTeam": "AC Milan",
-              "homeId": "103",
-              "awayTeam": "Venezia",
-              "awayId": "17530",
-              "homeScore": 2.0,
-              "awayScore": 0.0
-            },
-            {
-              "date": "2026-09-06",
-              "homeTeam": "Frosinone",
-              "homeId": "4057",
-              "awayTeam": "Venezia",
-              "awayId": "17530",
-              "homeScore": 3.0,
-              "awayScore": 2.0
-            },
-            {
-              "date": "2026-09-11",
-              "homeTeam": "Venezia",
-              "homeId": "17530",
-              "awayTeam": "Fiorentina",
-              "awayId": "109",
-              "homeScore": 2.0,
-              "awayScore": 4.0
-            },
-            {
-              "date": "2026-09-19",
-              "homeTeam": "Venezia",
-              "homeId": "17530",
-              "awayTeam": "Lazio",
-              "awayId": "112",
-              "homeScore": 0.0,
-              "awayScore": 2.0
-            }
-          ],
-          "awayLast5": [
-            {
-              "date": "2026-08-23",
-              "homeTeam": "Atalanta",
-              "homeId": "105",
-              "awayTeam": "Sassuolo",
-              "awayId": "3997",
-              "homeScore": 2.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-08-29",
-              "homeTeam": "Sassuolo",
-              "homeId": "3997",
-              "awayTeam": "Torino",
-              "awayId": "239",
-              "homeScore": 2.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-09-06",
-              "homeTeam": "Bologna",
-              "homeId": "107",
-              "awayTeam": "Sassuolo",
-              "awayId": "3997",
-              "homeScore": 2.0,
-              "awayScore": 2.0
-            },
-            {
-              "date": "2026-09-13",
-              "homeTeam": "Sassuolo",
-              "homeId": "3997",
-              "awayTeam": "Juventus",
-              "awayId": "111",
-              "homeScore": 3.0,
-              "awayScore": 2.0
-            },
-            {
-              "date": "2026-09-18",
-              "homeTeam": "Monza",
-              "homeId": "4007",
-              "awayTeam": "Sassuolo",
-              "awayId": "3997",
-              "homeScore": 2.0,
-              "awayScore": 1.0
-            }
-          ],
-          "h2h": [],
-          "forebetPred": null,
-          "forebetScore": null
-        },
-        {
           "id": "401875107",
           "date": "2026-12-07T19:45Z",
-          "isUpcoming": true,
-          "status": "Scheduled",
+          "isUpcoming": false,
+          "status": "FT",
           "venue": "Stadio Artemio Franchi",
           "homeTeam": "Fiorentina",
           "homeId": "109",
@@ -2145,25 +813,25 @@
           "forebetScore": null
         },
         {
-          "id": "401874995",
-          "date": "2026-12-06T19:45Z",
+          "id": "401875011",
+          "date": "2026-12-07T17:30Z",
           "isUpcoming": false,
           "status": "FT",
-          "venue": "San Siro",
-          "homeTeam": "AC Milan",
-          "homeId": "103",
-          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
-          "awayTeam": "Parma",
-          "awayId": "115",
-          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
+          "venue": "Stadio Pier Luigi Penzo",
+          "homeTeam": "Venezia",
+          "homeId": "17530",
+          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
+          "awayTeam": "Sassuolo",
+          "awayId": "3997",
+          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
           "homeLast5": [
             {
               "date": "2026-08-23",
-              "homeTeam": "Torino",
-              "homeId": "239",
-              "awayTeam": "AC Milan",
-              "awayId": "103",
-              "homeScore": 1.0,
+              "homeTeam": "Venezia",
+              "homeId": "17530",
+              "awayTeam": "Lecce",
+              "awayId": "113",
+              "homeScore": 0.0,
               "awayScore": 2.0
             },
             {
@@ -2177,241 +845,21 @@
             },
             {
               "date": "2026-09-06",
-              "homeTeam": "Juventus",
-              "homeId": "111",
-              "awayTeam": "AC Milan",
-              "awayId": "103",
-              "homeScore": 1.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-09-12",
-              "homeTeam": "Lazio",
-              "homeId": "112",
-              "awayTeam": "AC Milan",
-              "awayId": "103",
-              "homeScore": 2.0,
-              "awayScore": 2.0
-            },
-            {
-              "date": "2026-09-20",
-              "homeTeam": "AC Milan",
-              "homeId": "103",
-              "awayTeam": "Lecce",
-              "awayId": "113",
-              "homeScore": 3.0,
-              "awayScore": 0.0
-            }
-          ],
-          "awayLast5": [
-            {
-              "date": "2026-08-22",
-              "homeTeam": "Parma",
-              "homeId": "115",
-              "awayTeam": "Cagliari",
-              "awayId": "2925",
-              "homeScore": 0.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-08-29",
-              "homeTeam": "Juventus",
-              "homeId": "111",
-              "awayTeam": "Parma",
-              "awayId": "115",
-              "homeScore": 2.0,
-              "awayScore": 0.0
-            },
-            {
-              "date": "2026-09-06",
-              "homeTeam": "Parma",
-              "homeId": "115",
-              "awayTeam": "Monza",
-              "awayId": "4007",
-              "homeScore": 1.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-09-14",
-              "homeTeam": "Como",
-              "homeId": "2572",
-              "awayTeam": "Parma",
-              "awayId": "115",
-              "homeScore": 2.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-09-20",
-              "homeTeam": "Parma",
-              "homeId": "115",
-              "awayTeam": "Genoa",
-              "awayId": "3263",
-              "homeScore": 2.0,
-              "awayScore": 1.0
-            }
-          ],
-          "h2h": [],
-          "forebetPred": null,
-          "forebetScore": null
-        },
-        {
-          "id": "401875006",
-          "date": "2026-12-06T17:00Z",
-          "isUpcoming": false,
-          "status": "FT",
-          "venue": "Allianz Stadium",
-          "homeTeam": "Juventus",
-          "homeId": "111",
-          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
-          "awayTeam": "Udinese",
-          "awayId": "118",
-          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
-          "homeLast5": [
-            {
-              "date": "2026-08-23",
               "homeTeam": "Frosinone",
               "homeId": "4057",
-              "awayTeam": "Juventus",
-              "awayId": "111",
-              "homeScore": 0.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-08-29",
-              "homeTeam": "Juventus",
-              "homeId": "111",
-              "awayTeam": "Parma",
-              "awayId": "115",
-              "homeScore": 2.0,
-              "awayScore": 0.0
-            },
-            {
-              "date": "2026-09-06",
-              "homeTeam": "Juventus",
-              "homeId": "111",
-              "awayTeam": "AC Milan",
-              "awayId": "103",
-              "homeScore": 1.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-09-13",
-              "homeTeam": "Sassuolo",
-              "homeId": "3997",
-              "awayTeam": "Juventus",
-              "awayId": "111",
+              "awayTeam": "Venezia",
+              "awayId": "17530",
               "homeScore": 3.0,
               "awayScore": 2.0
             },
             {
-              "date": "2026-09-20",
-              "homeTeam": "Juventus",
-              "homeId": "111",
-              "awayTeam": "Atalanta",
-              "awayId": "105",
+              "date": "2026-09-11",
+              "homeTeam": "Venezia",
+              "homeId": "17530",
+              "awayTeam": "Fiorentina",
+              "awayId": "109",
               "homeScore": 2.0,
-              "awayScore": 0.0
-            }
-          ],
-          "awayLast5": [
-            {
-              "date": "2026-08-22",
-              "homeTeam": "Udinese",
-              "homeId": "118",
-              "awayTeam": "Como",
-              "awayId": "2572",
-              "homeScore": 1.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-08-29",
-              "homeTeam": "Monza",
-              "homeId": "4007",
-              "awayTeam": "Udinese",
-              "awayId": "118",
-              "homeScore": 2.0,
-              "awayScore": 3.0
-            },
-            {
-              "date": "2026-09-07",
-              "homeTeam": "Udinese",
-              "homeId": "118",
-              "awayTeam": "Lazio",
-              "awayId": "112",
-              "homeScore": 1.0,
-              "awayScore": 2.0
-            },
-            {
-              "date": "2026-09-14",
-              "homeTeam": "Internazionale",
-              "homeId": "110",
-              "awayTeam": "Udinese",
-              "awayId": "118",
-              "homeScore": 5.0,
-              "awayScore": 3.0
-            },
-            {
-              "date": "2026-09-19",
-              "homeTeam": "Udinese",
-              "homeId": "118",
-              "awayTeam": "Cagliari",
-              "awayId": "2925",
-              "homeScore": 0.0,
-              "awayScore": 1.0
-            }
-          ],
-          "h2h": [],
-          "forebetPred": null,
-          "forebetScore": null
-        },
-        {
-          "id": "401875029",
-          "date": "2026-12-06T14:00Z",
-          "isUpcoming": false,
-          "status": "FT",
-          "venue": "Olimpico",
-          "homeTeam": "Lazio",
-          "homeId": "112",
-          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
-          "awayTeam": "Atalanta",
-          "awayId": "105",
-          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
-          "homeLast5": [
-            {
-              "date": "2026-08-24",
-              "homeTeam": "Bologna",
-              "homeId": "107",
-              "awayTeam": "Lazio",
-              "awayId": "112",
-              "homeScore": 0.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-08-30",
-              "homeTeam": "Lazio",
-              "homeId": "112",
-              "awayTeam": "Genoa",
-              "awayId": "3263",
-              "homeScore": 1.0,
-              "awayScore": 0.0
-            },
-            {
-              "date": "2026-09-07",
-              "homeTeam": "Udinese",
-              "homeId": "118",
-              "awayTeam": "Lazio",
-              "awayId": "112",
-              "homeScore": 1.0,
-              "awayScore": 2.0
-            },
-            {
-              "date": "2026-09-12",
-              "homeTeam": "Lazio",
-              "homeId": "112",
-              "awayTeam": "AC Milan",
-              "awayId": "103",
-              "homeScore": 2.0,
-              "awayScore": 2.0
+              "awayScore": 4.0
             },
             {
               "date": "2026-09-19",
@@ -2434,116 +882,6 @@
               "awayScore": 1.0
             },
             {
-              "date": "2026-08-31",
-              "homeTeam": "Atalanta",
-              "homeId": "105",
-              "awayTeam": "Bologna",
-              "awayId": "107",
-              "homeScore": 1.0,
-              "awayScore": 0.0
-            },
-            {
-              "date": "2026-09-05",
-              "homeTeam": "AS Roma",
-              "homeId": "104",
-              "awayTeam": "Atalanta",
-              "awayId": "105",
-              "homeScore": 2.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-09-12",
-              "homeTeam": "Atalanta",
-              "homeId": "105",
-              "awayTeam": "Cagliari",
-              "awayId": "2925",
-              "homeScore": 1.0,
-              "awayScore": 2.0
-            },
-            {
-              "date": "2026-09-20",
-              "homeTeam": "Juventus",
-              "homeId": "111",
-              "awayTeam": "Atalanta",
-              "awayId": "105",
-              "homeScore": 2.0,
-              "awayScore": 0.0
-            }
-          ],
-          "h2h": [],
-          "forebetPred": null,
-          "forebetScore": null
-        },
-        {
-          "id": "401875017",
-          "date": "2026-12-06T11:30Z",
-          "isUpcoming": false,
-          "status": "FT",
-          "venue": "Stadio Luigi Ferraris",
-          "homeTeam": "Genoa",
-          "homeId": "3263",
-          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
-          "awayTeam": "Torino",
-          "awayId": "239",
-          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
-          "homeLast5": [
-            {
-              "date": "2026-08-22",
-              "homeTeam": "Genoa",
-              "homeId": "3263",
-              "awayTeam": "Napoli",
-              "awayId": "114",
-              "homeScore": 0.0,
-              "awayScore": 2.0
-            },
-            {
-              "date": "2026-08-30",
-              "homeTeam": "Lazio",
-              "homeId": "112",
-              "awayTeam": "Genoa",
-              "awayId": "3263",
-              "homeScore": 1.0,
-              "awayScore": 0.0
-            },
-            {
-              "date": "2026-09-04",
-              "homeTeam": "Genoa",
-              "homeId": "3263",
-              "awayTeam": "Como",
-              "awayId": "2572",
-              "homeScore": 1.0,
-              "awayScore": 4.0
-            },
-            {
-              "date": "2026-09-12",
-              "homeTeam": "Genoa",
-              "homeId": "3263",
-              "awayTeam": "Frosinone",
-              "awayId": "4057",
-              "homeScore": 1.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-09-20",
-              "homeTeam": "Parma",
-              "homeId": "115",
-              "awayTeam": "Genoa",
-              "awayId": "3263",
-              "homeScore": 2.0,
-              "awayScore": 1.0
-            }
-          ],
-          "awayLast5": [
-            {
-              "date": "2026-08-23",
-              "homeTeam": "Torino",
-              "homeId": "239",
-              "awayTeam": "AC Milan",
-              "awayId": "103",
-              "homeScore": 1.0,
-              "awayScore": 2.0
-            },
-            {
               "date": "2026-08-29",
               "homeTeam": "Sassuolo",
               "homeId": "3997",
@@ -2553,30 +891,30 @@
               "awayScore": 1.0
             },
             {
-              "date": "2026-09-05",
-              "homeTeam": "Fiorentina",
-              "homeId": "109",
-              "awayTeam": "Torino",
-              "awayId": "239",
-              "homeScore": 1.0,
-              "awayScore": 2.0
-            },
-            {
-              "date": "2026-09-14",
-              "homeTeam": "Torino",
-              "homeId": "239",
-              "awayTeam": "AS Roma",
-              "awayId": "104",
-              "homeScore": 0.0,
-              "awayScore": 2.0
-            },
-            {
-              "date": "2026-09-19",
+              "date": "2026-09-06",
               "homeTeam": "Bologna",
               "homeId": "107",
-              "awayTeam": "Torino",
-              "awayId": "239",
-              "homeScore": 1.0,
+              "awayTeam": "Sassuolo",
+              "awayId": "3997",
+              "homeScore": 2.0,
+              "awayScore": 2.0
+            },
+            {
+              "date": "2026-09-13",
+              "homeTeam": "Sassuolo",
+              "homeId": "3997",
+              "awayTeam": "Juventus",
+              "awayId": "111",
+              "homeScore": 3.0,
+              "awayScore": 2.0
+            },
+            {
+              "date": "2026-09-18",
+              "homeTeam": "Monza",
+              "homeId": "4007",
+              "awayTeam": "Sassuolo",
+              "awayId": "3997",
+              "homeScore": 2.0,
               "awayScore": 1.0
             }
           ],
@@ -2589,582 +927,77 @@
     {
       "slug": "ger.1",
       "name": "Alemania — Bundesliga",
-      "matches": [
-        {
-          "id": "401884710",
-          "date": "2026-12-06T16:30Z",
-          "isUpcoming": false,
-          "status": "FT",
-          "venue": "URSAPHARM-Arena an der Kaiserlinde",
-          "homeTeam": "SV Elversberg",
-          "homeId": "10388",
-          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
-          "awayTeam": "VfB Stuttgart",
-          "awayId": "134",
-          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
-          "homeLast5": [
-            {
-              "date": "2026-08-29",
-              "homeTeam": "SV Elversberg",
-              "homeId": "10388",
-              "awayTeam": "Bayer Leverkusen",
-              "awayId": "131",
-              "homeScore": 3.0,
-              "awayScore": 2.0
-            },
-            {
-              "date": "2026-09-05",
-              "homeTeam": "Borussia Mönchengladbach",
-              "homeId": "268",
-              "awayTeam": "SV Elversberg",
-              "awayId": "10388",
-              "homeScore": 3.0,
-              "awayScore": 4.0
-            },
-            {
-              "date": "2026-09-13",
-              "homeTeam": "SV Elversberg",
-              "homeId": "10388",
-              "awayTeam": "Bayern Munich",
-              "awayId": "132",
-              "homeScore": 1.0,
-              "awayScore": 2.0
-            },
-            {
-              "date": "2026-09-20",
-              "homeTeam": "Schalke 04",
-              "homeId": "133",
-              "awayTeam": "SV Elversberg",
-              "awayId": "10388",
-              "homeScore": 0.0,
-              "awayScore": 0.0
-            },
-            {
-              "date": "2026-10-10",
-              "homeTeam": "1. FC Union Berlin",
-              "homeId": "598",
-              "awayTeam": "SV Elversberg",
-              "awayId": "10388",
-              "homeScore": 1.0,
-              "awayScore": 0.0
-            }
-          ],
-          "awayLast5": [
-            {
-              "date": "2026-08-28",
-              "homeTeam": "Bayern Munich",
-              "homeId": "132",
-              "awayTeam": "VfB Stuttgart",
-              "awayId": "134",
-              "homeScore": 5.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-09-04",
-              "homeTeam": "VfB Stuttgart",
-              "homeId": "134",
-              "awayTeam": "FC Cologne",
-              "awayId": "122",
-              "homeScore": 4.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-09-12",
-              "homeTeam": "TSG Hoffenheim",
-              "homeId": "7911",
-              "awayTeam": "VfB Stuttgart",
-              "awayId": "134",
-              "homeScore": 2.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-09-19",
-              "homeTeam": "VfB Stuttgart",
-              "homeId": "134",
-              "awayTeam": "Borussia Dortmund",
-              "awayId": "124",
-              "homeScore": 0.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-10-10",
-              "homeTeam": "SC Paderborn 07",
-              "homeId": "3307",
-              "awayTeam": "VfB Stuttgart",
-              "awayId": "134",
-              "homeScore": 0.0,
-              "awayScore": 2.0
-            }
-          ],
-          "h2h": [],
-          "forebetPred": null,
-          "forebetScore": null
-        },
-        {
-          "id": "401884711",
-          "date": "2026-12-06T14:30Z",
-          "isUpcoming": false,
-          "status": "FT",
-          "venue": "Veltins Arena",
-          "homeTeam": "Schalke 04",
-          "homeId": "133",
-          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
-          "awayTeam": "Borussia Dortmund",
-          "awayId": "124",
-          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
-          "homeLast5": [
-            {
-              "date": "2026-08-30",
-              "homeTeam": "FC Augsburg",
-              "homeId": "3841",
-              "awayTeam": "Schalke 04",
-              "awayId": "133",
-              "homeScore": 3.0,
-              "awayScore": 0.0
-            },
-            {
-              "date": "2026-09-05",
-              "homeTeam": "Schalke 04",
-              "homeId": "133",
-              "awayTeam": "Bayern Munich",
-              "awayId": "132",
-              "homeScore": 0.0,
-              "awayScore": 0.0
-            },
-            {
-              "date": "2026-09-11",
-              "homeTeam": "1. FC Union Berlin",
-              "homeId": "598",
-              "awayTeam": "Schalke 04",
-              "awayId": "133",
-              "homeScore": 1.0,
-              "awayScore": 3.0
-            },
-            {
-              "date": "2026-09-20",
-              "homeTeam": "Schalke 04",
-              "homeId": "133",
-              "awayTeam": "SV Elversberg",
-              "awayId": "10388",
-              "homeScore": 0.0,
-              "awayScore": 0.0
-            },
-            {
-              "date": "2026-10-11",
-              "homeTeam": "SC Freiburg",
-              "homeId": "126",
-              "awayTeam": "Schalke 04",
-              "awayId": "133",
-              "homeScore": 2.0,
-              "awayScore": 1.0
-            }
-          ],
-          "awayLast5": [
-            {
-              "date": "2026-08-29",
-              "homeTeam": "Borussia Dortmund",
-              "homeId": "124",
-              "awayTeam": "Hamburg SV",
-              "awayId": "127",
-              "homeScore": 2.0,
-              "awayScore": 0.0
-            },
-            {
-              "date": "2026-09-05",
-              "homeTeam": "TSG Hoffenheim",
-              "homeId": "7911",
-              "awayTeam": "Borussia Dortmund",
-              "awayId": "124",
-              "homeScore": 2.0,
-              "awayScore": 3.0
-            },
-            {
-              "date": "2026-09-12",
-              "homeTeam": "Borussia Dortmund",
-              "homeId": "124",
-              "awayTeam": "SC Paderborn 07",
-              "awayId": "3307",
-              "homeScore": 3.0,
-              "awayScore": 0.0
-            },
-            {
-              "date": "2026-09-19",
-              "homeTeam": "VfB Stuttgart",
-              "homeId": "134",
-              "awayTeam": "Borussia Dortmund",
-              "awayId": "124",
-              "homeScore": 0.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-10-09",
-              "homeTeam": "Borussia Dortmund",
-              "homeId": "124",
-              "awayTeam": "Werder Bremen",
-              "awayId": "137",
-              "homeScore": 2.0,
-              "awayScore": 2.0
-            }
-          ],
-          "h2h": [],
-          "forebetPred": null,
-          "forebetScore": null
-        }
-      ]
+      "matches": []
     },
     {
       "slug": "fra.1",
       "name": "Francia — Ligue 1",
-      "matches": [
-        {
-          "id": "401876383",
-          "date": "2026-12-06T19:45Z",
-          "isUpcoming": false,
-          "status": "FT",
-          "venue": "Stade Vélodrome",
-          "homeTeam": "Marseille",
-          "homeId": "176",
-          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
-          "awayTeam": "Nice",
-          "awayId": "2502",
-          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png",
-          "homeLast5": [
-            {
-              "date": "2026-08-21",
-              "homeTeam": "Marseille",
-              "homeId": "176",
-              "awayTeam": "Strasbourg",
-              "awayId": "180",
-              "homeScore": 4.0,
-              "awayScore": 0.0
-            },
-            {
-              "date": "2026-08-30",
-              "homeTeam": "AS Monaco",
-              "homeId": "174",
-              "awayTeam": "Marseille",
-              "awayId": "176",
-              "homeScore": 2.0,
-              "awayScore": 0.0
-            },
-            {
-              "date": "2026-09-06",
-              "homeTeam": "Marseille",
-              "homeId": "176",
-              "awayTeam": "Paris FC",
-              "awayId": "6851",
-              "homeScore": 2.0,
-              "awayScore": 3.0
-            },
-            {
-              "date": "2026-09-11",
-              "homeTeam": "Stade Rennais",
-              "homeId": "169",
-              "awayTeam": "Marseille",
-              "awayId": "176",
-              "homeScore": 1.0,
-              "awayScore": 0.0
-            },
-            {
-              "date": "2026-09-20",
-              "homeTeam": "Marseille",
-              "homeId": "176",
-              "awayTeam": "Paris Saint-Germain",
-              "awayId": "160",
-              "homeScore": 1.0,
-              "awayScore": 2.0
-            }
-          ],
-          "awayLast5": [
-            {
-              "date": "2026-08-22",
-              "homeTeam": "Nice",
-              "homeId": "2502",
-              "awayTeam": "Lorient",
-              "awayId": "273",
-              "homeScore": 0.0,
-              "awayScore": 0.0
-            },
-            {
-              "date": "2026-08-30",
-              "homeTeam": "Paris FC",
-              "homeId": "6851",
-              "awayTeam": "Nice",
-              "awayId": "2502",
-              "homeScore": 3.0,
-              "awayScore": 0.0
-            },
-            {
-              "date": "2026-09-05",
-              "homeTeam": "Nice",
-              "homeId": "2502",
-              "awayTeam": "Le Mans",
-              "awayId": "2697",
-              "homeScore": 1.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-09-12",
-              "homeTeam": "AJ Auxerre",
-              "homeId": "172",
-              "awayTeam": "Nice",
-              "awayId": "2502",
-              "homeScore": 1.0,
-              "awayScore": 0.0
-            },
-            {
-              "date": "2026-09-20",
-              "homeTeam": "Nice",
-              "homeId": "2502",
-              "awayTeam": "Lille",
-              "awayId": "166",
-              "homeScore": 2.0,
-              "awayScore": 1.0
-            }
-          ],
-          "h2h": [],
-          "forebetPred": null,
-          "forebetScore": null
-        },
-        {
-          "id": "401876380",
-          "date": "2026-12-06T16:15Z",
-          "isUpcoming": false,
-          "status": "FT",
-          "venue": "Roazhon Park",
-          "homeTeam": "Stade Rennais",
-          "homeId": "169",
-          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png",
-          "awayTeam": "Brest",
-          "awayId": "6997",
-          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png",
-          "homeLast5": [
-            {
-              "date": "2026-08-23",
-              "homeTeam": "Stade Rennais",
-              "homeId": "169",
-              "awayTeam": "Paris Saint-Germain",
-              "awayId": "160",
-              "homeScore": 2.0,
-              "awayScore": 2.0
-            },
-            {
-              "date": "2026-08-30",
-              "homeTeam": "Stade Rennais",
-              "homeId": "169",
-              "awayTeam": "Le Mans",
-              "awayId": "2697",
-              "homeScore": 3.0,
-              "awayScore": 2.0
-            },
-            {
-              "date": "2026-09-06",
-              "homeTeam": "Angers",
-              "homeId": "7868",
-              "awayTeam": "Stade Rennais",
-              "awayId": "169",
-              "homeScore": 1.0,
-              "awayScore": 2.0
-            },
-            {
-              "date": "2026-09-11",
-              "homeTeam": "Stade Rennais",
-              "homeId": "169",
-              "awayTeam": "Marseille",
-              "awayId": "176",
-              "homeScore": 1.0,
-              "awayScore": 0.0
-            },
-            {
-              "date": "2026-09-19",
-              "homeTeam": "Lyon",
-              "homeId": "167",
-              "awayTeam": "Stade Rennais",
-              "awayId": "169",
-              "homeScore": 4.0,
-              "awayScore": 0.0
-            }
-          ],
-          "awayLast5": [
-            {
-              "date": "2026-08-22",
-              "homeTeam": "Le Mans",
-              "homeId": "2697",
-              "awayTeam": "Brest",
-              "awayId": "6997",
-              "homeScore": 2.0,
-              "awayScore": 2.0
-            },
-            {
-              "date": "2026-08-29",
-              "homeTeam": "Brest",
-              "homeId": "6997",
-              "awayTeam": "Toulouse",
-              "awayId": "179",
-              "homeScore": 2.0,
-              "awayScore": 2.0
-            },
-            {
-              "date": "2026-09-05",
-              "homeTeam": "Le Havre AC",
-              "homeId": "3236",
-              "awayTeam": "Brest",
-              "awayId": "6997",
-              "homeScore": 1.0,
-              "awayScore": 2.0
-            },
-            {
-              "date": "2026-09-13",
-              "homeTeam": "Brest",
-              "homeId": "6997",
-              "awayTeam": "Paris Saint-Germain",
-              "awayId": "160",
-              "homeScore": 0.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-09-20",
-              "homeTeam": "AJ Auxerre",
-              "homeId": "172",
-              "awayTeam": "Brest",
-              "awayId": "6997",
-              "homeScore": 2.0,
-              "awayScore": 1.0
-            }
-          ],
-          "h2h": [],
-          "forebetPred": null,
-          "forebetScore": null
-        },
-        {
-          "id": "401876377",
-          "date": "2026-12-06T14:00Z",
-          "isUpcoming": false,
-          "status": "FT",
-          "venue": "Stade de l'Aube",
-          "homeTeam": "Troyes",
-          "homeId": "170",
-          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
-          "awayTeam": "Lyon",
-          "awayId": "167",
-          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
-          "homeLast5": [
-            {
-              "date": "2026-08-22",
-              "homeTeam": "Troyes",
-              "homeId": "170",
-              "awayTeam": "Paris FC",
-              "awayId": "6851",
-              "homeScore": 0.0,
-              "awayScore": 0.0
-            },
-            {
-              "date": "2026-08-29",
-              "homeTeam": "Lorient",
-              "homeId": "273",
-              "awayTeam": "Troyes",
-              "awayId": "170",
-              "homeScore": 1.0,
-              "awayScore": 2.0
-            },
-            {
-              "date": "2026-09-06",
-              "homeTeam": "Troyes",
-              "homeId": "170",
-              "awayTeam": "Strasbourg",
-              "awayId": "180",
-              "homeScore": 2.0,
-              "awayScore": 6.0
-            },
-            {
-              "date": "2026-09-13",
-              "homeTeam": "Lille",
-              "homeId": "166",
-              "awayTeam": "Troyes",
-              "awayId": "170",
-              "homeScore": 2.0,
-              "awayScore": 0.0
-            },
-            {
-              "date": "2026-09-19",
-              "homeTeam": "Angers",
-              "homeId": "7868",
-              "awayTeam": "Troyes",
-              "awayId": "170",
-              "homeScore": 2.0,
-              "awayScore": 0.0
-            }
-          ],
-          "awayLast5": [
-            {
-              "date": "2026-08-22",
-              "homeTeam": "Toulouse",
-              "homeId": "179",
-              "awayTeam": "Lyon",
-              "awayId": "167",
-              "homeScore": 0.0,
-              "awayScore": 2.0
-            },
-            {
-              "date": "2026-08-29",
-              "homeTeam": "Lyon",
-              "homeId": "167",
-              "awayTeam": "Le Havre AC",
-              "awayId": "3236",
-              "homeScore": 1.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-09-04",
-              "homeTeam": "Lyon",
-              "homeId": "167",
-              "awayTeam": "AJ Auxerre",
-              "awayId": "172",
-              "homeScore": 3.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-09-12",
-              "homeTeam": "Paris FC",
-              "homeId": "6851",
-              "awayTeam": "Lyon",
-              "awayId": "167",
-              "homeScore": 0.0,
-              "awayScore": 0.0
-            },
-            {
-              "date": "2026-09-19",
-              "homeTeam": "Lyon",
-              "homeId": "167",
-              "awayTeam": "Stade Rennais",
-              "awayId": "169",
-              "homeScore": 4.0,
-              "awayScore": 0.0
-            }
-          ],
-          "h2h": [],
-          "forebetPred": null,
-          "forebetScore": null
-        }
-      ]
+      "matches": []
     },
     {
       "slug": "mex.1",
       "name": "México — Liga MX",
       "matches": [
         {
-          "id": "401931987",
-          "date": "2026-12-07T02:07Z",
-          "isUpcoming": false,
-          "status": "FT",
-          "venue": "Estadio Akron",
-          "homeTeam": "Guadalajara",
-          "homeId": "219",
-          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/219.png",
-          "awayTeam": "Monterrey",
-          "awayId": "220",
-          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/220.png",
+          "id": "401938871",
+          "date": "2026-12-11T02:00Z",
+          "isUpcoming": true,
+          "status": "Scheduled",
+          "venue": "Estadio Banorte",
+          "homeTeam": "Cruz Azul",
+          "homeId": "218",
+          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/218.png",
+          "awayTeam": "Guadalajara",
+          "awayId": "219",
+          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/219.png",
           "homeLast5": [
+            {
+              "date": "2026-07-18",
+              "homeTeam": "Atlético de San Luis",
+              "homeId": "15720",
+              "awayTeam": "Cruz Azul",
+              "awayId": "218",
+              "homeScore": 2.0,
+              "awayScore": 3.0
+            },
+            {
+              "date": "2026-07-22",
+              "homeTeam": "Cruz Azul",
+              "homeId": "218",
+              "awayTeam": "Puebla",
+              "awayId": "231",
+              "homeScore": 2.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-08-02",
+              "homeTeam": "Cruz Azul",
+              "homeId": "218",
+              "awayTeam": "Atlante",
+              "awayId": "226",
+              "homeScore": 2.0,
+              "awayScore": 3.0
+            },
+            {
+              "date": "2026-08-17",
+              "homeTeam": "Tijuana",
+              "homeId": "10125",
+              "awayTeam": "Cruz Azul",
+              "awayId": "218",
+              "homeScore": 2.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-08-23",
+              "homeTeam": "Cruz Azul",
+              "homeId": "218",
+              "awayTeam": "Atlas",
+              "awayId": "216",
+              "homeScore": 0.0,
+              "awayScore": 2.0
+            }
+          ],
+          "awayLast5": [
             {
               "date": "2026-07-19",
               "homeTeam": "Guadalajara",
@@ -3209,53 +1042,6 @@
               "awayId": "10125",
               "homeScore": 5.0,
               "awayScore": 2.0
-            }
-          ],
-          "awayLast5": [
-            {
-              "date": "2026-07-19",
-              "homeTeam": "Monterrey",
-              "homeId": "220",
-              "awayTeam": "Santos",
-              "awayId": "225",
-              "homeScore": 3.0,
-              "awayScore": 2.0
-            },
-            {
-              "date": "2026-07-26",
-              "homeTeam": "Necaxa",
-              "homeId": "229",
-              "awayTeam": "Monterrey",
-              "awayId": "220",
-              "homeScore": 2.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-08-02",
-              "homeTeam": "Atlas",
-              "homeId": "216",
-              "awayTeam": "Monterrey",
-              "awayId": "220",
-              "homeScore": 0.0,
-              "awayScore": 2.0
-            },
-            {
-              "date": "2026-08-16",
-              "homeTeam": "Monterrey",
-              "homeId": "220",
-              "awayTeam": "FC Juárez",
-              "awayId": "17851",
-              "homeScore": 6.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-08-22",
-              "homeTeam": "León",
-              "homeId": "228",
-              "awayTeam": "Monterrey",
-              "awayId": "220",
-              "homeScore": 2.0,
-              "awayScore": 0.0
             }
           ],
           "h2h": [],
@@ -5253,7 +3039,1988 @@
     {
       "slug": "uefa.europa",
       "name": "UEFA — Europa League",
-      "matches": []
+      "matches": [
+        {
+          "id": "401915511",
+          "date": "2026-12-10T17:45Z",
+          "isUpcoming": true,
+          "status": "Scheduled",
+          "venue": "Lotto Park",
+          "homeTeam": "Anderlecht",
+          "homeId": "441",
+          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/441.png",
+          "awayTeam": "TSG Hoffenheim",
+          "awayId": "7911",
+          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
+          "homeLast5": [
+            {
+              "date": "2026-09-16",
+              "homeTeam": "Anderlecht",
+              "homeId": "441",
+              "awayTeam": "Lyon",
+              "awayId": "167",
+              "homeScore": 1.0,
+              "awayScore": 2.0
+            },
+            {
+              "date": "2026-10-15",
+              "homeTeam": "Dinamo Zagreb",
+              "homeId": "597",
+              "awayTeam": "Anderlecht",
+              "awayId": "441",
+              "homeScore": 1.0,
+              "awayScore": 0.0
+            },
+            {
+              "date": "2026-10-22",
+              "homeTeam": "Jagiellonia Bialystok",
+              "homeId": "11505",
+              "awayTeam": "Anderlecht",
+              "awayId": "441",
+              "homeScore": 0.0,
+              "awayScore": 3.0
+            },
+            {
+              "date": "2026-11-05",
+              "homeTeam": "Anderlecht",
+              "homeId": "441",
+              "awayTeam": "RB Salzburg",
+              "awayId": "2790",
+              "homeScore": 2.0,
+              "awayScore": 0.0
+            },
+            {
+              "date": "2026-11-26",
+              "homeTeam": "OFI Crete",
+              "homeId": "1010",
+              "awayTeam": "Anderlecht",
+              "awayId": "441",
+              "homeScore": 1.0,
+              "awayScore": 3.0
+            }
+          ],
+          "awayLast5": [
+            {
+              "date": "2026-09-17",
+              "homeTeam": "OFI Crete",
+              "homeId": "1010",
+              "awayTeam": "TSG Hoffenheim",
+              "awayId": "7911",
+              "homeScore": 2.0,
+              "awayScore": 0.0
+            },
+            {
+              "date": "2026-10-15",
+              "homeTeam": "TSG Hoffenheim",
+              "homeId": "7911",
+              "awayTeam": "Besiktas",
+              "awayId": "1895",
+              "homeScore": 2.0,
+              "awayScore": 3.0
+            },
+            {
+              "date": "2026-10-22",
+              "homeTeam": "TSG Hoffenheim",
+              "homeId": "7911",
+              "awayTeam": "Lyon",
+              "awayId": "167",
+              "homeScore": 3.0,
+              "awayScore": 0.0
+            },
+            {
+              "date": "2026-11-05",
+              "homeTeam": "Crystal Palace",
+              "homeId": "384",
+              "awayTeam": "TSG Hoffenheim",
+              "awayId": "7911",
+              "homeScore": 1.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-11-26",
+              "homeTeam": "TSG Hoffenheim",
+              "homeId": "7911",
+              "awayTeam": "SK Sturm Graz",
+              "awayId": "3746",
+              "homeScore": 3.0,
+              "awayScore": 1.0
+            }
+          ],
+          "h2h": [],
+          "forebetPred": null,
+          "forebetScore": null
+        },
+        {
+          "id": "401915500",
+          "date": "2026-12-10T17:45Z",
+          "isUpcoming": true,
+          "status": "Scheduled",
+          "venue": "Vazgen Sargsyan Republican Stadium",
+          "homeTeam": "Ararat-Armenia",
+          "homeId": "20024",
+          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/20024.png",
+          "awayTeam": "NEC Nijmegen",
+          "awayId": "147",
+          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
+          "homeLast5": [
+            {
+              "date": "2026-09-16",
+              "homeTeam": "Ararat-Armenia",
+              "homeId": "20024",
+              "awayTeam": "Sparta Prague",
+              "awayId": "433",
+              "homeScore": 1.0,
+              "awayScore": 4.0
+            },
+            {
+              "date": "2026-10-15",
+              "homeTeam": "Jagiellonia Bialystok",
+              "homeId": "11505",
+              "awayTeam": "Ararat-Armenia",
+              "awayId": "20024",
+              "homeScore": 3.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-10-22",
+              "homeTeam": "Ararat-Armenia",
+              "homeId": "20024",
+              "awayTeam": "AZ Alkmaar",
+              "awayId": "140",
+              "homeScore": 0.0,
+              "awayScore": 4.0
+            },
+            {
+              "date": "2026-11-05",
+              "homeTeam": "Torreense",
+              "homeId": "21615",
+              "awayTeam": "Ararat-Armenia",
+              "awayId": "20024",
+              "homeScore": 3.0,
+              "awayScore": 2.0
+            },
+            {
+              "date": "2026-11-26",
+              "homeTeam": "RB Salzburg",
+              "homeId": "2790",
+              "awayTeam": "Ararat-Armenia",
+              "awayId": "20024",
+              "homeScore": 2.0,
+              "awayScore": 0.0
+            }
+          ],
+          "awayLast5": [
+            {
+              "date": "2026-09-17",
+              "homeTeam": "Juventus",
+              "homeId": "111",
+              "awayTeam": "NEC Nijmegen",
+              "awayId": "147",
+              "homeScore": 5.0,
+              "awayScore": 0.0
+            },
+            {
+              "date": "2026-10-15",
+              "homeTeam": "NEC Nijmegen",
+              "homeId": "147",
+              "awayTeam": "Levski Sofia",
+              "awayId": "490",
+              "homeScore": 1.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-10-22",
+              "homeTeam": "Dinamo Zagreb",
+              "homeId": "597",
+              "awayTeam": "NEC Nijmegen",
+              "awayId": "147",
+              "homeScore": 2.0,
+              "awayScore": 4.0
+            },
+            {
+              "date": "2026-11-05",
+              "homeTeam": "NEC Nijmegen",
+              "homeId": "147",
+              "awayTeam": "Omonia Nicosia",
+              "awayId": "617",
+              "homeScore": 3.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-11-26",
+              "homeTeam": "NEC Nijmegen",
+              "homeId": "147",
+              "awayTeam": "Stade Rennais",
+              "awayId": "169",
+              "homeScore": 3.0,
+              "awayScore": 1.0
+            }
+          ],
+          "h2h": [],
+          "forebetPred": null,
+          "forebetScore": null
+        },
+        {
+          "id": "401915494",
+          "date": "2026-12-10T17:45Z",
+          "isUpcoming": true,
+          "status": "Scheduled",
+          "venue": "AFAS Stadion",
+          "homeTeam": "AZ Alkmaar",
+          "homeId": "140",
+          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
+          "awayTeam": "SK Sturm Graz",
+          "awayId": "3746",
+          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/3746.png",
+          "homeLast5": [
+            {
+              "date": "2026-09-16",
+              "homeTeam": "Sunderland",
+              "homeId": "366",
+              "awayTeam": "AZ Alkmaar",
+              "awayId": "140",
+              "homeScore": 1.0,
+              "awayScore": 0.0
+            },
+            {
+              "date": "2026-10-15",
+              "homeTeam": "AZ Alkmaar",
+              "homeId": "140",
+              "awayTeam": "Hapoel Be'er",
+              "awayId": "13083",
+              "homeScore": 2.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-10-22",
+              "homeTeam": "Ararat-Armenia",
+              "homeId": "20024",
+              "awayTeam": "AZ Alkmaar",
+              "awayId": "140",
+              "homeScore": 0.0,
+              "awayScore": 4.0
+            },
+            {
+              "date": "2026-11-05",
+              "homeTeam": "AZ Alkmaar",
+              "homeId": "140",
+              "awayTeam": "Juventus",
+              "awayId": "111",
+              "homeScore": 1.0,
+              "awayScore": 2.0
+            },
+            {
+              "date": "2026-11-26",
+              "homeTeam": "Sparta Prague",
+              "homeId": "433",
+              "awayTeam": "AZ Alkmaar",
+              "awayId": "140",
+              "homeScore": 2.0,
+              "awayScore": 4.0
+            }
+          ],
+          "awayLast5": [
+            {
+              "date": "2026-09-16",
+              "homeTeam": "SK Sturm Graz",
+              "homeId": "3746",
+              "awayTeam": "Stade Rennais",
+              "awayId": "169",
+              "homeScore": 0.0,
+              "awayScore": 0.0
+            },
+            {
+              "date": "2026-10-15",
+              "homeTeam": "AFC Bournemouth",
+              "homeId": "349",
+              "awayTeam": "SK Sturm Graz",
+              "awayId": "3746",
+              "homeScore": 3.0,
+              "awayScore": 0.0
+            },
+            {
+              "date": "2026-10-22",
+              "homeTeam": "SK Sturm Graz",
+              "homeId": "3746",
+              "awayTeam": "Marseille",
+              "awayId": "176",
+              "homeScore": 1.0,
+              "awayScore": 0.0
+            },
+            {
+              "date": "2026-11-05",
+              "homeTeam": "SK Sturm Graz",
+              "homeId": "3746",
+              "awayTeam": "NK Celje",
+              "awayId": "3362",
+              "homeScore": 2.0,
+              "awayScore": 3.0
+            },
+            {
+              "date": "2026-11-26",
+              "homeTeam": "TSG Hoffenheim",
+              "homeId": "7911",
+              "awayTeam": "SK Sturm Graz",
+              "awayId": "3746",
+              "homeScore": 3.0,
+              "awayScore": 1.0
+            }
+          ],
+          "h2h": [],
+          "forebetPred": null,
+          "forebetScore": null
+        },
+        {
+          "id": "401915499",
+          "date": "2026-12-10T17:45Z",
+          "isUpcoming": true,
+          "status": "Scheduled",
+          "venue": "Giulesti Stadium",
+          "homeTeam": "Hapoel Be'er",
+          "homeId": "13083",
+          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/13083.png",
+          "awayTeam": "Juventus",
+          "awayId": "111",
+          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
+          "homeLast5": [
+            {
+              "date": "2026-09-16",
+              "homeTeam": "Hapoel Be'er",
+              "homeId": "13083",
+              "awayTeam": "Dinamo Zagreb",
+              "awayId": "597",
+              "homeScore": 0.0,
+              "awayScore": 0.0
+            },
+            {
+              "date": "2026-10-15",
+              "homeTeam": "AZ Alkmaar",
+              "homeId": "140",
+              "awayTeam": "Hapoel Be'er",
+              "awayId": "13083",
+              "homeScore": 2.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-10-22",
+              "homeTeam": "Union St.-Gilloise",
+              "homeId": "5807",
+              "awayTeam": "Hapoel Be'er",
+              "awayId": "13083",
+              "homeScore": 4.0,
+              "awayScore": 0.0
+            },
+            {
+              "date": "2026-11-05",
+              "homeTeam": "Hapoel Be'er",
+              "homeId": "13083",
+              "awayTeam": "OFI Crete",
+              "awayId": "1010",
+              "homeScore": 0.0,
+              "awayScore": 2.0
+            },
+            {
+              "date": "2026-11-26",
+              "homeTeam": "Besiktas",
+              "homeId": "1895",
+              "awayTeam": "Hapoel Be'er",
+              "awayId": "13083",
+              "homeScore": 2.0,
+              "awayScore": 1.0
+            }
+          ],
+          "awayLast5": [
+            {
+              "date": "2026-09-17",
+              "homeTeam": "Juventus",
+              "homeId": "111",
+              "awayTeam": "NEC Nijmegen",
+              "awayId": "147",
+              "homeScore": 5.0,
+              "awayScore": 0.0
+            },
+            {
+              "date": "2026-10-15",
+              "homeTeam": "Celta Vigo",
+              "homeId": "85",
+              "awayTeam": "Juventus",
+              "awayId": "111",
+              "homeScore": 1.0,
+              "awayScore": 2.0
+            },
+            {
+              "date": "2026-10-22",
+              "homeTeam": "Juventus",
+              "homeId": "111",
+              "awayTeam": "Stade Rennais",
+              "awayId": "169",
+              "homeScore": 2.0,
+              "awayScore": 2.0
+            },
+            {
+              "date": "2026-11-05",
+              "homeTeam": "AZ Alkmaar",
+              "homeId": "140",
+              "awayTeam": "Juventus",
+              "awayId": "111",
+              "homeScore": 1.0,
+              "awayScore": 2.0
+            },
+            {
+              "date": "2026-11-26",
+              "homeTeam": "Juventus",
+              "homeId": "111",
+              "awayTeam": "Omonia Nicosia",
+              "awayId": "617",
+              "homeScore": 4.0,
+              "awayScore": 1.0
+            }
+          ],
+          "h2h": [],
+          "forebetPred": null,
+          "forebetScore": null
+        },
+        {
+          "id": "401915496",
+          "date": "2026-12-10T17:45Z",
+          "isUpcoming": true,
+          "status": "Scheduled",
+          "venue": "Stadion Miejski Bialystok",
+          "homeTeam": "Jagiellonia Bialystok",
+          "homeId": "11505",
+          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/11505.png",
+          "awayTeam": "Crystal Palace",
+          "awayId": "384",
+          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+          "homeLast5": [
+            {
+              "date": "2026-09-16",
+              "homeTeam": "Olympiacos",
+              "homeId": "435",
+              "awayTeam": "Jagiellonia Bialystok",
+              "awayId": "11505",
+              "homeScore": 2.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-10-15",
+              "homeTeam": "Jagiellonia Bialystok",
+              "homeId": "11505",
+              "awayTeam": "Ararat-Armenia",
+              "awayId": "20024",
+              "homeScore": 3.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-10-22",
+              "homeTeam": "Jagiellonia Bialystok",
+              "homeId": "11505",
+              "awayTeam": "Anderlecht",
+              "awayId": "441",
+              "homeScore": 0.0,
+              "awayScore": 3.0
+            },
+            {
+              "date": "2026-11-05",
+              "homeTeam": "Levski Sofia",
+              "homeId": "490",
+              "awayTeam": "Jagiellonia Bialystok",
+              "awayId": "11505",
+              "homeScore": 1.0,
+              "awayScore": 0.0
+            },
+            {
+              "date": "2026-11-26",
+              "homeTeam": "Sunderland",
+              "homeId": "366",
+              "awayTeam": "Jagiellonia Bialystok",
+              "awayId": "11505",
+              "homeScore": 1.0,
+              "awayScore": 1.0
+            }
+          ],
+          "awayLast5": [
+            {
+              "date": "2026-09-17",
+              "homeTeam": "Crystal Palace",
+              "homeId": "384",
+              "awayTeam": "Lech Poznan",
+              "awayId": "2990",
+              "homeScore": 4.0,
+              "awayScore": 0.0
+            },
+            {
+              "date": "2026-10-15",
+              "homeTeam": "Lyon",
+              "homeId": "167",
+              "awayTeam": "Crystal Palace",
+              "awayId": "384",
+              "homeScore": 3.0,
+              "awayScore": 2.0
+            },
+            {
+              "date": "2026-10-22",
+              "homeTeam": "Besiktas",
+              "homeId": "1895",
+              "awayTeam": "Crystal Palace",
+              "awayId": "384",
+              "homeScore": 2.0,
+              "awayScore": 2.0
+            },
+            {
+              "date": "2026-11-05",
+              "homeTeam": "Crystal Palace",
+              "homeId": "384",
+              "awayTeam": "TSG Hoffenheim",
+              "awayId": "7911",
+              "homeScore": 1.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-11-26",
+              "homeTeam": "Crystal Palace",
+              "homeId": "384",
+              "awayTeam": "Real Sociedad",
+              "awayId": "89",
+              "homeScore": 2.0,
+              "awayScore": 1.0
+            }
+          ],
+          "h2h": [],
+          "forebetPred": null,
+          "forebetScore": null
+        },
+        {
+          "id": "401915495",
+          "date": "2026-12-10T17:45Z",
+          "isUpcoming": true,
+          "status": "Scheduled",
+          "venue": "Stade Vélodrome",
+          "homeTeam": "Marseille",
+          "homeId": "176",
+          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
+          "awayTeam": "Celta Vigo",
+          "awayId": "85",
+          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
+          "homeLast5": [
+            {
+              "date": "2026-09-17",
+              "homeTeam": "Besiktas",
+              "homeId": "1895",
+              "awayTeam": "Marseille",
+              "awayId": "176",
+              "homeScore": 4.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-10-15",
+              "homeTeam": "Marseille",
+              "homeId": "176",
+              "awayTeam": "Olympiacos",
+              "awayId": "435",
+              "homeScore": 0.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-10-22",
+              "homeTeam": "SK Sturm Graz",
+              "homeId": "3746",
+              "awayTeam": "Marseille",
+              "awayId": "176",
+              "homeScore": 1.0,
+              "awayScore": 0.0
+            },
+            {
+              "date": "2026-11-05",
+              "homeTeam": "Bayer Leverkusen",
+              "homeId": "131",
+              "awayTeam": "Marseille",
+              "awayId": "176",
+              "homeScore": 0.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-11-26",
+              "homeTeam": "Marseille",
+              "homeId": "176",
+              "awayTeam": "Levski Sofia",
+              "awayId": "490",
+              "homeScore": 1.0,
+              "awayScore": 0.0
+            }
+          ],
+          "awayLast5": [
+            {
+              "date": "2026-09-16",
+              "homeTeam": "Omonia Nicosia",
+              "homeId": "617",
+              "awayTeam": "Celta Vigo",
+              "awayId": "85",
+              "homeScore": 1.0,
+              "awayScore": 0.0
+            },
+            {
+              "date": "2026-10-15",
+              "homeTeam": "Celta Vigo",
+              "homeId": "85",
+              "awayTeam": "Juventus",
+              "awayId": "111",
+              "homeScore": 1.0,
+              "awayScore": 2.0
+            },
+            {
+              "date": "2026-10-22",
+              "homeTeam": "Celtic",
+              "homeId": "256",
+              "awayTeam": "Celta Vigo",
+              "awayId": "85",
+              "homeScore": 1.0,
+              "awayScore": 2.0
+            },
+            {
+              "date": "2026-11-05",
+              "homeTeam": "Celta Vigo",
+              "homeId": "85",
+              "awayTeam": "Union St.-Gilloise",
+              "awayId": "5807",
+              "homeScore": 1.0,
+              "awayScore": 2.0
+            },
+            {
+              "date": "2026-11-26",
+              "homeTeam": "Celta Vigo",
+              "homeId": "85",
+              "awayTeam": "AFC Bournemouth",
+              "awayId": "349",
+              "homeScore": 1.0,
+              "awayScore": 2.0
+            }
+          ],
+          "h2h": [],
+          "forebetPred": null,
+          "forebetScore": null
+        },
+        {
+          "id": "401915487",
+          "date": "2026-12-10T17:45Z",
+          "isUpcoming": true,
+          "status": "Scheduled",
+          "venue": "Stadion Z'dezele",
+          "homeTeam": "NK Celje",
+          "homeId": "3362",
+          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/3362.png",
+          "awayTeam": "Olympiacos",
+          "awayId": "435",
+          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/435.png",
+          "homeLast5": [
+            {
+              "date": "2026-09-16",
+              "homeTeam": "Bayer Leverkusen",
+              "homeId": "131",
+              "awayTeam": "NK Celje",
+              "awayId": "3362",
+              "homeScore": 2.0,
+              "awayScore": 0.0
+            },
+            {
+              "date": "2026-10-15",
+              "homeTeam": "NK Celje",
+              "homeId": "3362",
+              "awayTeam": "Omonia Nicosia",
+              "awayId": "617",
+              "homeScore": 0.0,
+              "awayScore": 3.0
+            },
+            {
+              "date": "2026-10-22",
+              "homeTeam": "NK Celje",
+              "homeId": "3362",
+              "awayTeam": "RB Salzburg",
+              "awayId": "2790",
+              "homeScore": 2.0,
+              "awayScore": 2.0
+            },
+            {
+              "date": "2026-11-05",
+              "homeTeam": "SK Sturm Graz",
+              "homeId": "3746",
+              "awayTeam": "NK Celje",
+              "awayId": "3362",
+              "homeScore": 2.0,
+              "awayScore": 3.0
+            },
+            {
+              "date": "2026-11-26",
+              "homeTeam": "Ferencvaros",
+              "homeId": "622",
+              "awayTeam": "NK Celje",
+              "awayId": "3362",
+              "homeScore": 0.0,
+              "awayScore": 0.0
+            }
+          ],
+          "awayLast5": [
+            {
+              "date": "2026-09-16",
+              "homeTeam": "Olympiacos",
+              "homeId": "435",
+              "awayTeam": "Jagiellonia Bialystok",
+              "awayId": "11505",
+              "homeScore": 2.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-10-15",
+              "homeTeam": "Marseille",
+              "homeId": "176",
+              "awayTeam": "Olympiacos",
+              "awayId": "435",
+              "homeScore": 0.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-10-22",
+              "homeTeam": "Olympiacos",
+              "homeId": "435",
+              "awayTeam": "Sparta Prague",
+              "awayId": "433",
+              "homeScore": 1.0,
+              "awayScore": 0.0
+            },
+            {
+              "date": "2026-11-04",
+              "homeTeam": "Stade Rennais",
+              "homeId": "169",
+              "awayTeam": "Olympiacos",
+              "awayId": "435",
+              "homeScore": 0.0,
+              "awayScore": 0.0
+            },
+            {
+              "date": "2026-11-26",
+              "homeTeam": "Olympiacos",
+              "homeId": "435",
+              "awayTeam": "AC Milan",
+              "awayId": "103",
+              "homeScore": 2.0,
+              "awayScore": 4.0
+            }
+          ],
+          "h2h": [],
+          "forebetPred": null,
+          "forebetScore": null
+        },
+        {
+          "id": "401915498",
+          "date": "2026-12-10T17:45Z",
+          "isUpcoming": true,
+          "status": "Scheduled",
+          "venue": "GSP Stadium",
+          "homeTeam": "Omonia Nicosia",
+          "homeId": "617",
+          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/617.png",
+          "awayTeam": "Celtic",
+          "awayId": "256",
+          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/256.png",
+          "homeLast5": [
+            {
+              "date": "2026-09-16",
+              "homeTeam": "Omonia Nicosia",
+              "homeId": "617",
+              "awayTeam": "Celta Vigo",
+              "awayId": "85",
+              "homeScore": 1.0,
+              "awayScore": 0.0
+            },
+            {
+              "date": "2026-10-15",
+              "homeTeam": "NK Celje",
+              "homeId": "3362",
+              "awayTeam": "Omonia Nicosia",
+              "awayId": "617",
+              "homeScore": 0.0,
+              "awayScore": 3.0
+            },
+            {
+              "date": "2026-10-22",
+              "homeTeam": "Omonia Nicosia",
+              "homeId": "617",
+              "awayTeam": "Benfica",
+              "awayId": "1929",
+              "homeScore": 1.0,
+              "awayScore": 4.0
+            },
+            {
+              "date": "2026-11-05",
+              "homeTeam": "NEC Nijmegen",
+              "homeId": "147",
+              "awayTeam": "Omonia Nicosia",
+              "awayId": "617",
+              "homeScore": 3.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-11-26",
+              "homeTeam": "Juventus",
+              "homeId": "111",
+              "awayTeam": "Omonia Nicosia",
+              "awayId": "617",
+              "homeScore": 4.0,
+              "awayScore": 1.0
+            }
+          ],
+          "awayLast5": [
+            {
+              "date": "2026-09-17",
+              "homeTeam": "Celtic",
+              "homeId": "256",
+              "awayTeam": "Ferencvaros",
+              "awayId": "622",
+              "homeScore": 1.0,
+              "awayScore": 3.0
+            },
+            {
+              "date": "2026-10-15",
+              "homeTeam": "Benfica",
+              "homeId": "1929",
+              "awayTeam": "Celtic",
+              "awayId": "256",
+              "homeScore": 4.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-10-22",
+              "homeTeam": "Celtic",
+              "homeId": "256",
+              "awayTeam": "Celta Vigo",
+              "awayId": "85",
+              "homeScore": 1.0,
+              "awayScore": 2.0
+            },
+            {
+              "date": "2026-11-05",
+              "homeTeam": "Celtic",
+              "homeId": "256",
+              "awayTeam": "Besiktas",
+              "awayId": "1895",
+              "homeScore": 3.0,
+              "awayScore": 2.0
+            },
+            {
+              "date": "2026-11-26",
+              "homeTeam": "Torreense",
+              "homeId": "21615",
+              "awayTeam": "Celtic",
+              "awayId": "256",
+              "homeScore": 1.0,
+              "awayScore": 2.0
+            }
+          ],
+          "h2h": [],
+          "forebetPred": null,
+          "forebetScore": null
+        },
+        {
+          "id": "401915497",
+          "date": "2026-12-10T17:45Z",
+          "isUpcoming": true,
+          "status": "Scheduled",
+          "venue": "Roazhon Park",
+          "homeTeam": "Stade Rennais",
+          "homeId": "169",
+          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png",
+          "awayTeam": "Dinamo Zagreb",
+          "awayId": "597",
+          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/597.png",
+          "homeLast5": [
+            {
+              "date": "2026-09-16",
+              "homeTeam": "SK Sturm Graz",
+              "homeId": "3746",
+              "awayTeam": "Stade Rennais",
+              "awayId": "169",
+              "homeScore": 0.0,
+              "awayScore": 0.0
+            },
+            {
+              "date": "2026-10-15",
+              "homeTeam": "Stade Rennais",
+              "homeId": "169",
+              "awayTeam": "OFI Crete",
+              "awayId": "1010",
+              "homeScore": 2.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-10-22",
+              "homeTeam": "Juventus",
+              "homeId": "111",
+              "awayTeam": "Stade Rennais",
+              "awayId": "169",
+              "homeScore": 2.0,
+              "awayScore": 2.0
+            },
+            {
+              "date": "2026-11-04",
+              "homeTeam": "Stade Rennais",
+              "homeId": "169",
+              "awayTeam": "Olympiacos",
+              "awayId": "435",
+              "homeScore": 0.0,
+              "awayScore": 0.0
+            },
+            {
+              "date": "2026-11-26",
+              "homeTeam": "NEC Nijmegen",
+              "homeId": "147",
+              "awayTeam": "Stade Rennais",
+              "awayId": "169",
+              "homeScore": 3.0,
+              "awayScore": 1.0
+            }
+          ],
+          "awayLast5": [
+            {
+              "date": "2026-09-16",
+              "homeTeam": "Hapoel Be'er",
+              "homeId": "13083",
+              "awayTeam": "Dinamo Zagreb",
+              "awayId": "597",
+              "homeScore": 0.0,
+              "awayScore": 0.0
+            },
+            {
+              "date": "2026-10-15",
+              "homeTeam": "Dinamo Zagreb",
+              "homeId": "597",
+              "awayTeam": "Anderlecht",
+              "awayId": "441",
+              "homeScore": 1.0,
+              "awayScore": 0.0
+            },
+            {
+              "date": "2026-10-22",
+              "homeTeam": "Dinamo Zagreb",
+              "homeId": "597",
+              "awayTeam": "NEC Nijmegen",
+              "awayId": "147",
+              "homeScore": 2.0,
+              "awayScore": 4.0
+            },
+            {
+              "date": "2026-11-05",
+              "homeTeam": "Sunderland",
+              "homeId": "366",
+              "awayTeam": "Dinamo Zagreb",
+              "awayId": "597",
+              "homeScore": 0.0,
+              "awayScore": 2.0
+            },
+            {
+              "date": "2026-11-26",
+              "homeTeam": "Dinamo Zagreb",
+              "homeId": "597",
+              "awayTeam": "Bayer Leverkusen",
+              "awayId": "131",
+              "homeScore": 0.0,
+              "awayScore": 2.0
+            }
+          ],
+          "h2h": [],
+          "forebetPred": null,
+          "forebetScore": null
+        },
+        {
+          "id": "401915493",
+          "date": "2026-12-10T20:00Z",
+          "isUpcoming": true,
+          "status": "Scheduled",
+          "venue": "San Siro",
+          "homeTeam": "AC Milan",
+          "homeId": "103",
+          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
+          "awayTeam": "Sunderland",
+          "awayId": "366",
+          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+          "homeLast5": [
+            {
+              "date": "2026-09-16",
+              "homeTeam": "AC Milan",
+              "homeId": "103",
+              "awayTeam": "Benfica",
+              "awayId": "1929",
+              "homeScore": 0.0,
+              "awayScore": 2.0
+            },
+            {
+              "date": "2026-10-15",
+              "homeTeam": "RB Salzburg",
+              "homeId": "2790",
+              "awayTeam": "AC Milan",
+              "awayId": "103",
+              "homeScore": 0.0,
+              "awayScore": 4.0
+            },
+            {
+              "date": "2026-10-22",
+              "homeTeam": "AFC Bournemouth",
+              "homeId": "349",
+              "awayTeam": "AC Milan",
+              "awayId": "103",
+              "homeScore": 3.0,
+              "awayScore": 0.0
+            },
+            {
+              "date": "2026-11-05",
+              "homeTeam": "AC Milan",
+              "homeId": "103",
+              "awayTeam": "Ferencvaros",
+              "awayId": "622",
+              "homeScore": 0.0,
+              "awayScore": 2.0
+            },
+            {
+              "date": "2026-11-26",
+              "homeTeam": "Olympiacos",
+              "homeId": "435",
+              "awayTeam": "AC Milan",
+              "awayId": "103",
+              "homeScore": 2.0,
+              "awayScore": 4.0
+            }
+          ],
+          "awayLast5": [
+            {
+              "date": "2026-09-16",
+              "homeTeam": "Sunderland",
+              "homeId": "366",
+              "awayTeam": "AZ Alkmaar",
+              "awayId": "140",
+              "homeScore": 1.0,
+              "awayScore": 0.0
+            },
+            {
+              "date": "2026-10-15",
+              "homeTeam": "Torreense",
+              "homeId": "21615",
+              "awayTeam": "Sunderland",
+              "awayId": "366",
+              "homeScore": 1.0,
+              "awayScore": 2.0
+            },
+            {
+              "date": "2026-10-22",
+              "homeTeam": "Lech Poznan",
+              "homeId": "2990",
+              "awayTeam": "Sunderland",
+              "awayId": "366",
+              "homeScore": 1.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-11-05",
+              "homeTeam": "Sunderland",
+              "homeId": "366",
+              "awayTeam": "Dinamo Zagreb",
+              "awayId": "597",
+              "homeScore": 0.0,
+              "awayScore": 2.0
+            },
+            {
+              "date": "2026-11-26",
+              "homeTeam": "Sunderland",
+              "homeId": "366",
+              "awayTeam": "Jagiellonia Bialystok",
+              "awayId": "11505",
+              "homeScore": 1.0,
+              "awayScore": 1.0
+            }
+          ],
+          "h2h": [],
+          "forebetPred": null,
+          "forebetScore": null
+        },
+        {
+          "id": "401915488",
+          "date": "2026-12-10T20:00Z",
+          "isUpcoming": true,
+          "status": "Scheduled",
+          "venue": "Vitality Stadium",
+          "homeTeam": "AFC Bournemouth",
+          "homeId": "349",
+          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+          "awayTeam": "Viktoria Plzen",
+          "awayId": "11706",
+          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/11706.png",
+          "homeLast5": [
+            {
+              "date": "2026-09-17",
+              "homeTeam": "Real Sociedad",
+              "homeId": "89",
+              "awayTeam": "AFC Bournemouth",
+              "awayId": "349",
+              "homeScore": 1.0,
+              "awayScore": 2.0
+            },
+            {
+              "date": "2026-10-15",
+              "homeTeam": "AFC Bournemouth",
+              "homeId": "349",
+              "awayTeam": "SK Sturm Graz",
+              "awayId": "3746",
+              "homeScore": 3.0,
+              "awayScore": 0.0
+            },
+            {
+              "date": "2026-10-22",
+              "homeTeam": "AFC Bournemouth",
+              "homeId": "349",
+              "awayTeam": "AC Milan",
+              "awayId": "103",
+              "homeScore": 3.0,
+              "awayScore": 0.0
+            },
+            {
+              "date": "2026-11-05",
+              "homeTeam": "Sparta Prague",
+              "homeId": "433",
+              "awayTeam": "AFC Bournemouth",
+              "awayId": "349",
+              "homeScore": 1.0,
+              "awayScore": 3.0
+            },
+            {
+              "date": "2026-11-26",
+              "homeTeam": "Celta Vigo",
+              "homeId": "85",
+              "awayTeam": "AFC Bournemouth",
+              "awayId": "349",
+              "homeScore": 1.0,
+              "awayScore": 2.0
+            }
+          ],
+          "awayLast5": [
+            {
+              "date": "2026-09-17",
+              "homeTeam": "Viktoria Plzen",
+              "homeId": "11706",
+              "awayTeam": "Union St.-Gilloise",
+              "awayId": "5807",
+              "homeScore": 0.0,
+              "awayScore": 3.0
+            },
+            {
+              "date": "2026-10-15",
+              "homeTeam": "Ferencvaros",
+              "homeId": "622",
+              "awayTeam": "Viktoria Plzen",
+              "awayId": "11706",
+              "homeScore": 2.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-10-22",
+              "homeTeam": "Viktoria Plzen",
+              "homeId": "11706",
+              "awayTeam": "Levski Sofia",
+              "awayId": "490",
+              "homeScore": 1.0,
+              "awayScore": 2.0
+            },
+            {
+              "date": "2026-11-05",
+              "homeTeam": "Lillestrom",
+              "homeId": "987",
+              "awayTeam": "Viktoria Plzen",
+              "awayId": "11706",
+              "homeScore": 0.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-11-26",
+              "homeTeam": "Viktoria Plzen",
+              "homeId": "11706",
+              "awayTeam": "Benfica",
+              "awayId": "1929",
+              "homeScore": 4.0,
+              "awayScore": 0.0
+            }
+          ],
+          "h2h": [],
+          "forebetPred": null,
+          "forebetScore": null
+        },
+        {
+          "id": "401915492",
+          "date": "2026-12-10T20:00Z",
+          "isUpcoming": true,
+          "status": "Scheduled",
+          "venue": "BayArena",
+          "homeTeam": "Bayer Leverkusen",
+          "homeId": "131",
+          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
+          "awayTeam": "Besiktas",
+          "awayId": "1895",
+          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png",
+          "homeLast5": [
+            {
+              "date": "2026-09-16",
+              "homeTeam": "Bayer Leverkusen",
+              "homeId": "131",
+              "awayTeam": "NK Celje",
+              "awayId": "3362",
+              "homeScore": 2.0,
+              "awayScore": 0.0
+            },
+            {
+              "date": "2026-10-15",
+              "homeTeam": "Lech Poznan",
+              "homeId": "2990",
+              "awayTeam": "Bayer Leverkusen",
+              "awayId": "131",
+              "homeScore": 0.0,
+              "awayScore": 4.0
+            },
+            {
+              "date": "2026-10-22",
+              "homeTeam": "OFI Crete",
+              "homeId": "1010",
+              "awayTeam": "Bayer Leverkusen",
+              "awayId": "131",
+              "homeScore": 0.0,
+              "awayScore": 2.0
+            },
+            {
+              "date": "2026-11-05",
+              "homeTeam": "Bayer Leverkusen",
+              "homeId": "131",
+              "awayTeam": "Marseille",
+              "awayId": "176",
+              "homeScore": 0.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-11-26",
+              "homeTeam": "Dinamo Zagreb",
+              "homeId": "597",
+              "awayTeam": "Bayer Leverkusen",
+              "awayId": "131",
+              "homeScore": 0.0,
+              "awayScore": 2.0
+            }
+          ],
+          "awayLast5": [
+            {
+              "date": "2026-09-17",
+              "homeTeam": "Besiktas",
+              "homeId": "1895",
+              "awayTeam": "Marseille",
+              "awayId": "176",
+              "homeScore": 4.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-10-15",
+              "homeTeam": "TSG Hoffenheim",
+              "homeId": "7911",
+              "awayTeam": "Besiktas",
+              "awayId": "1895",
+              "homeScore": 2.0,
+              "awayScore": 3.0
+            },
+            {
+              "date": "2026-10-22",
+              "homeTeam": "Besiktas",
+              "homeId": "1895",
+              "awayTeam": "Crystal Palace",
+              "awayId": "384",
+              "homeScore": 2.0,
+              "awayScore": 2.0
+            },
+            {
+              "date": "2026-11-05",
+              "homeTeam": "Celtic",
+              "homeId": "256",
+              "awayTeam": "Besiktas",
+              "awayId": "1895",
+              "homeScore": 3.0,
+              "awayScore": 2.0
+            },
+            {
+              "date": "2026-11-26",
+              "homeTeam": "Besiktas",
+              "homeId": "1895",
+              "awayTeam": "Hapoel Be'er",
+              "awayId": "13083",
+              "homeScore": 2.0,
+              "awayScore": 1.0
+            }
+          ],
+          "h2h": [],
+          "forebetPred": null,
+          "forebetScore": null
+        },
+        {
+          "id": "401915491",
+          "date": "2026-12-10T20:00Z",
+          "isUpcoming": true,
+          "status": "Scheduled",
+          "venue": "Estádio da Luz",
+          "homeTeam": "Benfica",
+          "homeId": "1929",
+          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png",
+          "awayTeam": "OFI Crete",
+          "awayId": "1010",
+          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/1010.png",
+          "homeLast5": [
+            {
+              "date": "2026-09-16",
+              "homeTeam": "AC Milan",
+              "homeId": "103",
+              "awayTeam": "Benfica",
+              "awayId": "1929",
+              "homeScore": 0.0,
+              "awayScore": 2.0
+            },
+            {
+              "date": "2026-10-15",
+              "homeTeam": "Benfica",
+              "homeId": "1929",
+              "awayTeam": "Celtic",
+              "awayId": "256",
+              "homeScore": 4.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-10-22",
+              "homeTeam": "Omonia Nicosia",
+              "homeId": "617",
+              "awayTeam": "Benfica",
+              "awayId": "1929",
+              "homeScore": 1.0,
+              "awayScore": 4.0
+            },
+            {
+              "date": "2026-11-05",
+              "homeTeam": "Benfica",
+              "homeId": "1929",
+              "awayTeam": "Lech Poznan",
+              "awayId": "2990",
+              "homeScore": 3.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-11-26",
+              "homeTeam": "Viktoria Plzen",
+              "homeId": "11706",
+              "awayTeam": "Benfica",
+              "awayId": "1929",
+              "homeScore": 4.0,
+              "awayScore": 0.0
+            }
+          ],
+          "awayLast5": [
+            {
+              "date": "2026-09-17",
+              "homeTeam": "OFI Crete",
+              "homeId": "1010",
+              "awayTeam": "TSG Hoffenheim",
+              "awayId": "7911",
+              "homeScore": 2.0,
+              "awayScore": 0.0
+            },
+            {
+              "date": "2026-10-15",
+              "homeTeam": "Stade Rennais",
+              "homeId": "169",
+              "awayTeam": "OFI Crete",
+              "awayId": "1010",
+              "homeScore": 2.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-10-22",
+              "homeTeam": "OFI Crete",
+              "homeId": "1010",
+              "awayTeam": "Bayer Leverkusen",
+              "awayId": "131",
+              "homeScore": 0.0,
+              "awayScore": 2.0
+            },
+            {
+              "date": "2026-11-05",
+              "homeTeam": "Hapoel Be'er",
+              "homeId": "13083",
+              "awayTeam": "OFI Crete",
+              "awayId": "1010",
+              "homeScore": 0.0,
+              "awayScore": 2.0
+            },
+            {
+              "date": "2026-11-26",
+              "homeTeam": "OFI Crete",
+              "homeId": "1010",
+              "awayTeam": "Anderlecht",
+              "awayId": "441",
+              "homeScore": 1.0,
+              "awayScore": 3.0
+            }
+          ],
+          "h2h": [],
+          "forebetPred": null,
+          "forebetScore": null
+        },
+        {
+          "id": "401915486",
+          "date": "2026-12-10T20:00Z",
+          "isUpcoming": true,
+          "status": "Scheduled",
+          "venue": "Municipal Stadium-Poznan",
+          "homeTeam": "Lech Poznan",
+          "homeId": "2990",
+          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/2990.png",
+          "awayTeam": "Ferencvaros",
+          "awayId": "622",
+          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/622.png",
+          "homeLast5": [
+            {
+              "date": "2026-09-17",
+              "homeTeam": "Crystal Palace",
+              "homeId": "384",
+              "awayTeam": "Lech Poznan",
+              "awayId": "2990",
+              "homeScore": 4.0,
+              "awayScore": 0.0
+            },
+            {
+              "date": "2026-10-15",
+              "homeTeam": "Lech Poznan",
+              "homeId": "2990",
+              "awayTeam": "Bayer Leverkusen",
+              "awayId": "131",
+              "homeScore": 0.0,
+              "awayScore": 4.0
+            },
+            {
+              "date": "2026-10-22",
+              "homeTeam": "Lech Poznan",
+              "homeId": "2990",
+              "awayTeam": "Sunderland",
+              "awayId": "366",
+              "homeScore": 1.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-11-05",
+              "homeTeam": "Benfica",
+              "homeId": "1929",
+              "awayTeam": "Lech Poznan",
+              "awayId": "2990",
+              "homeScore": 3.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-11-26",
+              "homeTeam": "Union St.-Gilloise",
+              "homeId": "5807",
+              "awayTeam": "Lech Poznan",
+              "awayId": "2990",
+              "homeScore": 2.0,
+              "awayScore": 2.0
+            }
+          ],
+          "awayLast5": [
+            {
+              "date": "2026-09-17",
+              "homeTeam": "Celtic",
+              "homeId": "256",
+              "awayTeam": "Ferencvaros",
+              "awayId": "622",
+              "homeScore": 1.0,
+              "awayScore": 3.0
+            },
+            {
+              "date": "2026-10-15",
+              "homeTeam": "Ferencvaros",
+              "homeId": "622",
+              "awayTeam": "Viktoria Plzen",
+              "awayId": "11706",
+              "homeScore": 2.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-10-22",
+              "homeTeam": "Ferencvaros",
+              "homeId": "622",
+              "awayTeam": "Torreense",
+              "awayId": "21615",
+              "homeScore": 4.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-11-05",
+              "homeTeam": "AC Milan",
+              "homeId": "103",
+              "awayTeam": "Ferencvaros",
+              "awayId": "622",
+              "homeScore": 0.0,
+              "awayScore": 2.0
+            },
+            {
+              "date": "2026-11-26",
+              "homeTeam": "Ferencvaros",
+              "homeId": "622",
+              "awayTeam": "NK Celje",
+              "awayId": "3362",
+              "homeScore": 0.0,
+              "awayScore": 0.0
+            }
+          ],
+          "h2h": [],
+          "forebetPred": null,
+          "forebetScore": null
+        },
+        {
+          "id": "401915510",
+          "date": "2026-12-10T20:00Z",
+          "isUpcoming": true,
+          "status": "Scheduled",
+          "venue": "Vasil Levski National Stadium",
+          "homeTeam": "Levski Sofia",
+          "homeId": "490",
+          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/490.png",
+          "awayTeam": "Lillestrom",
+          "awayId": "987",
+          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/987.png",
+          "homeLast5": [
+            {
+              "date": "2026-09-17",
+              "homeTeam": "Levski Sofia",
+              "homeId": "490",
+              "awayTeam": "RB Salzburg",
+              "awayId": "2790",
+              "homeScore": 0.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-10-15",
+              "homeTeam": "NEC Nijmegen",
+              "homeId": "147",
+              "awayTeam": "Levski Sofia",
+              "awayId": "490",
+              "homeScore": 1.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-10-22",
+              "homeTeam": "Viktoria Plzen",
+              "homeId": "11706",
+              "awayTeam": "Levski Sofia",
+              "awayId": "490",
+              "homeScore": 1.0,
+              "awayScore": 2.0
+            },
+            {
+              "date": "2026-11-05",
+              "homeTeam": "Levski Sofia",
+              "homeId": "490",
+              "awayTeam": "Jagiellonia Bialystok",
+              "awayId": "11505",
+              "homeScore": 1.0,
+              "awayScore": 0.0
+            },
+            {
+              "date": "2026-11-26",
+              "homeTeam": "Marseille",
+              "homeId": "176",
+              "awayTeam": "Levski Sofia",
+              "awayId": "490",
+              "homeScore": 1.0,
+              "awayScore": 0.0
+            }
+          ],
+          "awayLast5": [
+            {
+              "date": "2026-09-17",
+              "homeTeam": "Lillestrom",
+              "homeId": "987",
+              "awayTeam": "Torreense",
+              "awayId": "21615",
+              "homeScore": 1.0,
+              "awayScore": 2.0
+            },
+            {
+              "date": "2026-10-15",
+              "homeTeam": "Sparta Prague",
+              "homeId": "433",
+              "awayTeam": "Lillestrom",
+              "awayId": "987",
+              "homeScore": 1.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-10-22",
+              "homeTeam": "Lillestrom",
+              "homeId": "987",
+              "awayTeam": "Real Sociedad",
+              "awayId": "89",
+              "homeScore": 0.0,
+              "awayScore": 6.0
+            },
+            {
+              "date": "2026-11-05",
+              "homeTeam": "Lillestrom",
+              "homeId": "987",
+              "awayTeam": "Viktoria Plzen",
+              "awayId": "11706",
+              "homeScore": 0.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-11-26",
+              "homeTeam": "Lyon",
+              "homeId": "167",
+              "awayTeam": "Lillestrom",
+              "awayId": "987",
+              "homeScore": 0.0,
+              "awayScore": 0.0
+            }
+          ],
+          "h2h": [],
+          "forebetPred": null,
+          "forebetScore": null
+        },
+        {
+          "id": "401915485",
+          "date": "2026-12-10T20:00Z",
+          "isUpcoming": true,
+          "status": "Scheduled",
+          "venue": "Groupama Stadium",
+          "homeTeam": "Lyon",
+          "homeId": "167",
+          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
+          "awayTeam": "Union St.-Gilloise",
+          "awayId": "5807",
+          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/5807.png",
+          "homeLast5": [
+            {
+              "date": "2026-09-16",
+              "homeTeam": "Anderlecht",
+              "homeId": "441",
+              "awayTeam": "Lyon",
+              "awayId": "167",
+              "homeScore": 1.0,
+              "awayScore": 2.0
+            },
+            {
+              "date": "2026-10-15",
+              "homeTeam": "Lyon",
+              "homeId": "167",
+              "awayTeam": "Crystal Palace",
+              "awayId": "384",
+              "homeScore": 3.0,
+              "awayScore": 2.0
+            },
+            {
+              "date": "2026-10-22",
+              "homeTeam": "TSG Hoffenheim",
+              "homeId": "7911",
+              "awayTeam": "Lyon",
+              "awayId": "167",
+              "homeScore": 3.0,
+              "awayScore": 0.0
+            },
+            {
+              "date": "2026-11-05",
+              "homeTeam": "Real Sociedad",
+              "homeId": "89",
+              "awayTeam": "Lyon",
+              "awayId": "167",
+              "homeScore": 1.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-11-26",
+              "homeTeam": "Lyon",
+              "homeId": "167",
+              "awayTeam": "Lillestrom",
+              "awayId": "987",
+              "homeScore": 0.0,
+              "awayScore": 0.0
+            }
+          ],
+          "awayLast5": [
+            {
+              "date": "2026-09-17",
+              "homeTeam": "Viktoria Plzen",
+              "homeId": "11706",
+              "awayTeam": "Union St.-Gilloise",
+              "awayId": "5807",
+              "homeScore": 0.0,
+              "awayScore": 3.0
+            },
+            {
+              "date": "2026-10-15",
+              "homeTeam": "Union St.-Gilloise",
+              "homeId": "5807",
+              "awayTeam": "Real Sociedad",
+              "awayId": "89",
+              "homeScore": 1.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-10-22",
+              "homeTeam": "Union St.-Gilloise",
+              "homeId": "5807",
+              "awayTeam": "Hapoel Be'er",
+              "awayId": "13083",
+              "homeScore": 4.0,
+              "awayScore": 0.0
+            },
+            {
+              "date": "2026-11-05",
+              "homeTeam": "Celta Vigo",
+              "homeId": "85",
+              "awayTeam": "Union St.-Gilloise",
+              "awayId": "5807",
+              "homeScore": 1.0,
+              "awayScore": 2.0
+            },
+            {
+              "date": "2026-11-26",
+              "homeTeam": "Union St.-Gilloise",
+              "homeId": "5807",
+              "awayTeam": "Lech Poznan",
+              "awayId": "2990",
+              "homeScore": 2.0,
+              "awayScore": 2.0
+            }
+          ],
+          "h2h": [],
+          "forebetPred": null,
+          "forebetScore": null
+        },
+        {
+          "id": "401915489",
+          "date": "2026-12-10T20:00Z",
+          "isUpcoming": true,
+          "status": "Scheduled",
+          "venue": "Red Bull Arena Salzburg",
+          "homeTeam": "RB Salzburg",
+          "homeId": "2790",
+          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/2790.png",
+          "awayTeam": "Sparta Prague",
+          "awayId": "433",
+          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/433.png",
+          "homeLast5": [
+            {
+              "date": "2026-09-17",
+              "homeTeam": "Levski Sofia",
+              "homeId": "490",
+              "awayTeam": "RB Salzburg",
+              "awayId": "2790",
+              "homeScore": 0.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-10-15",
+              "homeTeam": "RB Salzburg",
+              "homeId": "2790",
+              "awayTeam": "AC Milan",
+              "awayId": "103",
+              "homeScore": 0.0,
+              "awayScore": 4.0
+            },
+            {
+              "date": "2026-10-22",
+              "homeTeam": "NK Celje",
+              "homeId": "3362",
+              "awayTeam": "RB Salzburg",
+              "awayId": "2790",
+              "homeScore": 2.0,
+              "awayScore": 2.0
+            },
+            {
+              "date": "2026-11-05",
+              "homeTeam": "Anderlecht",
+              "homeId": "441",
+              "awayTeam": "RB Salzburg",
+              "awayId": "2790",
+              "homeScore": 2.0,
+              "awayScore": 0.0
+            },
+            {
+              "date": "2026-11-26",
+              "homeTeam": "RB Salzburg",
+              "homeId": "2790",
+              "awayTeam": "Ararat-Armenia",
+              "awayId": "20024",
+              "homeScore": 2.0,
+              "awayScore": 0.0
+            }
+          ],
+          "awayLast5": [
+            {
+              "date": "2026-09-16",
+              "homeTeam": "Ararat-Armenia",
+              "homeId": "20024",
+              "awayTeam": "Sparta Prague",
+              "awayId": "433",
+              "homeScore": 1.0,
+              "awayScore": 4.0
+            },
+            {
+              "date": "2026-10-15",
+              "homeTeam": "Sparta Prague",
+              "homeId": "433",
+              "awayTeam": "Lillestrom",
+              "awayId": "987",
+              "homeScore": 1.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-10-22",
+              "homeTeam": "Olympiacos",
+              "homeId": "435",
+              "awayTeam": "Sparta Prague",
+              "awayId": "433",
+              "homeScore": 1.0,
+              "awayScore": 0.0
+            },
+            {
+              "date": "2026-11-05",
+              "homeTeam": "Sparta Prague",
+              "homeId": "433",
+              "awayTeam": "AFC Bournemouth",
+              "awayId": "349",
+              "homeScore": 1.0,
+              "awayScore": 3.0
+            },
+            {
+              "date": "2026-11-26",
+              "homeTeam": "Sparta Prague",
+              "homeId": "433",
+              "awayTeam": "AZ Alkmaar",
+              "awayId": "140",
+              "homeScore": 2.0,
+              "awayScore": 4.0
+            }
+          ],
+          "h2h": [],
+          "forebetPred": null,
+          "forebetScore": null
+        },
+        {
+          "id": "401915490",
+          "date": "2026-12-10T20:00Z",
+          "isUpcoming": true,
+          "status": "Scheduled",
+          "venue": "Reale Arena",
+          "homeTeam": "Real Sociedad",
+          "homeId": "89",
+          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+          "awayTeam": "Torreense",
+          "awayId": "21615",
+          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/21615.png",
+          "homeLast5": [
+            {
+              "date": "2026-09-17",
+              "homeTeam": "Real Sociedad",
+              "homeId": "89",
+              "awayTeam": "AFC Bournemouth",
+              "awayId": "349",
+              "homeScore": 1.0,
+              "awayScore": 2.0
+            },
+            {
+              "date": "2026-10-15",
+              "homeTeam": "Union St.-Gilloise",
+              "homeId": "5807",
+              "awayTeam": "Real Sociedad",
+              "awayId": "89",
+              "homeScore": 1.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-10-22",
+              "homeTeam": "Lillestrom",
+              "homeId": "987",
+              "awayTeam": "Real Sociedad",
+              "awayId": "89",
+              "homeScore": 0.0,
+              "awayScore": 6.0
+            },
+            {
+              "date": "2026-11-05",
+              "homeTeam": "Real Sociedad",
+              "homeId": "89",
+              "awayTeam": "Lyon",
+              "awayId": "167",
+              "homeScore": 1.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-11-26",
+              "homeTeam": "Crystal Palace",
+              "homeId": "384",
+              "awayTeam": "Real Sociedad",
+              "awayId": "89",
+              "homeScore": 2.0,
+              "awayScore": 1.0
+            }
+          ],
+          "awayLast5": [
+            {
+              "date": "2026-09-17",
+              "homeTeam": "Lillestrom",
+              "homeId": "987",
+              "awayTeam": "Torreense",
+              "awayId": "21615",
+              "homeScore": 1.0,
+              "awayScore": 2.0
+            },
+            {
+              "date": "2026-10-15",
+              "homeTeam": "Torreense",
+              "homeId": "21615",
+              "awayTeam": "Sunderland",
+              "awayId": "366",
+              "homeScore": 1.0,
+              "awayScore": 2.0
+            },
+            {
+              "date": "2026-10-22",
+              "homeTeam": "Ferencvaros",
+              "homeId": "622",
+              "awayTeam": "Torreense",
+              "awayId": "21615",
+              "homeScore": 4.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-11-05",
+              "homeTeam": "Torreense",
+              "homeId": "21615",
+              "awayTeam": "Ararat-Armenia",
+              "awayId": "20024",
+              "homeScore": 3.0,
+              "awayScore": 2.0
+            },
+            {
+              "date": "2026-11-26",
+              "homeTeam": "Torreense",
+              "homeId": "21615",
+              "awayTeam": "Celtic",
+              "awayId": "256",
+              "homeScore": 1.0,
+              "awayScore": 2.0
+            }
+          ],
+          "h2h": [],
+          "forebetPred": null,
+          "forebetScore": null
+        }
+      ]
     },
     {
       "slug": "fifa.worldq.conmebol",
