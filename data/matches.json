@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T04:45:12.658916+00:00",
+  "updatedAt": "2026-12-08T19:57:19.335550+00:00",
   "leagues": [
     {
       "slug": "col.1",
@@ -1054,226 +1054,6 @@
       "slug": "uefa.champions",
       "name": "UEFA — Champions League",
       "matches": [
-        {
-          "id": "401915290",
-          "date": "2026-12-08T17:45Z",
-          "isUpcoming": true,
-          "status": "Scheduled",
-          "venue": "Viking Stadion",
-          "homeTeam": "Viking FK",
-          "homeId": "510",
-          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/510.png",
-          "awayTeam": "Feyenoord Rotterdam",
-          "awayId": "142",
-          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
-          "homeLast5": [
-            {
-              "date": "2026-09-09",
-              "homeTeam": "VfB Stuttgart",
-              "homeId": "134",
-              "awayTeam": "Viking FK",
-              "awayId": "510",
-              "homeScore": 3.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-10-13",
-              "homeTeam": "Viking FK",
-              "homeId": "510",
-              "awayTeam": "Bayern Munich",
-              "awayId": "132",
-              "homeScore": 3.0,
-              "awayScore": 3.0
-            },
-            {
-              "date": "2026-10-21",
-              "homeTeam": "Aston Villa",
-              "homeId": "362",
-              "awayTeam": "Viking FK",
-              "awayId": "510",
-              "homeScore": 3.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-11-04",
-              "homeTeam": "Viking FK",
-              "homeId": "510",
-              "awayTeam": "Sabah FK",
-              "awayId": "21922",
-              "homeScore": 4.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-11-25",
-              "homeTeam": "Atlético Madrid",
-              "homeId": "1068",
-              "awayTeam": "Viking FK",
-              "awayId": "510",
-              "homeScore": 2.0,
-              "awayScore": 0.0
-            }
-          ],
-          "awayLast5": [
-            {
-              "date": "2026-09-09",
-              "homeTeam": "Barcelona",
-              "homeId": "83",
-              "awayTeam": "Feyenoord Rotterdam",
-              "awayId": "142",
-              "homeScore": 5.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-10-14",
-              "homeTeam": "Feyenoord Rotterdam",
-              "homeId": "142",
-              "awayTeam": "Como",
-              "awayId": "2572",
-              "homeScore": 3.0,
-              "awayScore": 2.0
-            },
-            {
-              "date": "2026-10-21",
-              "homeTeam": "Real Betis",
-              "homeId": "244",
-              "awayTeam": "Feyenoord Rotterdam",
-              "awayId": "142",
-              "homeScore": 1.0,
-              "awayScore": 0.0
-            },
-            {
-              "date": "2026-11-03",
-              "homeTeam": "Feyenoord Rotterdam",
-              "homeId": "142",
-              "awayTeam": "Internazionale",
-              "awayId": "110",
-              "homeScore": 0.0,
-              "awayScore": 3.0
-            },
-            {
-              "date": "2026-11-24",
-              "homeTeam": "Feyenoord Rotterdam",
-              "homeId": "142",
-              "awayTeam": "FC Porto",
-              "awayId": "437",
-              "homeScore": 0.0,
-              "awayScore": 1.0
-            }
-          ],
-          "h2h": [],
-          "forebetPred": null,
-          "forebetScore": null
-        },
-        {
-          "id": "401915372",
-          "date": "2026-12-08T17:45Z",
-          "isUpcoming": true,
-          "status": "Scheduled",
-          "venue": "Estadio de la Cerámica",
-          "homeTeam": "Villarreal",
-          "homeId": "102",
-          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
-          "awayTeam": "Sabah FK",
-          "awayId": "21922",
-          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/21922.png",
-          "homeLast5": [
-            {
-              "date": "2026-09-08",
-              "homeTeam": "Borussia Dortmund",
-              "homeId": "124",
-              "awayTeam": "Villarreal",
-              "awayId": "102",
-              "homeScore": 3.0,
-              "awayScore": 2.0
-            },
-            {
-              "date": "2026-10-13",
-              "homeTeam": "Villarreal",
-              "homeId": "102",
-              "awayTeam": "Napoli",
-              "awayId": "114",
-              "homeScore": 3.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-10-20",
-              "homeTeam": "Liverpool",
-              "homeId": "364",
-              "awayTeam": "Villarreal",
-              "awayId": "102",
-              "homeScore": 4.0,
-              "awayScore": 3.0
-            },
-            {
-              "date": "2026-11-03",
-              "homeTeam": "Villarreal",
-              "homeId": "102",
-              "awayTeam": "Paris Saint-Germain",
-              "awayId": "160",
-              "homeScore": 0.0,
-              "awayScore": 6.0
-            },
-            {
-              "date": "2026-11-25",
-              "homeTeam": "Slavia Prague",
-              "homeId": "494",
-              "awayTeam": "Villarreal",
-              "awayId": "102",
-              "homeScore": 0.0,
-              "awayScore": 1.0
-            }
-          ],
-          "awayLast5": [
-            {
-              "date": "2026-09-10",
-              "homeTeam": "Manchester United",
-              "homeId": "360",
-              "awayTeam": "Sabah FK",
-              "awayId": "21922",
-              "homeScore": 4.0,
-              "awayScore": 0.0
-            },
-            {
-              "date": "2026-10-13",
-              "homeTeam": "Sabah FK",
-              "homeId": "21922",
-              "awayTeam": "Slavia Prague",
-              "awayId": "494",
-              "homeScore": 2.0,
-              "awayScore": 0.0
-            },
-            {
-              "date": "2026-10-20",
-              "homeTeam": "Sabah FK",
-              "homeId": "21922",
-              "awayTeam": "Borussia Dortmund",
-              "awayId": "124",
-              "homeScore": 1.0,
-              "awayScore": 2.0
-            },
-            {
-              "date": "2026-11-04",
-              "homeTeam": "Viking FK",
-              "homeId": "510",
-              "awayTeam": "Sabah FK",
-              "awayId": "21922",
-              "homeScore": 4.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-11-25",
-              "homeTeam": "Sabah FK",
-              "homeId": "21922",
-              "awayTeam": "Barcelona",
-              "awayId": "83",
-              "homeScore": 1.0,
-              "awayScore": 4.0
-            }
-          ],
-          "h2h": [],
-          "forebetPred": null,
-          "forebetScore": null
-        },
         {
           "id": "401915289",
           "date": "2026-12-08T20:00Z",
@@ -3028,6 +2808,226 @@
               "awayId": "132",
               "homeScore": 2.0,
               "awayScore": 1.0
+            }
+          ],
+          "h2h": [],
+          "forebetPred": null,
+          "forebetScore": null
+        },
+        {
+          "id": "401915290",
+          "date": "2026-12-08T17:45Z",
+          "isUpcoming": false,
+          "status": "FT",
+          "venue": "Viking Stadion",
+          "homeTeam": "Viking FK",
+          "homeId": "510",
+          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/510.png",
+          "awayTeam": "Feyenoord Rotterdam",
+          "awayId": "142",
+          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
+          "homeLast5": [
+            {
+              "date": "2026-09-09",
+              "homeTeam": "VfB Stuttgart",
+              "homeId": "134",
+              "awayTeam": "Viking FK",
+              "awayId": "510",
+              "homeScore": 3.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-10-13",
+              "homeTeam": "Viking FK",
+              "homeId": "510",
+              "awayTeam": "Bayern Munich",
+              "awayId": "132",
+              "homeScore": 3.0,
+              "awayScore": 3.0
+            },
+            {
+              "date": "2026-10-21",
+              "homeTeam": "Aston Villa",
+              "homeId": "362",
+              "awayTeam": "Viking FK",
+              "awayId": "510",
+              "homeScore": 3.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-11-04",
+              "homeTeam": "Viking FK",
+              "homeId": "510",
+              "awayTeam": "Sabah FK",
+              "awayId": "21922",
+              "homeScore": 4.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-11-25",
+              "homeTeam": "Atlético Madrid",
+              "homeId": "1068",
+              "awayTeam": "Viking FK",
+              "awayId": "510",
+              "homeScore": 2.0,
+              "awayScore": 0.0
+            }
+          ],
+          "awayLast5": [
+            {
+              "date": "2026-09-09",
+              "homeTeam": "Barcelona",
+              "homeId": "83",
+              "awayTeam": "Feyenoord Rotterdam",
+              "awayId": "142",
+              "homeScore": 5.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-10-14",
+              "homeTeam": "Feyenoord Rotterdam",
+              "homeId": "142",
+              "awayTeam": "Como",
+              "awayId": "2572",
+              "homeScore": 3.0,
+              "awayScore": 2.0
+            },
+            {
+              "date": "2026-10-21",
+              "homeTeam": "Real Betis",
+              "homeId": "244",
+              "awayTeam": "Feyenoord Rotterdam",
+              "awayId": "142",
+              "homeScore": 1.0,
+              "awayScore": 0.0
+            },
+            {
+              "date": "2026-11-03",
+              "homeTeam": "Feyenoord Rotterdam",
+              "homeId": "142",
+              "awayTeam": "Internazionale",
+              "awayId": "110",
+              "homeScore": 0.0,
+              "awayScore": 3.0
+            },
+            {
+              "date": "2026-11-24",
+              "homeTeam": "Feyenoord Rotterdam",
+              "homeId": "142",
+              "awayTeam": "FC Porto",
+              "awayId": "437",
+              "homeScore": 0.0,
+              "awayScore": 1.0
+            }
+          ],
+          "h2h": [],
+          "forebetPred": null,
+          "forebetScore": null
+        },
+        {
+          "id": "401915372",
+          "date": "2026-12-08T17:45Z",
+          "isUpcoming": false,
+          "status": "FT",
+          "venue": "Estadio de la Cerámica",
+          "homeTeam": "Villarreal",
+          "homeId": "102",
+          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
+          "awayTeam": "Sabah FK",
+          "awayId": "21922",
+          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/21922.png",
+          "homeLast5": [
+            {
+              "date": "2026-09-08",
+              "homeTeam": "Borussia Dortmund",
+              "homeId": "124",
+              "awayTeam": "Villarreal",
+              "awayId": "102",
+              "homeScore": 3.0,
+              "awayScore": 2.0
+            },
+            {
+              "date": "2026-10-13",
+              "homeTeam": "Villarreal",
+              "homeId": "102",
+              "awayTeam": "Napoli",
+              "awayId": "114",
+              "homeScore": 3.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-10-20",
+              "homeTeam": "Liverpool",
+              "homeId": "364",
+              "awayTeam": "Villarreal",
+              "awayId": "102",
+              "homeScore": 4.0,
+              "awayScore": 3.0
+            },
+            {
+              "date": "2026-11-03",
+              "homeTeam": "Villarreal",
+              "homeId": "102",
+              "awayTeam": "Paris Saint-Germain",
+              "awayId": "160",
+              "homeScore": 0.0,
+              "awayScore": 6.0
+            },
+            {
+              "date": "2026-11-25",
+              "homeTeam": "Slavia Prague",
+              "homeId": "494",
+              "awayTeam": "Villarreal",
+              "awayId": "102",
+              "homeScore": 0.0,
+              "awayScore": 1.0
+            }
+          ],
+          "awayLast5": [
+            {
+              "date": "2026-09-10",
+              "homeTeam": "Manchester United",
+              "homeId": "360",
+              "awayTeam": "Sabah FK",
+              "awayId": "21922",
+              "homeScore": 4.0,
+              "awayScore": 0.0
+            },
+            {
+              "date": "2026-10-13",
+              "homeTeam": "Sabah FK",
+              "homeId": "21922",
+              "awayTeam": "Slavia Prague",
+              "awayId": "494",
+              "homeScore": 2.0,
+              "awayScore": 0.0
+            },
+            {
+              "date": "2026-10-20",
+              "homeTeam": "Sabah FK",
+              "homeId": "21922",
+              "awayTeam": "Borussia Dortmund",
+              "awayId": "124",
+              "homeScore": 1.0,
+              "awayScore": 2.0
+            },
+            {
+              "date": "2026-11-04",
+              "homeTeam": "Viking FK",
+              "homeId": "510",
+              "awayTeam": "Sabah FK",
+              "awayId": "21922",
+              "homeScore": 4.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-11-25",
+              "homeTeam": "Sabah FK",
+              "homeId": "21922",
+              "awayTeam": "Barcelona",
+              "awayId": "83",
+              "homeScore": 1.0,
+              "awayScore": 4.0
             }
           ],
           "h2h": [],
