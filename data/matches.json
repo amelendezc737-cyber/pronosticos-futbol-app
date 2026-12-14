@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T03:02:45.076419+00:00",
+  "updatedAt": "2026-12-14T20:18:52.257743+00:00",
   "leagues": [
     {
       "slug": "col.1",
@@ -245,7 +245,7 @@
           "id": "401879205",
           "date": "2026-12-14T20:00Z",
           "isUpcoming": true,
-          "status": "Scheduled",
+          "status": "18'",
           "venue": "The MKM Stadium",
           "homeTeam": "Hull City",
           "homeId": "306",
@@ -911,7 +911,7 @@
           "id": "401882772",
           "date": "2026-12-14T20:00Z",
           "isUpcoming": true,
-          "status": "Scheduled",
+          "status": "16'",
           "venue": "RCDE Stadium",
           "homeTeam": "Espanyol",
           "homeId": "88",
@@ -1464,120 +1464,10 @@
       "name": "Italia — Serie A",
       "matches": [
         {
-          "id": "401875032",
-          "date": "2026-12-14T17:30Z",
-          "isUpcoming": true,
-          "status": "Scheduled",
-          "venue": "New Balance Arena",
-          "homeTeam": "Atalanta",
-          "homeId": "105",
-          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
-          "awayTeam": "Genoa",
-          "awayId": "3263",
-          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
-          "homeLast5": [
-            {
-              "date": "2026-08-23",
-              "homeTeam": "Atalanta",
-              "homeId": "105",
-              "awayTeam": "Sassuolo",
-              "awayId": "3997",
-              "homeScore": 2.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-08-31",
-              "homeTeam": "Atalanta",
-              "homeId": "105",
-              "awayTeam": "Bologna",
-              "awayId": "107",
-              "homeScore": 1.0,
-              "awayScore": 0.0
-            },
-            {
-              "date": "2026-09-05",
-              "homeTeam": "AS Roma",
-              "homeId": "104",
-              "awayTeam": "Atalanta",
-              "awayId": "105",
-              "homeScore": 2.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-09-12",
-              "homeTeam": "Atalanta",
-              "homeId": "105",
-              "awayTeam": "Cagliari",
-              "awayId": "2925",
-              "homeScore": 1.0,
-              "awayScore": 2.0
-            },
-            {
-              "date": "2026-09-20",
-              "homeTeam": "Juventus",
-              "homeId": "111",
-              "awayTeam": "Atalanta",
-              "awayId": "105",
-              "homeScore": 2.0,
-              "awayScore": 0.0
-            }
-          ],
-          "awayLast5": [
-            {
-              "date": "2026-08-22",
-              "homeTeam": "Genoa",
-              "homeId": "3263",
-              "awayTeam": "Napoli",
-              "awayId": "114",
-              "homeScore": 0.0,
-              "awayScore": 2.0
-            },
-            {
-              "date": "2026-08-30",
-              "homeTeam": "Lazio",
-              "homeId": "112",
-              "awayTeam": "Genoa",
-              "awayId": "3263",
-              "homeScore": 1.0,
-              "awayScore": 0.0
-            },
-            {
-              "date": "2026-09-04",
-              "homeTeam": "Genoa",
-              "homeId": "3263",
-              "awayTeam": "Como",
-              "awayId": "2572",
-              "homeScore": 1.0,
-              "awayScore": 4.0
-            },
-            {
-              "date": "2026-09-12",
-              "homeTeam": "Genoa",
-              "homeId": "3263",
-              "awayTeam": "Frosinone",
-              "awayId": "4057",
-              "homeScore": 1.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-09-20",
-              "homeTeam": "Parma",
-              "homeId": "115",
-              "awayTeam": "Genoa",
-              "awayId": "3263",
-              "homeScore": 2.0,
-              "awayScore": 1.0
-            }
-          ],
-          "h2h": [],
-          "forebetPred": null,
-          "forebetScore": null
-        },
-        {
           "id": "401874783",
           "date": "2026-12-14T19:45Z",
           "isUpcoming": true,
-          "status": "Scheduled",
+          "status": "33'",
           "venue": "Allianz Stadium",
           "homeTeam": "Juventus",
           "homeId": "111",
@@ -1675,6 +1565,116 @@
               "homeId": "4007",
               "awayTeam": "Sassuolo",
               "awayId": "3997",
+              "homeScore": 2.0,
+              "awayScore": 1.0
+            }
+          ],
+          "h2h": [],
+          "forebetPred": null,
+          "forebetScore": null
+        },
+        {
+          "id": "401875032",
+          "date": "2026-12-14T17:30Z",
+          "isUpcoming": false,
+          "status": "FT",
+          "venue": "New Balance Arena",
+          "homeTeam": "Atalanta",
+          "homeId": "105",
+          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
+          "awayTeam": "Genoa",
+          "awayId": "3263",
+          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
+          "homeLast5": [
+            {
+              "date": "2026-08-23",
+              "homeTeam": "Atalanta",
+              "homeId": "105",
+              "awayTeam": "Sassuolo",
+              "awayId": "3997",
+              "homeScore": 2.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-08-31",
+              "homeTeam": "Atalanta",
+              "homeId": "105",
+              "awayTeam": "Bologna",
+              "awayId": "107",
+              "homeScore": 1.0,
+              "awayScore": 0.0
+            },
+            {
+              "date": "2026-09-05",
+              "homeTeam": "AS Roma",
+              "homeId": "104",
+              "awayTeam": "Atalanta",
+              "awayId": "105",
+              "homeScore": 2.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-09-12",
+              "homeTeam": "Atalanta",
+              "homeId": "105",
+              "awayTeam": "Cagliari",
+              "awayId": "2925",
+              "homeScore": 1.0,
+              "awayScore": 2.0
+            },
+            {
+              "date": "2026-09-20",
+              "homeTeam": "Juventus",
+              "homeId": "111",
+              "awayTeam": "Atalanta",
+              "awayId": "105",
+              "homeScore": 2.0,
+              "awayScore": 0.0
+            }
+          ],
+          "awayLast5": [
+            {
+              "date": "2026-08-22",
+              "homeTeam": "Genoa",
+              "homeId": "3263",
+              "awayTeam": "Napoli",
+              "awayId": "114",
+              "homeScore": 0.0,
+              "awayScore": 2.0
+            },
+            {
+              "date": "2026-08-30",
+              "homeTeam": "Lazio",
+              "homeId": "112",
+              "awayTeam": "Genoa",
+              "awayId": "3263",
+              "homeScore": 1.0,
+              "awayScore": 0.0
+            },
+            {
+              "date": "2026-09-04",
+              "homeTeam": "Genoa",
+              "homeId": "3263",
+              "awayTeam": "Como",
+              "awayId": "2572",
+              "homeScore": 1.0,
+              "awayScore": 4.0
+            },
+            {
+              "date": "2026-09-12",
+              "homeTeam": "Genoa",
+              "homeId": "3263",
+              "awayTeam": "Frosinone",
+              "awayId": "4057",
+              "homeScore": 1.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-09-20",
+              "homeTeam": "Parma",
+              "homeId": "115",
+              "awayTeam": "Genoa",
+              "awayId": "3263",
               "homeScore": 2.0,
               "awayScore": 1.0
             }
@@ -2804,8 +2804,8 @@
         {
           "id": "401938872",
           "date": "2026-12-14T02:07Z",
-          "isUpcoming": true,
-          "status": "HT",
+          "isUpcoming": false,
+          "status": "FT-Pens",
           "venue": "Estadio Akron",
           "homeTeam": "Guadalajara",
           "homeId": "219",
