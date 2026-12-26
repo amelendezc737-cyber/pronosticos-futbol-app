@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T04:09:08.073501+00:00",
+  "updatedAt": "2026-12-26T14:37:09.405395+00:00",
   "leagues": [
     {
       "slug": "col.1",
@@ -20,116 +20,6 @@
       "slug": "eng.1",
       "name": "Inglaterra — Premier League",
       "matches": [
-        {
-          "id": "401878737",
-          "date": "2026-12-26T12:30Z",
-          "isUpcoming": true,
-          "status": "Scheduled",
-          "venue": "Villa Park",
-          "homeTeam": "Aston Villa",
-          "homeId": "362",
-          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-          "awayTeam": "Leeds United",
-          "awayId": "357",
-          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-          "homeLast5": [
-            {
-              "date": "2026-08-23",
-              "homeTeam": "Brighton & Hove Albion",
-              "homeId": "331",
-              "awayTeam": "Aston Villa",
-              "awayId": "362",
-              "homeScore": 4.0,
-              "awayScore": 0.0
-            },
-            {
-              "date": "2026-08-31",
-              "homeTeam": "Aston Villa",
-              "homeId": "362",
-              "awayTeam": "Arsenal",
-              "awayId": "359",
-              "homeScore": 0.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-09-05",
-              "homeTeam": "Hull City",
-              "homeId": "306",
-              "awayTeam": "Aston Villa",
-              "awayId": "362",
-              "homeScore": 0.0,
-              "awayScore": 0.0
-            },
-            {
-              "date": "2026-09-12",
-              "homeTeam": "Aston Villa",
-              "homeId": "362",
-              "awayTeam": "Nottingham Forest",
-              "awayId": "393",
-              "homeScore": 1.0,
-              "awayScore": 2.0
-            },
-            {
-              "date": "2026-09-19",
-              "homeTeam": "Tottenham Hotspur",
-              "homeId": "367",
-              "awayTeam": "Aston Villa",
-              "awayId": "362",
-              "homeScore": 2.0,
-              "awayScore": 3.0
-            }
-          ],
-          "awayLast5": [
-            {
-              "date": "2026-08-22",
-              "homeTeam": "Nottingham Forest",
-              "homeId": "393",
-              "awayTeam": "Leeds United",
-              "awayId": "357",
-              "homeScore": 0.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-08-30",
-              "homeTeam": "Leeds United",
-              "homeId": "357",
-              "awayTeam": "Brentford",
-              "awayId": "337",
-              "homeScore": 1.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-09-05",
-              "homeTeam": "Brighton & Hove Albion",
-              "homeId": "331",
-              "awayTeam": "Leeds United",
-              "awayId": "357",
-              "homeScore": 1.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-09-14",
-              "homeTeam": "Leeds United",
-              "homeId": "357",
-              "awayTeam": "Newcastle United",
-              "awayId": "361",
-              "homeScore": 4.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-09-20",
-              "homeTeam": "Leeds United",
-              "homeId": "357",
-              "awayTeam": "Crystal Palace",
-              "awayId": "384",
-              "homeScore": 0.0,
-              "awayScore": 0.0
-            }
-          ],
-          "h2h": [],
-          "forebetPred": null,
-          "forebetScore": null
-        },
         {
           "id": "401879197",
           "date": "2026-12-26T15:00Z",
@@ -1113,6 +1003,116 @@
               "awayTeam": "Arsenal",
               "awayId": "359",
               "homeScore": 3.0,
+              "awayScore": 0.0
+            }
+          ],
+          "h2h": [],
+          "forebetPred": null,
+          "forebetScore": null
+        },
+        {
+          "id": "401878737",
+          "date": "2026-12-26T12:30Z",
+          "isUpcoming": false,
+          "status": "FT",
+          "venue": "Villa Park",
+          "homeTeam": "Aston Villa",
+          "homeId": "362",
+          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+          "awayTeam": "Leeds United",
+          "awayId": "357",
+          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+          "homeLast5": [
+            {
+              "date": "2026-08-23",
+              "homeTeam": "Brighton & Hove Albion",
+              "homeId": "331",
+              "awayTeam": "Aston Villa",
+              "awayId": "362",
+              "homeScore": 4.0,
+              "awayScore": 0.0
+            },
+            {
+              "date": "2026-08-31",
+              "homeTeam": "Aston Villa",
+              "homeId": "362",
+              "awayTeam": "Arsenal",
+              "awayId": "359",
+              "homeScore": 0.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-09-05",
+              "homeTeam": "Hull City",
+              "homeId": "306",
+              "awayTeam": "Aston Villa",
+              "awayId": "362",
+              "homeScore": 0.0,
+              "awayScore": 0.0
+            },
+            {
+              "date": "2026-09-12",
+              "homeTeam": "Aston Villa",
+              "homeId": "362",
+              "awayTeam": "Nottingham Forest",
+              "awayId": "393",
+              "homeScore": 1.0,
+              "awayScore": 2.0
+            },
+            {
+              "date": "2026-09-19",
+              "homeTeam": "Tottenham Hotspur",
+              "homeId": "367",
+              "awayTeam": "Aston Villa",
+              "awayId": "362",
+              "homeScore": 2.0,
+              "awayScore": 3.0
+            }
+          ],
+          "awayLast5": [
+            {
+              "date": "2026-08-22",
+              "homeTeam": "Nottingham Forest",
+              "homeId": "393",
+              "awayTeam": "Leeds United",
+              "awayId": "357",
+              "homeScore": 0.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-08-30",
+              "homeTeam": "Leeds United",
+              "homeId": "357",
+              "awayTeam": "Brentford",
+              "awayId": "337",
+              "homeScore": 1.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-09-05",
+              "homeTeam": "Brighton & Hove Albion",
+              "homeId": "331",
+              "awayTeam": "Leeds United",
+              "awayId": "357",
+              "homeScore": 1.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-09-14",
+              "homeTeam": "Leeds United",
+              "homeId": "357",
+              "awayTeam": "Newcastle United",
+              "awayId": "361",
+              "homeScore": 4.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-09-20",
+              "homeTeam": "Leeds United",
+              "homeId": "357",
+              "awayTeam": "Crystal Palace",
+              "awayId": "384",
+              "homeScore": 0.0,
               "awayScore": 0.0
             }
           ],
