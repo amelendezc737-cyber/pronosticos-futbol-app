@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T19:51:52.455257+00:00",
+  "updatedAt": "2026-12-26T23:18:02.241233+00:00",
   "leagues": [
     {
       "slug": "col.1",
@@ -20,116 +20,6 @@
       "slug": "eng.1",
       "name": "Inglaterra — Premier League",
       "matches": [
-        {
-          "id": "401878732",
-          "date": "2026-12-26T20:00Z",
-          "isUpcoming": true,
-          "status": "Scheduled",
-          "venue": "St. James' Park",
-          "homeTeam": "Newcastle United",
-          "homeId": "361",
-          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-          "awayTeam": "Manchester City",
-          "awayId": "382",
-          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-          "homeLast5": [
-            {
-              "date": "2026-08-23",
-              "homeTeam": "Newcastle United",
-              "homeId": "361",
-              "awayTeam": "Liverpool",
-              "awayId": "364",
-              "homeScore": 2.0,
-              "awayScore": 2.0
-            },
-            {
-              "date": "2026-08-29",
-              "homeTeam": "Tottenham Hotspur",
-              "homeId": "367",
-              "awayTeam": "Newcastle United",
-              "awayId": "361",
-              "homeScore": 0.0,
-              "awayScore": 2.0
-            },
-            {
-              "date": "2026-09-05",
-              "homeTeam": "Newcastle United",
-              "homeId": "361",
-              "awayTeam": "AFC Bournemouth",
-              "awayId": "349",
-              "homeScore": 2.0,
-              "awayScore": 2.0
-            },
-            {
-              "date": "2026-09-14",
-              "homeTeam": "Leeds United",
-              "homeId": "357",
-              "awayTeam": "Newcastle United",
-              "awayId": "361",
-              "homeScore": 4.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-09-19",
-              "homeTeam": "Newcastle United",
-              "homeId": "361",
-              "awayTeam": "Hull City",
-              "awayId": "306",
-              "homeScore": 2.0,
-              "awayScore": 1.0
-            }
-          ],
-          "awayLast5": [
-            {
-              "date": "2026-08-23",
-              "homeTeam": "Manchester City",
-              "homeId": "382",
-              "awayTeam": "AFC Bournemouth",
-              "awayId": "349",
-              "homeScore": 2.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-08-28",
-              "homeTeam": "Crystal Palace",
-              "homeId": "384",
-              "awayTeam": "Manchester City",
-              "awayId": "382",
-              "homeScore": 1.0,
-              "awayScore": 4.0
-            },
-            {
-              "date": "2026-09-05",
-              "homeTeam": "Manchester City",
-              "homeId": "382",
-              "awayTeam": "Coventry City",
-              "awayId": "388",
-              "homeScore": 1.0,
-              "awayScore": 0.0
-            },
-            {
-              "date": "2026-09-13",
-              "homeTeam": "Manchester United",
-              "homeId": "360",
-              "awayTeam": "Manchester City",
-              "awayId": "382",
-              "homeScore": 0.0,
-              "awayScore": 1.0
-            },
-            {
-              "date": "2026-09-20",
-              "homeTeam": "Manchester City",
-              "homeId": "382",
-              "awayTeam": "Sunderland",
-              "awayId": "366",
-              "homeScore": 5.0,
-              "awayScore": 3.0
-            }
-          ],
-          "h2h": [],
-          "forebetPred": null,
-          "forebetScore": null
-        },
         {
           "id": "401878736",
           "date": "2026-12-27T14:00Z",
@@ -454,6 +344,116 @@
               "awayId": "359",
               "homeScore": 3.0,
               "awayScore": 0.0
+            }
+          ],
+          "h2h": [],
+          "forebetPred": null,
+          "forebetScore": null
+        },
+        {
+          "id": "401878732",
+          "date": "2026-12-26T20:00Z",
+          "isUpcoming": false,
+          "status": "FT",
+          "venue": "St. James' Park",
+          "homeTeam": "Newcastle United",
+          "homeId": "361",
+          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+          "awayTeam": "Manchester City",
+          "awayId": "382",
+          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+          "homeLast5": [
+            {
+              "date": "2026-08-23",
+              "homeTeam": "Newcastle United",
+              "homeId": "361",
+              "awayTeam": "Liverpool",
+              "awayId": "364",
+              "homeScore": 2.0,
+              "awayScore": 2.0
+            },
+            {
+              "date": "2026-08-29",
+              "homeTeam": "Tottenham Hotspur",
+              "homeId": "367",
+              "awayTeam": "Newcastle United",
+              "awayId": "361",
+              "homeScore": 0.0,
+              "awayScore": 2.0
+            },
+            {
+              "date": "2026-09-05",
+              "homeTeam": "Newcastle United",
+              "homeId": "361",
+              "awayTeam": "AFC Bournemouth",
+              "awayId": "349",
+              "homeScore": 2.0,
+              "awayScore": 2.0
+            },
+            {
+              "date": "2026-09-14",
+              "homeTeam": "Leeds United",
+              "homeId": "357",
+              "awayTeam": "Newcastle United",
+              "awayId": "361",
+              "homeScore": 4.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-09-19",
+              "homeTeam": "Newcastle United",
+              "homeId": "361",
+              "awayTeam": "Hull City",
+              "awayId": "306",
+              "homeScore": 2.0,
+              "awayScore": 1.0
+            }
+          ],
+          "awayLast5": [
+            {
+              "date": "2026-08-23",
+              "homeTeam": "Manchester City",
+              "homeId": "382",
+              "awayTeam": "AFC Bournemouth",
+              "awayId": "349",
+              "homeScore": 2.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-08-28",
+              "homeTeam": "Crystal Palace",
+              "homeId": "384",
+              "awayTeam": "Manchester City",
+              "awayId": "382",
+              "homeScore": 1.0,
+              "awayScore": 4.0
+            },
+            {
+              "date": "2026-09-05",
+              "homeTeam": "Manchester City",
+              "homeId": "382",
+              "awayTeam": "Coventry City",
+              "awayId": "388",
+              "homeScore": 1.0,
+              "awayScore": 0.0
+            },
+            {
+              "date": "2026-09-13",
+              "homeTeam": "Manchester United",
+              "homeId": "360",
+              "awayTeam": "Manchester City",
+              "awayId": "382",
+              "homeScore": 0.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-09-20",
+              "homeTeam": "Manchester City",
+              "homeId": "382",
+              "awayTeam": "Sunderland",
+              "awayId": "366",
+              "homeScore": 5.0,
+              "awayScore": 3.0
             }
           ],
           "h2h": [],
