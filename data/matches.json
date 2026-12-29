@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T11:55:29.638006+00:00",
+  "updatedAt": "2026-12-29T19:32:00.079621+00:00",
   "leagues": [
     {
       "slug": "col.1",
@@ -24,7 +24,7 @@
           "id": "401879190",
           "date": "2026-12-29T19:30Z",
           "isUpcoming": true,
-          "status": "Scheduled",
+          "status": "1'",
           "venue": "The MKM Stadium",
           "homeTeam": "Hull City",
           "homeId": "306",
@@ -134,7 +134,7 @@
           "id": "401879186",
           "date": "2026-12-29T19:30Z",
           "isUpcoming": true,
-          "status": "Scheduled",
+          "status": "2'",
           "venue": "Tottenham Hotspur Stadium",
           "homeTeam": "Tottenham Hotspur",
           "homeId": "367",
