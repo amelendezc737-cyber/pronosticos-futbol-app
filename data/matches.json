@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T21:55:08.700535+00:00",
+  "updatedAt": "2027-01-02T04:28:36.043096+00:00",
   "leagues": [
     {
       "slug": "col.1",
@@ -2109,6 +2109,116 @@
               "awayTeam": "Deportivo",
               "awayId": "90",
               "homeScore": 1.0,
+              "awayScore": 1.0
+            }
+          ],
+          "h2h": [],
+          "forebetPred": null,
+          "forebetScore": null
+        },
+        {
+          "id": "401882756",
+          "date": "2027-01-04T20:00Z",
+          "isUpcoming": true,
+          "status": "Scheduled",
+          "venue": "Estadio La Cartuja",
+          "homeTeam": "Real Betis",
+          "homeId": "244",
+          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+          "awayTeam": "Alavés",
+          "awayId": "96",
+          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
+          "homeLast5": [
+            {
+              "date": "2026-08-21",
+              "homeTeam": "Real Betis",
+              "homeId": "244",
+              "awayTeam": "Real Sociedad",
+              "awayId": "89",
+              "homeScore": 1.0,
+              "awayScore": 0.0
+            },
+            {
+              "date": "2026-08-25",
+              "homeTeam": "Valencia",
+              "homeId": "94",
+              "awayTeam": "Real Betis",
+              "awayId": "244",
+              "homeScore": 0.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-08-29",
+              "homeTeam": "Levante",
+              "homeId": "1538",
+              "awayTeam": "Real Betis",
+              "awayId": "244",
+              "homeScore": 5.0,
+              "awayScore": 2.0
+            },
+            {
+              "date": "2026-09-04",
+              "homeTeam": "Real Betis",
+              "homeId": "244",
+              "awayTeam": "Real Madrid",
+              "awayId": "86",
+              "homeScore": 1.0,
+              "awayScore": 0.0
+            },
+            {
+              "date": "2026-09-14",
+              "homeTeam": "Villarreal",
+              "homeId": "102",
+              "awayTeam": "Real Betis",
+              "awayId": "244",
+              "homeScore": 1.0,
+              "awayScore": 2.0
+            }
+          ],
+          "awayLast5": [
+            {
+              "date": "2026-08-15",
+              "homeTeam": "Alavés",
+              "homeId": "96",
+              "awayTeam": "Getafe",
+              "awayId": "2922",
+              "homeScore": 3.0,
+              "awayScore": 0.0
+            },
+            {
+              "date": "2026-08-20",
+              "homeTeam": "Rayo Vallecano",
+              "homeId": "101",
+              "awayTeam": "Alavés",
+              "awayId": "96",
+              "homeScore": 1.0,
+              "awayScore": 1.0
+            },
+            {
+              "date": "2026-08-28",
+              "homeTeam": "Alavés",
+              "homeId": "96",
+              "awayTeam": "Villarreal",
+              "awayId": "102",
+              "homeScore": 1.0,
+              "awayScore": 0.0
+            },
+            {
+              "date": "2026-09-06",
+              "homeTeam": "Alavés",
+              "homeId": "96",
+              "awayTeam": "Osasuna",
+              "awayId": "97",
+              "homeScore": 5.0,
+              "awayScore": 2.0
+            },
+            {
+              "date": "2026-09-12",
+              "homeTeam": "Racing Santander",
+              "homeId": "87",
+              "awayTeam": "Alavés",
+              "awayId": "96",
+              "homeScore": 2.0,
               "awayScore": 1.0
             }
           ],
